@@ -11,25 +11,21 @@ Files live in `Submissions/Final/`.
 | Questions | Presenter | Who benefits |
 | --- | --- | --- |
 | Q1–Q2 | Mehakpreet Kaur | Compliance lead; privacy counsel |
-| Q3–Q4 | Matthew Ragsdale | Health-sector reviewer; domain owners |
-| Q5 (if time) | Matthew Ragsdale | Annotation QA lead |
+| Q3–Q5 | Matthew Ragsdale | Health-sector reviewer; domain owners; annotation QA |
 
 ## Order
 
 1. Title — name Princeton–Leuven and GKC-CI; state the demo split (Mehakpreet).
-2. Problem statement (Mehakpreet).
-3. Why it matters / why we are doing this / datasets (Mehakpreet).
-4. Business use case (Mehakpreet).
-5. Business questions slide — name who benefits (no speakers on this slide).
-6. Sources, quality, constellation model (slide 8), measures, hierarchies, SCD.
-7. Load verification and performance EXPLAIN (Matthew).
-8. Live demo from `Final/olap_queries.sql`:
-   - Mehakpreet: Q1 year roll-up, Q1b half, Q2 quarter — state beneficiary → Ci → SQL → decision.
-   - Matthew: Q3 health, Q4 dice, optional Q5 pivot — same pattern.
-9. Business questions and answers (slide 14) — recap results.
-10. Lessons (Matthew).
-11. OLAP operations I–II (slides 16–17) — SQL + result grids for Q1–Q5.
-12. References (Matthew).
+2. Problem → motivation/datasets → use case → business questions list (Mehakpreet).
+3. Sources, quality, constellation model (slide 8), measures, hierarchies, SCD.
+4. Load verification and performance EXPLAIN (Matthew).
+5. One slide per question (SQL + result + answer), live from `Final/olap_queries.sql`:
+   - Slide 14 Q1 roll-up (Mehakpreet)
+   - Slide 15 Q2 quarter drill (Mehakpreet)
+   - Slide 16 Q3 health slice (Matthew)
+   - Slide 17 Q4 2018 dice (Matthew)
+   - Slide 18 Q5 pivot (Matthew)
+6. Lessons and references (Matthew).
 
 ## Demo command
 

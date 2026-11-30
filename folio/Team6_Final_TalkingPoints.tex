@@ -19,7 +19,7 @@
 \begin{document}
 \maketitle
 
-Both members speak on camera. \textbf{Mehakpreet presents Q1 and Q2} (and the intro through SCD). \textbf{Matthew presents Q3 and Q4} (and load, performance, Q5 pivot, close). Every number below is on the slide or in \texttt{Final/olap\_queries.sql}.
+Both members speak on camera. \textbf{Mehakpreet presents Q1 and Q2} (and the intro through SCD). \textbf{Matthew presents Q3--Q5} (and load, performance, close). Every number below is on the slide or in \texttt{Final/olap\_queries.sql}.
 
 \section*{Mehakpreet Kaur}
 
@@ -27,7 +27,7 @@ Both members speak on camera. \textbf{Mehakpreet presents Q1 and Q2} (and the in
 \begin{itemize}
   \item Team 6 final project: Automated Detection of Temporal Compliance Drift in Privacy Policies.
   \item Name the corpora once: Princeton--Leuven and GKC-CI.
-  \item Say the demo split once: you run questions 1 and 2; Matthew runs 3 and 4.
+  \item Say the demo split once: you run questions 1 and 2; Matthew runs 3--5.
 \end{itemize}
 
 \slide{2}{Problem statement}
@@ -35,37 +35,30 @@ Both members speak on camera. \textbf{Mehakpreet presents Q1 and Q2} (and the in
   \item Policies are rewritten often, but a raw comparison flags every edit, from a quote mark to a new data flow.
   \item We need a warehouse that separates substantive changes from formatting-only ones, by site, category, and date.
   \item Compliance drift: the growing gap between what a policy says and what users and rules expect.
-  \item Why it is hard: captures are uneven in time, sites belong to several categories, and a site's file type changes between versions.
   \item Scope: 100 sites, 21 categories, 2,196 snapshots, and 1,760 GKC-CI annotations.
 \end{itemize}
 
 \slide{3}{Why it matters --- and why we are doing this}
 \begin{itemize}
-  \item Why it matters: policies doubled in length and rose a reading grade; GDPR drove 2018 rewrites; policies under-disclose tracking (Amos et al., 2021; Linden et al., 2020).
-  \item Why we are doing this: reviewers cannot reread every archive; time questions need roll-up, drill-down, slice, and dice on a dated warehouse.
-  \item Datasets: Princeton--Leuven cut (100 sites, 1998--2019, 2,196 snapshots) and GKC-CI (1,760 annotations on overlapping snapshots).
+  \item Why it matters: length/readability growth; GDPR-era rewrites; under-disclosure (Amos et al., 2021; Linden et al., 2020).
+  \item Why we are doing this: time questions need roll-up, drill-down, slice, and dice on a dated warehouse.
+  \item Datasets: Princeton--Leuven cut and GKC-CI annotations.
 \end{itemize}
 
 \slide{4}{Business use case}
 \begin{itemize}
-  \item Beneficiaries: compliance leads, privacy counsel, health-sector reviewers, and domain owners who cannot reread every archived policy.
+  \item Beneficiaries: compliance leads, privacy counsel, health-sector reviewers, and domain owners.
   \item Grain: one row per privacy-policy snapshot for a site.
 \end{itemize}
 
 \slide{5}{Business questions}
 \begin{itemize}
-  \item Name who benefits, then the question. Do not name a speaker on this slide; answers return on slide 14.
-  \item Q1 --- benefits a \textbf{compliance lead}: when do policies change in substance, not only in format?
-  \item Q2 --- benefits \textbf{privacy counsel}: in the peak year, which quarters drove the change?
-  \item Q3 --- benefits a \textbf{health-sector reviewer}: are health revisions mostly material, or mostly formatting?
-  \item Q4 --- benefits \textbf{domain owners}: in 2018, how did business and IT share substantive change?
-  \item Q5 --- benefits an \textbf{annotation QA lead}: is GKC-CI movement above the same-text noise floor?
+  \item Name who benefits, then the question. Answers and SQL return on slides 14--18.
 \end{itemize}
 
 \slide{6}{Sources and ETL}
 \begin{itemize}
   \item Four CSV files, nine warehouse tables. \texttt{etl\_reject} is not a warehouse table (0 rows).
-  \item Keys looked up from natural keys and codes, not display labels.
 \end{itemize}
 
 \slide{7}{Data-quality fixes}
@@ -76,7 +69,7 @@ Both members speak on camera. \textbf{Mehakpreet presents Q1 and Q2} (and the in
 \slide{8}{Dimensional model}
 \begin{itemize}
   \item Walk the constellation diagram: two facts share conformed \texttt{dim\_date} and \texttt{dim\_site}; dashed bridge is weight $1/n$.
-  \item Grain: one snapshot row per site capture; one annotation row per GKC-CI parameter. Cuboids 48 and 72.
+  \item Cuboids 48 and 72.
 \end{itemize}
 
 \slide{9}{Measures and substantive change}
@@ -86,27 +79,20 @@ Both members speak on camera. \textbf{Mehakpreet presents Q1 and Q2} (and the in
 
 \slide{10}{Hierarchies and cuboids}
 \begin{itemize}
-  \item Half is a level. Cuboids 48 and 72. Year-qualified \texttt{year\_month}, \texttt{year\_quarter}, \texttt{year\_half}.
+  \item Half is a level. Cuboids 48 and 72.
 \end{itemize}
 
 \slide{11}{SCD and natural keys}
 \begin{itemize}
-  \item Type 2 \texttt{file\_type}; Type 1 category and domain; Type 0 codes. \texttt{site\_id}, \texttt{ease\_code}, \texttt{group\_code} are natural keys.
-  \item Hand off to Matthew for load, performance, and Q3--Q4.
-\end{itemize}
-
-\subsection*{Live demo --- Mehakpreet (Q1--Q2)}
-\begin{itemize}
-  \item Q1: say ``for the compliance lead,'' run the year roll-up. Point to 2018 = 83 of 123. Infer: schedule deeper review around 2018-scale years.
-  \item Q1b: drill to half. 2018A = 43, 2018B = 40.
-  \item Q2: say ``for privacy counsel,'' drill to quarter. Q2 = 41, Q4 = 37. Infer: GDPR timing sits in Q2; counsel should pull Q2 and Q4 captures first.
+  \item Type 2 \texttt{file\_type}; Type 1 category and domain; Type 0 codes.
+  \item Hand off to Matthew for load and performance, then return for Q1--Q2.
 \end{itemize}
 
 \section*{Matthew Ragsdale}
 
 \slide{12}{Load verification}
 \begin{itemize}
-  \item Source $=$ loaded $+$ rejected. Grain and orphans clean. 0 rejects. Bridge weights sum to 1.
+  \item Source $=$ loaded $+$ rejected. 0 rejects. Bridge weights sum to 1.
 \end{itemize}
 
 \slide{13}{Physical design and performance}
@@ -114,42 +100,39 @@ Both members speak on camera. \textbf{Mehakpreet presents Q1 and Q2} (and the in
   \item \texttt{sum\_snapshot\_year}: EXPLAIN ANALYZE 2.36~ms to 0.019~ms ($\approx 123\times$).
 \end{itemize}
 
-\subsection*{Live demo --- Matthew (Q3--Q4)}
+\section*{Live demo --- one question per slide}
+
+\slide{14}{Q1 --- Roll-up (Mehakpreet)}
 \begin{itemize}
-  \item Q3: say ``for the health-sector reviewer,'' run the health slice. 38 substantive vs 6 formatting-only on 5 sites. Infer: material change dominates, so keep health on the active watch list (not a formatting-only backlog).
-  \item Q4: say ``for domain owners,'' run the 2018 dice. Business 33.33 weighted, IT 13.00. Infer: business carried more of the 2018 rewrite load than IT on a weighted basis.
-  \item Q5 if time: noise floor 0.5--0.7 same-text vs 5.2--5.5 changed; annotation QA can trust movement on changed text.
+  \item Say ``for the compliance lead,'' run the year roll-up. 2018 = 83 of 123; half A 43 / B 40.
 \end{itemize}
 
-\slide{14}{Business questions and answers}
+\slide{15}{Q2 --- Drill-down (Mehakpreet)}
 \begin{itemize}
-  \item Recap each answer from the live demo. Mehakpreet: Q1--Q2. You: Q3--Q5.
-  \item Q1: 2018 peaks at 83 of 123; half A 43 / B 40.
-  \item Q2: Q2 41 and Q4 37.
-  \item Q3: 38 substantive vs 6 formatting-only.
-  \item Q4: business 33.33 weighted / IT 13.00.
-  \item Q5: same-text 0.5--0.7 vs changed 5.2--5.5.
+  \item Say ``for privacy counsel,'' drill to quarter. Q2 = 41, Q4 = 37.
 \end{itemize}
 
-\slide{15}{Lessons and next steps}
+\slide{16}{Q3 --- Slice (Matthew)}
 \begin{itemize}
-  \item Hash earlier; assert Type 2 and bridge checks first. Lakehouse path for the full corpus (Nambiar \& Mundra, 2022).
+  \item Health slice: 38 substantive vs 6 formatting-only --- keep health on the watch list.
 \end{itemize}
 
-\slide{16}{OLAP operations I}
+\slide{17}{Q4 --- Dice (Matthew)}
 \begin{itemize}
-  \item Show the year roll-up SQL and grid (Q1, LIVE). 2018 = 83 of 123.
-  \item Show the 2018 quarter drill (Q2). Q2 = 41, Q4 = 37. Half-year detail stays on slide 14.
+  \item 2018 dice: business 33.33 weighted / IT 13.00.
 \end{itemize}
 
-\slide{17}{OLAP operations II}
+\slide{18}{Q5 --- Pivot (Matthew)}
 \begin{itemize}
-  \item Q3 health slice: 38 substantive vs 6 formatting-only.
-  \item Q4 2018 dice: business 33.33 weighted / IT 13.00.
-  \item Q5 pivot band: same-text 0.5--0.7 vs changed 5.2--5.5.
+  \item Noise floor: same-text 0.5--0.7 vs changed 5.2--5.5.
 \end{itemize}
 
-\slide{18}{References}
+\slide{19}{Lessons and next steps}
+\begin{itemize}
+  \item Hash earlier; assert Type 2 and bridge checks first. Lakehouse path (Nambiar \& Mundra, 2022).
+\end{itemize}
+
+\slide{20}{References}
 \begin{itemize}
   \item APA 7th edition. Close and open for questions.
 \end{itemize}
