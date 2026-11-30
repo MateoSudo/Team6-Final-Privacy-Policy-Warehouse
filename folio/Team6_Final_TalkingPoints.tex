@@ -19,23 +19,40 @@
 \begin{document}
 \maketitle
 
-Both members speak on camera. \textbf{Mehakpreet presents Q1 and Q2} (and the model through SCD). \textbf{Matthew presents Q3 and Q4} (and load, performance, Q5 pivot, close). Every number below is on the slide or in \texttt{Final/olap\_queries.sql}.
+Both members speak on camera. \textbf{Mehakpreet presents Q1 and Q2} (and the intro through SCD). \textbf{Matthew presents Q3 and Q4} (and load, performance, Q5 pivot, close). Every number below is on the slide or in \texttt{Final/olap\_queries.sql}.
 
 \section*{Mehakpreet Kaur}
 
 \slide{1}{Title}
 \begin{itemize}
   \item Team 6 final project: Automated Detection of Temporal Compliance Drift in Privacy Policies.
+  \item Name the corpora once: Princeton--Leuven and GKC-CI.
   \item Say the demo split once: you run questions 1 and 2; Matthew runs 3 and 4.
 \end{itemize}
 
-\slide{2}{Business use case}
+\slide{2}{Problem statement}
 \begin{itemize}
-  \item Beneficiaries: compliance leads, privacy counsel, health-sector reviewers, and domain owners who cannot reread every archived policy (Amos et al., 2021; Linden et al., 2020).
+  \item Policies are rewritten often, but a raw comparison flags every edit, from a quote mark to a new data flow.
+  \item We need a warehouse that separates substantive changes from formatting-only ones, by site, category, and date.
+  \item Compliance drift: the growing gap between what a policy says and what users and rules expect.
+  \item Why it is hard: captures are uneven in time, sites belong to several categories, and a site's file type changes between versions.
+  \item Scope: 100 sites, 21 categories, 2,196 snapshots, and 1,760 GKC-CI annotations.
+\end{itemize}
+
+\slide{3}{Why it matters --- and why we are doing this}
+\begin{itemize}
+  \item Why it matters: policies doubled in length and rose a reading grade; GDPR drove 2018 rewrites; policies under-disclose tracking (Amos et al., 2021; Linden et al., 2020).
+  \item Why we are doing this: reviewers cannot reread every archive; time questions need roll-up, drill-down, slice, and dice on a dated warehouse.
+  \item Datasets: Princeton--Leuven cut (100 sites, 1998--2019, 2,196 snapshots) and GKC-CI (1,760 annotations on overlapping snapshots).
+\end{itemize}
+
+\slide{4}{Business use case}
+\begin{itemize}
+  \item Beneficiaries: compliance leads, privacy counsel, health-sector reviewers, and domain owners who cannot reread every archived policy.
   \item Grain: one row per privacy-policy snapshot for a site.
 \end{itemize}
 
-\slide{3}{Business questions}
+\slide{5}{Business questions}
 \begin{itemize}
   \item Name who benefits, then the question. You own Q1--Q2; Matthew owns Q3--Q4.
   \item Q1 (you) --- benefits a \textbf{compliance lead} setting review cadence: when do policies change in substance, not only in format?
@@ -45,33 +62,33 @@ Both members speak on camera. \textbf{Mehakpreet presents Q1 and Q2} (and the mo
   \item Q5 (Matthew) --- benefits an \textbf{annotation QA lead}: is GKC-CI movement above the same-text noise floor?
 \end{itemize}
 
-\slide{4}{Sources and ETL}
+\slide{6}{Sources and ETL}
 \begin{itemize}
   \item Four CSV files, nine warehouse tables. \texttt{etl\_reject} is not a warehouse table (0 rows).
   \item Keys looked up from natural keys and codes, not display labels.
 \end{itemize}
 
-\slide{5}{Data-quality fixes}
+\slide{7}{Data-quality fixes}
 \begin{itemize}
   \item Null Alexa (779); ease blanks to UNKNOWN (78); tag mismatch (243); formatting-only (66); parked kept (47).
 \end{itemize}
 
-\slide{6}{Dimensional model}
+\slide{8}{Dimensional model}
 \begin{itemize}
   \item Constellation; bridge weight $1/n$; date day$\rightarrow$month$\rightarrow$quarter$\rightarrow$half$\rightarrow$year (Ahmed et al., 2020).
 \end{itemize}
 
-\slide{7}{Measures and substantive change}
+\slide{9}{Measures and substantive change}
 \begin{itemize}
   \item Substantive $=$ normalized-text SHA-1 change. 1,024 of 1,090 raw changes are substantive.
 \end{itemize}
 
-\slide{8}{Hierarchies and cuboids}
+\slide{10}{Hierarchies and cuboids}
 \begin{itemize}
   \item Half is a level. Cuboids 48 and 72. Year-qualified \texttt{year\_month}, \texttt{year\_quarter}, \texttt{year\_half}.
 \end{itemize}
 
-\slide{9}{SCD and natural keys}
+\slide{11}{SCD and natural keys}
 \begin{itemize}
   \item Type 2 \texttt{file\_type}; Type 1 category and domain; Type 0 codes. \texttt{site\_id}, \texttt{ease\_code}, \texttt{group\_code} are natural keys.
   \item Hand off to Matthew for load, performance, and Q3--Q4.
@@ -86,17 +103,17 @@ Both members speak on camera. \textbf{Mehakpreet presents Q1 and Q2} (and the mo
 
 \section*{Matthew Ragsdale}
 
-\slide{10}{Load verification}
+\slide{12}{Load verification}
 \begin{itemize}
-  \item Source $=$ loaded $+$ rejected. Grain and orphans clean. 0 rejects.
+  \item Source $=$ loaded $+$ rejected. Grain and orphans clean. 0 rejects. Bridge weights sum to 1.
 \end{itemize}
 
-\slide{11}{Physical design and performance}
+\slide{13}{Physical design and performance}
 \begin{itemize}
   \item \texttt{sum\_snapshot\_year}: EXPLAIN ANALYZE 2.36~ms to 0.019~ms ($\approx 123\times$).
 \end{itemize}
 
-\slide{12}{Demo path}
+\slide{14}{Demo path}
 \begin{itemize}
   \item Remind the split: Mehakpreet already ran Q1--Q2. You run Q3--Q4 (and Q5).
 \end{itemize}
@@ -108,12 +125,12 @@ Both members speak on camera. \textbf{Mehakpreet presents Q1 and Q2} (and the mo
   \item Q5 if time: noise floor 0.5--0.7 same-text vs 5.2--5.5 changed; annotation QA can trust movement on changed text.
 \end{itemize}
 
-\slide{13}{Lessons and next steps}
+\slide{15}{Lessons and next steps}
 \begin{itemize}
   \item Hash earlier; assert Type 2 and bridge checks first. Lakehouse path for the full corpus (Nambiar \& Mundra, 2022).
 \end{itemize}
 
-\slide{14}{References}
+\slide{16}{References}
 \begin{itemize}
   \item APA 7th edition. Close and open for questions.
 \end{itemize}
