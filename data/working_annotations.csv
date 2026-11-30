@@ -1,0 +1,1761 @@
+snapshot_id,gkc_file,gkc_group,parameter,family,sentence_prompts,valued,na,malformed,tag_mismatch
+11760,tumblr_com-2017-B,Top_N,Sender,CI information flow,160,37,123,0,0
+11760,tumblr_com-2017-B,Top_N,Recipient,CI information flow,160,60,100,0,0
+11760,tumblr_com-2017-B,Top_N,Subject,CI information flow,160,34,126,0,0
+11760,tumblr_com-2017-B,Top_N,Attribute,CI information flow,160,65,95,0,0
+11760,tumblr_com-2017-B,Top_N,Aim,Transmission principle,160,49,107,4,16
+11760,tumblr_com-2017-B,Top_N,Condition,Transmission principle,160,66,94,0,0
+11760,tumblr_com-2017-B,Top_N,Modality,Transmission principle,160,50,110,0,0
+11760,tumblr_com-2017-B,Top_N,Consequence,Transmission principle,160,33,127,0,0
+23880,bankofamerica_com-2011-A,longitudinal,Sender,CI information flow,87,21,66,0,0
+23880,bankofamerica_com-2011-A,longitudinal,Recipient,CI information flow,87,31,56,0,0
+23880,bankofamerica_com-2011-A,longitudinal,Subject,CI information flow,87,11,76,0,0
+23880,bankofamerica_com-2011-A,longitudinal,Attribute,CI information flow,87,26,61,0,0
+23880,bankofamerica_com-2011-A,longitudinal,Aim,Transmission principle,87,30,54,3,5
+23880,bankofamerica_com-2011-A,longitudinal,Condition,Transmission principle,87,33,54,0,0
+23880,bankofamerica_com-2011-A,longitudinal,Modality,Transmission principle,87,20,67,0,0
+23880,bankofamerica_com-2011-A,longitudinal,Consequence,Transmission principle,87,15,71,1,0
+23881,bankofamerica_com-2015-A,longitudinal,Sender,CI information flow,111,23,88,0,1
+23881,bankofamerica_com-2015-A,longitudinal,Recipient,CI information flow,111,27,84,0,0
+23881,bankofamerica_com-2015-A,longitudinal,Subject,CI information flow,111,10,101,0,0
+23881,bankofamerica_com-2015-A,longitudinal,Attribute,CI information flow,111,30,81,0,0
+23881,bankofamerica_com-2015-A,longitudinal,Aim,Transmission principle,111,32,76,3,11
+23881,bankofamerica_com-2015-A,longitudinal,Condition,Transmission principle,111,29,82,0,0
+23881,bankofamerica_com-2015-A,longitudinal,Modality,Transmission principle,111,27,84,0,0
+23881,bankofamerica_com-2015-A,longitudinal,Consequence,Transmission principle,111,15,95,1,0
+23882,bankofamerica_com-2012-A,longitudinal,Sender,CI information flow,96,16,80,0,0
+23882,bankofamerica_com-2012-A,longitudinal,Recipient,CI information flow,96,25,71,0,0
+23882,bankofamerica_com-2012-A,longitudinal,Subject,CI information flow,96,9,87,0,0
+23882,bankofamerica_com-2012-A,longitudinal,Attribute,CI information flow,96,27,69,0,0
+23882,bankofamerica_com-2012-A,longitudinal,Aim,Transmission principle,96,23,70,3,9
+23882,bankofamerica_com-2012-A,longitudinal,Condition,Transmission principle,96,29,67,0,0
+23882,bankofamerica_com-2012-A,longitudinal,Modality,Transmission principle,96,15,81,0,0
+23882,bankofamerica_com-2012-A,longitudinal,Consequence,Transmission principle,96,16,80,0,0
+24784,bankofamerica_com-2014-A,longitudinal,Sender,CI information flow,110,23,87,0,1
+24784,bankofamerica_com-2014-A,longitudinal,Recipient,CI information flow,110,26,83,1,0
+24784,bankofamerica_com-2014-A,longitudinal,Subject,CI information flow,110,9,101,0,0
+24784,bankofamerica_com-2014-A,longitudinal,Attribute,CI information flow,110,29,81,0,0
+24784,bankofamerica_com-2014-A,longitudinal,Aim,Transmission principle,110,31,76,3,12
+24784,bankofamerica_com-2014-A,longitudinal,Condition,Transmission principle,110,28,82,0,0
+24784,bankofamerica_com-2014-A,longitudinal,Modality,Transmission principle,110,24,86,0,0
+24784,bankofamerica_com-2014-A,longitudinal,Consequence,Transmission principle,110,13,96,1,0
+35851,digicert_com-2019-B,Top_N,Sender,CI information flow,120,29,91,0,0
+35851,digicert_com-2019-B,Top_N,Recipient,CI information flow,120,33,87,0,0
+35851,digicert_com-2019-B,Top_N,Subject,CI information flow,120,22,98,0,0
+35851,digicert_com-2019-B,Top_N,Attribute,CI information flow,120,35,85,0,0
+35851,digicert_com-2019-B,Top_N,Aim,Transmission principle,120,33,82,5,21
+35851,digicert_com-2019-B,Top_N,Condition,Transmission principle,120,34,86,0,0
+35851,digicert_com-2019-B,Top_N,Modality,Transmission principle,120,15,105,0,0
+35851,digicert_com-2019-B,Top_N,Consequence,Transmission principle,120,8,112,0,0
+60563,netflix_net-2019-B,Top_N,Sender,CI information flow,136,23,113,0,0
+60563,netflix_net-2019-B,Top_N,Recipient,CI information flow,136,35,101,0,0
+60563,netflix_net-2019-B,Top_N,Subject,CI information flow,136,16,120,0,0
+60563,netflix_net-2019-B,Top_N,Attribute,CI information flow,136,37,99,0,0
+60563,netflix_net-2019-B,Top_N,Aim,Transmission principle,136,37,94,5,16
+60563,netflix_net-2019-B,Top_N,Condition,Transmission principle,136,37,99,0,0
+60563,netflix_net-2019-B,Top_N,Modality,Transmission principle,136,27,109,0,0
+60563,netflix_net-2019-B,Top_N,Consequence,Transmission principle,136,12,122,2,0
+60846,casualgameguides_com-2019-B,Bottom_N,Sender,CI information flow,104,33,71,0,0
+60846,casualgameguides_com-2019-B,Bottom_N,Recipient,CI information flow,104,41,62,1,0
+60846,casualgameguides_com-2019-B,Bottom_N,Subject,CI information flow,104,29,75,0,0
+60846,casualgameguides_com-2019-B,Bottom_N,Attribute,CI information flow,104,47,57,0,0
+60846,casualgameguides_com-2019-B,Bottom_N,Aim,Transmission principle,104,36,67,1,6
+60846,casualgameguides_com-2019-B,Bottom_N,Condition,Transmission principle,104,37,67,0,0
+60846,casualgameguides_com-2019-B,Bottom_N,Modality,Transmission principle,104,33,70,1,0
+60846,casualgameguides_com-2019-B,Bottom_N,Consequence,Transmission principle,104,6,96,2,0
+68770,nsf_gov-2019-A,longitudinal,Sender,CI information flow,73,14,59,0,0
+68770,nsf_gov-2019-A,longitudinal,Recipient,CI information flow,73,17,56,0,0
+68770,nsf_gov-2019-A,longitudinal,Subject,CI information flow,73,15,58,0,0
+68770,nsf_gov-2019-A,longitudinal,Attribute,CI information flow,73,28,45,0,0
+68770,nsf_gov-2019-A,longitudinal,Aim,Transmission principle,73,17,55,1,6
+68770,nsf_gov-2019-A,longitudinal,Condition,Transmission principle,73,22,50,1,0
+68770,nsf_gov-2019-A,longitudinal,Modality,Transmission principle,73,7,66,0,0
+68770,nsf_gov-2019-A,longitudinal,Consequence,Transmission principle,73,7,65,1,0
+69060,comx-computers_co_za-2017-A,Bottom_N,Sender,CI information flow,31,5,26,0,0
+69060,comx-computers_co_za-2017-A,Bottom_N,Recipient,CI information flow,31,6,25,0,0
+69060,comx-computers_co_za-2017-A,Bottom_N,Subject,CI information flow,31,5,26,0,0
+69060,comx-computers_co_za-2017-A,Bottom_N,Attribute,CI information flow,31,11,20,0,0
+69060,comx-computers_co_za-2017-A,Bottom_N,Aim,Transmission principle,31,11,20,0,1
+69060,comx-computers_co_za-2017-A,Bottom_N,Condition,Transmission principle,31,11,20,0,0
+69060,comx-computers_co_za-2017-A,Bottom_N,Modality,Transmission principle,31,4,27,0,0
+69060,comx-computers_co_za-2017-A,Bottom_N,Consequence,Transmission principle,31,2,28,1,0
+103754,squiglysplayhouse_com-2018-B,Bottom_N,Sender,CI information flow,40,1,39,0,0
+103754,squiglysplayhouse_com-2018-B,Bottom_N,Recipient,CI information flow,40,10,30,0,0
+103754,squiglysplayhouse_com-2018-B,Bottom_N,Subject,CI information flow,40,5,35,0,0
+103754,squiglysplayhouse_com-2018-B,Bottom_N,Attribute,CI information flow,40,12,28,0,0
+103754,squiglysplayhouse_com-2018-B,Bottom_N,Aim,Transmission principle,40,10,30,0,0
+103754,squiglysplayhouse_com-2018-B,Bottom_N,Condition,Transmission principle,40,13,27,0,0
+103754,squiglysplayhouse_com-2018-B,Bottom_N,Modality,Transmission principle,40,3,37,0,0
+103754,squiglysplayhouse_com-2018-B,Bottom_N,Consequence,Transmission principle,40,4,36,0,0
+130500,englishlearner_com-2010-B,Bottom_N,Sender,CI information flow,24,1,23,0,0
+130500,englishlearner_com-2010-B,Bottom_N,Recipient,CI information flow,24,2,22,0,0
+130500,englishlearner_com-2010-B,Bottom_N,Subject,CI information flow,24,1,23,0,0
+130500,englishlearner_com-2010-B,Bottom_N,Attribute,CI information flow,24,4,20,0,0
+130500,englishlearner_com-2010-B,Bottom_N,Aim,Transmission principle,24,4,20,0,0
+130500,englishlearner_com-2010-B,Bottom_N,Condition,Transmission principle,24,7,17,0,0
+130500,englishlearner_com-2010-B,Bottom_N,Modality,Transmission principle,24,1,23,0,0
+130500,englishlearner_com-2010-B,Bottom_N,Consequence,Transmission principle,24,3,21,0,0
+152622,geico_com-2001-A,longitudinal,Sender,CI information flow,15,0,15,0,0
+152622,geico_com-2001-A,longitudinal,Recipient,CI information flow,15,3,12,0,0
+152622,geico_com-2001-A,longitudinal,Subject,CI information flow,15,2,13,0,0
+152622,geico_com-2001-A,longitudinal,Attribute,CI information flow,15,2,13,0,0
+152622,geico_com-2001-A,longitudinal,Aim,Transmission principle,15,2,13,0,1
+152622,geico_com-2001-A,longitudinal,Condition,Transmission principle,15,4,11,0,0
+152622,geico_com-2001-A,longitudinal,Modality,Transmission principle,15,1,14,0,0
+152622,geico_com-2001-A,longitudinal,Consequence,Transmission principle,15,0,15,0,0
+152623,geico_com-2002-A,longitudinal,Sender,CI information flow,28,5,23,0,0
+152623,geico_com-2002-A,longitudinal,Recipient,CI information flow,28,10,18,0,0
+152623,geico_com-2002-A,longitudinal,Subject,CI information flow,28,7,21,0,0
+152623,geico_com-2002-A,longitudinal,Attribute,CI information flow,28,9,19,0,0
+152623,geico_com-2002-A,longitudinal,Aim,Transmission principle,28,6,21,1,3
+152623,geico_com-2002-A,longitudinal,Condition,Transmission principle,28,9,19,0,0
+152623,geico_com-2002-A,longitudinal,Modality,Transmission principle,28,6,22,0,0
+152623,geico_com-2002-A,longitudinal,Consequence,Transmission principle,28,0,28,0,0
+152625,geico_com-2000-B,longitudinal,Sender,CI information flow,15,0,15,0,0
+152625,geico_com-2000-B,longitudinal,Recipient,CI information flow,15,3,12,0,0
+152625,geico_com-2000-B,longitudinal,Subject,CI information flow,15,2,13,0,0
+152625,geico_com-2000-B,longitudinal,Attribute,CI information flow,15,2,13,0,0
+152625,geico_com-2000-B,longitudinal,Aim,Transmission principle,15,2,13,0,1
+152625,geico_com-2000-B,longitudinal,Condition,Transmission principle,15,4,11,0,0
+152625,geico_com-2000-B,longitudinal,Modality,Transmission principle,15,1,14,0,0
+152625,geico_com-2000-B,longitudinal,Consequence,Transmission principle,15,0,15,0,0
+152627,geico_com-2003-A,longitudinal,Sender,CI information flow,35,6,29,0,0
+152627,geico_com-2003-A,longitudinal,Recipient,CI information flow,35,12,23,0,0
+152627,geico_com-2003-A,longitudinal,Subject,CI information flow,35,6,29,0,0
+152627,geico_com-2003-A,longitudinal,Attribute,CI information flow,35,11,24,0,0
+152627,geico_com-2003-A,longitudinal,Aim,Transmission principle,35,9,26,0,2
+152627,geico_com-2003-A,longitudinal,Condition,Transmission principle,35,14,21,0,0
+152627,geico_com-2003-A,longitudinal,Modality,Transmission principle,35,8,27,0,0
+152627,geico_com-2003-A,longitudinal,Consequence,Transmission principle,35,1,34,0,0
+167261,infodriveindia_com-2019-A,Bottom_N,Sender,CI information flow,42,7,35,0,0
+167261,infodriveindia_com-2019-A,Bottom_N,Recipient,CI information flow,42,9,33,0,0
+167261,infodriveindia_com-2019-A,Bottom_N,Subject,CI information flow,42,3,39,0,0
+167261,infodriveindia_com-2019-A,Bottom_N,Attribute,CI information flow,42,8,34,0,0
+167261,infodriveindia_com-2019-A,Bottom_N,Aim,Transmission principle,42,9,30,3,3
+167261,infodriveindia_com-2019-A,Bottom_N,Condition,Transmission principle,42,19,23,0,0
+167261,infodriveindia_com-2019-A,Bottom_N,Modality,Transmission principle,42,7,35,0,0
+167261,infodriveindia_com-2019-A,Bottom_N,Consequence,Transmission principle,42,6,36,0,0
+203480,theitdepot_com-2017-A,Bottom_N,Sender,CI information flow,55,8,47,0,0
+203480,theitdepot_com-2017-A,Bottom_N,Recipient,CI information flow,55,6,49,0,0
+203480,theitdepot_com-2017-A,Bottom_N,Subject,CI information flow,55,11,44,0,0
+203480,theitdepot_com-2017-A,Bottom_N,Attribute,CI information flow,55,12,43,0,0
+203480,theitdepot_com-2017-A,Bottom_N,Aim,Transmission principle,55,15,39,1,2
+203480,theitdepot_com-2017-A,Bottom_N,Condition,Transmission principle,55,22,33,0,0
+203480,theitdepot_com-2017-A,Bottom_N,Modality,Transmission principle,55,6,49,0,0
+203480,theitdepot_com-2017-A,Bottom_N,Consequence,Transmission principle,55,11,44,0,0
+209585,discovercircuits_com-2019-B,Bottom_N,Sender,CI information flow,18,2,16,0,0
+209585,discovercircuits_com-2019-B,Bottom_N,Recipient,CI information flow,18,5,13,0,0
+209585,discovercircuits_com-2019-B,Bottom_N,Subject,CI information flow,18,1,17,0,0
+209585,discovercircuits_com-2019-B,Bottom_N,Attribute,CI information flow,18,6,12,0,0
+209585,discovercircuits_com-2019-B,Bottom_N,Aim,Transmission principle,18,4,14,0,0
+209585,discovercircuits_com-2019-B,Bottom_N,Condition,Transmission principle,18,2,16,0,0
+209585,discovercircuits_com-2019-B,Bottom_N,Modality,Transmission principle,18,1,17,0,0
+209585,discovercircuits_com-2019-B,Bottom_N,Consequence,Transmission principle,18,0,18,0,0
+210138,doi_org-2019-B,Top_N,Sender,CI information flow,14,0,14,0,0
+210138,doi_org-2019-B,Top_N,Recipient,CI information flow,14,5,9,0,0
+210138,doi_org-2019-B,Top_N,Subject,CI information flow,14,0,14,0,0
+210138,doi_org-2019-B,Top_N,Attribute,CI information flow,14,5,9,0,0
+210138,doi_org-2019-B,Top_N,Aim,Transmission principle,14,5,9,0,0
+210138,doi_org-2019-B,Top_N,Condition,Transmission principle,14,3,11,0,0
+210138,doi_org-2019-B,Top_N,Modality,Transmission principle,14,2,12,0,0
+210138,doi_org-2019-B,Top_N,Consequence,Transmission principle,14,1,13,0,0
+212496,12wbt_com-2019-B,Bottom_N,Sender,CI information flow,112,24,88,0,0
+212496,12wbt_com-2019-B,Bottom_N,Recipient,CI information flow,112,37,75,0,0
+212496,12wbt_com-2019-B,Bottom_N,Subject,CI information flow,112,27,85,0,0
+212496,12wbt_com-2019-B,Bottom_N,Attribute,CI information flow,112,41,71,0,0
+212496,12wbt_com-2019-B,Bottom_N,Aim,Transmission principle,112,30,76,6,9
+212496,12wbt_com-2019-B,Bottom_N,Condition,Transmission principle,112,39,73,0,0
+212496,12wbt_com-2019-B,Bottom_N,Modality,Transmission principle,112,27,85,0,0
+212496,12wbt_com-2019-B,Bottom_N,Consequence,Transmission principle,112,15,96,1,0
+213226,gicare_com-2019-B,Bottom_N,Sender,CI information flow,136,45,91,0,0
+213226,gicare_com-2019-B,Bottom_N,Recipient,CI information flow,136,55,81,0,0
+213226,gicare_com-2019-B,Bottom_N,Subject,CI information flow,136,41,95,0,0
+213226,gicare_com-2019-B,Bottom_N,Attribute,CI information flow,136,55,81,0,0
+213226,gicare_com-2019-B,Bottom_N,Aim,Transmission principle,136,63,72,1,6
+213226,gicare_com-2019-B,Bottom_N,Condition,Transmission principle,136,26,110,0,0
+213226,gicare_com-2019-B,Bottom_N,Modality,Transmission principle,136,52,84,0,0
+213226,gicare_com-2019-B,Bottom_N,Consequence,Transmission principle,136,9,127,0,0
+218569,youtube_com-2013-A,longitudinal,Sender,CI information flow,101,16,85,0,0
+218569,youtube_com-2013-A,longitudinal,Recipient,CI information flow,101,35,66,0,0
+218569,youtube_com-2013-A,longitudinal,Subject,CI information flow,101,21,80,0,0
+218569,youtube_com-2013-A,longitudinal,Attribute,CI information flow,101,39,61,1,0
+218569,youtube_com-2013-A,longitudinal,Aim,Transmission principle,101,28,68,5,7
+218569,youtube_com-2013-A,longitudinal,Condition,Transmission principle,101,37,64,0,0
+218569,youtube_com-2013-A,longitudinal,Modality,Transmission principle,101,29,72,0,0
+218569,youtube_com-2013-A,longitudinal,Consequence,Transmission principle,101,14,87,0,0
+218571,youtube_com-2014-A,longitudinal,Sender,CI information flow,105,17,88,0,0
+218571,youtube_com-2014-A,longitudinal,Recipient,CI information flow,105,35,70,0,0
+218571,youtube_com-2014-A,longitudinal,Subject,CI information flow,105,22,83,0,0
+218571,youtube_com-2014-A,longitudinal,Attribute,CI information flow,105,39,66,0,0
+218571,youtube_com-2014-A,longitudinal,Aim,Transmission principle,105,27,75,3,5
+218571,youtube_com-2014-A,longitudinal,Condition,Transmission principle,105,36,69,0,0
+218571,youtube_com-2014-A,longitudinal,Modality,Transmission principle,105,28,77,0,0
+218571,youtube_com-2014-A,longitudinal,Consequence,Transmission principle,105,15,90,0,0
+218573,youtube_com-2015-A,longitudinal,Sender,CI information flow,117,19,98,0,0
+218573,youtube_com-2015-A,longitudinal,Recipient,CI information flow,117,37,80,0,0
+218573,youtube_com-2015-A,longitudinal,Subject,CI information flow,117,23,94,0,0
+218573,youtube_com-2015-A,longitudinal,Attribute,CI information flow,117,45,72,0,0
+218573,youtube_com-2015-A,longitudinal,Aim,Transmission principle,117,32,82,3,8
+218573,youtube_com-2015-A,longitudinal,Condition,Transmission principle,117,43,74,0,0
+218573,youtube_com-2015-A,longitudinal,Modality,Transmission principle,117,28,89,0,0
+218573,youtube_com-2015-A,longitudinal,Consequence,Transmission principle,117,15,102,0,0
+218574,youtube_com-2016-B,Top_N,Sender,CI information flow,119,18,101,0,0
+218574,youtube_com-2016-B,Top_N,Recipient,CI information flow,119,35,84,0,0
+218574,youtube_com-2016-B,Top_N,Subject,CI information flow,119,23,96,0,0
+218574,youtube_com-2016-B,Top_N,Attribute,CI information flow,119,47,72,0,0
+218574,youtube_com-2016-B,Top_N,Aim,Transmission principle,119,34,83,2,5
+218574,youtube_com-2016-B,Top_N,Condition,Transmission principle,119,43,76,0,0
+218574,youtube_com-2016-B,Top_N,Modality,Transmission principle,119,28,91,0,0
+218574,youtube_com-2016-B,Top_N,Consequence,Transmission principle,119,15,104,0,0
+218575,youtube_com-2016-A,longitudinal,Sender,CI information flow,119,18,101,0,0
+218575,youtube_com-2016-A,longitudinal,Recipient,CI information flow,119,35,84,0,0
+218575,youtube_com-2016-A,longitudinal,Subject,CI information flow,119,23,96,0,0
+218575,youtube_com-2016-A,longitudinal,Attribute,CI information flow,119,47,72,0,0
+218575,youtube_com-2016-A,longitudinal,Aim,Transmission principle,119,33,84,2,5
+218575,youtube_com-2016-A,longitudinal,Condition,Transmission principle,119,44,75,0,0
+218575,youtube_com-2016-A,longitudinal,Modality,Transmission principle,119,26,93,0,0
+218575,youtube_com-2016-A,longitudinal,Consequence,Transmission principle,119,16,103,0,0
+223102,wordpress_com-2019-B,Top_N,Sender,CI information flow,236,56,180,0,0
+223102,wordpress_com-2019-B,Top_N,Recipient,CI information flow,236,81,155,0,0
+223102,wordpress_com-2019-B,Top_N,Subject,CI information flow,236,58,178,0,0
+223102,wordpress_com-2019-B,Top_N,Attribute,CI information flow,236,79,156,1,0
+223102,wordpress_com-2019-B,Top_N,Aim,Transmission principle,236,67,157,12,22
+223102,wordpress_com-2019-B,Top_N,Condition,Transmission principle,236,83,153,0,0
+223102,wordpress_com-2019-B,Top_N,Modality,Transmission principle,236,56,180,0,0
+223102,wordpress_com-2019-B,Top_N,Consequence,Transmission principle,236,29,207,0,0
+226751,vimeo_com-2018-B,Top_N,Sender,CI information flow,214,47,167,0,0
+226751,vimeo_com-2018-B,Top_N,Recipient,CI information flow,214,75,139,0,0
+226751,vimeo_com-2018-B,Top_N,Subject,CI information flow,214,58,156,0,0
+226751,vimeo_com-2018-B,Top_N,Attribute,CI information flow,214,73,140,1,0
+226751,vimeo_com-2018-B,Top_N,Aim,Transmission principle,214,39,171,4,17
+226751,vimeo_com-2018-B,Top_N,Condition,Transmission principle,214,76,137,1,0
+226751,vimeo_com-2018-B,Top_N,Modality,Transmission principle,214,66,148,0,0
+226751,vimeo_com-2018-B,Top_N,Consequence,Transmission principle,214,23,189,2,0
+283959,hp_com-2015-B,Top_N,Sender,CI information flow,168,31,137,0,2
+283959,hp_com-2015-B,Top_N,Recipient,CI information flow,168,42,126,0,0
+283959,hp_com-2015-B,Top_N,Subject,CI information flow,168,19,149,0,0
+283959,hp_com-2015-B,Top_N,Attribute,CI information flow,168,39,129,0,0
+283959,hp_com-2015-B,Top_N,Aim,Transmission principle,168,29,134,5,11
+283959,hp_com-2015-B,Top_N,Condition,Transmission principle,168,36,132,0,0
+283959,hp_com-2015-B,Top_N,Modality,Transmission principle,168,38,129,1,1
+283959,hp_com-2015-B,Top_N,Consequence,Transmission principle,168,12,155,1,1
+295061,greenlivingtips_com-2017-A,Bottom_N,Sender,CI information flow,25,2,23,0,0
+295061,greenlivingtips_com-2017-A,Bottom_N,Recipient,CI information flow,25,6,19,0,0
+295061,greenlivingtips_com-2017-A,Bottom_N,Subject,CI information flow,25,3,22,0,0
+295061,greenlivingtips_com-2017-A,Bottom_N,Attribute,CI information flow,25,7,18,0,0
+295061,greenlivingtips_com-2017-A,Bottom_N,Aim,Transmission principle,25,8,17,0,2
+295061,greenlivingtips_com-2017-A,Bottom_N,Condition,Transmission principle,25,6,19,0,0
+295061,greenlivingtips_com-2017-A,Bottom_N,Modality,Transmission principle,25,2,23,0,0
+295061,greenlivingtips_com-2017-A,Bottom_N,Consequence,Transmission principle,25,3,22,0,0
+312448,download32_com-2018-B,Bottom_N,Sender,CI information flow,9,1,8,0,0
+312448,download32_com-2018-B,Bottom_N,Recipient,CI information flow,9,1,8,0,0
+312448,download32_com-2018-B,Bottom_N,Subject,CI information flow,9,1,8,0,0
+312448,download32_com-2018-B,Bottom_N,Attribute,CI information flow,9,2,7,0,0
+312448,download32_com-2018-B,Bottom_N,Aim,Transmission principle,9,3,6,0,0
+312448,download32_com-2018-B,Bottom_N,Condition,Transmission principle,9,1,8,0,0
+312448,download32_com-2018-B,Bottom_N,Modality,Transmission principle,9,1,8,0,0
+312448,download32_com-2018-B,Bottom_N,Consequence,Transmission principle,9,0,9,0,0
+328469,bighip_com-2012-B,Bottom_N,Sender,CI information flow,35,2,33,0,0
+328469,bighip_com-2012-B,Bottom_N,Recipient,CI information flow,35,5,30,0,0
+328469,bighip_com-2012-B,Bottom_N,Subject,CI information flow,35,1,34,0,0
+328469,bighip_com-2012-B,Bottom_N,Attribute,CI information flow,35,9,26,0,0
+328469,bighip_com-2012-B,Bottom_N,Aim,Transmission principle,35,11,23,1,5
+328469,bighip_com-2012-B,Bottom_N,Condition,Transmission principle,35,5,30,0,0
+328469,bighip_com-2012-B,Bottom_N,Modality,Transmission principle,35,0,35,0,0
+328469,bighip_com-2012-B,Bottom_N,Consequence,Transmission principle,35,3,32,0,0
+340093,yahoo_com-2000-B,longitudinal,Sender,CI information flow,77,6,71,0,0
+340093,yahoo_com-2000-B,longitudinal,Recipient,CI information flow,77,8,69,0,0
+340093,yahoo_com-2000-B,longitudinal,Subject,CI information flow,77,2,75,0,0
+340093,yahoo_com-2000-B,longitudinal,Attribute,CI information flow,77,6,71,0,0
+340093,yahoo_com-2000-B,longitudinal,Aim,Transmission principle,77,5,71,1,2
+340093,yahoo_com-2000-B,longitudinal,Condition,Transmission principle,77,12,65,0,0
+340093,yahoo_com-2000-B,longitudinal,Modality,Transmission principle,77,4,73,0,0
+340093,yahoo_com-2000-B,longitudinal,Consequence,Transmission principle,77,0,77,0,0
+340095,yahoo_com-2001-A,longitudinal,Sender,CI information flow,77,6,71,0,0
+340095,yahoo_com-2001-A,longitudinal,Recipient,CI information flow,77,9,68,0,0
+340095,yahoo_com-2001-A,longitudinal,Subject,CI information flow,77,3,74,0,0
+340095,yahoo_com-2001-A,longitudinal,Attribute,CI information flow,77,5,72,0,0
+340095,yahoo_com-2001-A,longitudinal,Aim,Transmission principle,77,4,73,0,0
+340095,yahoo_com-2001-A,longitudinal,Condition,Transmission principle,77,12,64,1,1
+340095,yahoo_com-2001-A,longitudinal,Modality,Transmission principle,77,4,73,0,0
+340095,yahoo_com-2001-A,longitudinal,Consequence,Transmission principle,77,0,76,1,0
+340096,yahoo_com-2002-A,longitudinal,Sender,CI information flow,115,7,108,0,0
+340096,yahoo_com-2002-A,longitudinal,Recipient,CI information flow,115,12,103,0,0
+340096,yahoo_com-2002-A,longitudinal,Subject,CI information flow,115,12,102,1,0
+340096,yahoo_com-2002-A,longitudinal,Attribute,CI information flow,115,16,99,0,0
+340096,yahoo_com-2002-A,longitudinal,Aim,Transmission principle,115,11,101,3,4
+340096,yahoo_com-2002-A,longitudinal,Condition,Transmission principle,115,26,89,0,0
+340096,yahoo_com-2002-A,longitudinal,Modality,Transmission principle,115,8,107,0,0
+340096,yahoo_com-2002-A,longitudinal,Consequence,Transmission principle,115,3,112,0,0
+340098,yahoo_com-2003-A,longitudinal,Sender,CI information flow,115,8,107,0,0
+340098,yahoo_com-2003-A,longitudinal,Recipient,CI information flow,115,13,102,0,0
+340098,yahoo_com-2003-A,longitudinal,Subject,CI information flow,115,12,103,0,0
+340098,yahoo_com-2003-A,longitudinal,Attribute,CI information flow,115,15,100,0,0
+340098,yahoo_com-2003-A,longitudinal,Aim,Transmission principle,115,12,103,0,1
+340098,yahoo_com-2003-A,longitudinal,Condition,Transmission principle,115,27,88,0,0
+340098,yahoo_com-2003-A,longitudinal,Modality,Transmission principle,115,9,106,0,0
+340098,yahoo_com-2003-A,longitudinal,Consequence,Transmission principle,115,2,113,0,0
+340100,yahoo_com-2005-A,longitudinal,Sender,CI information flow,118,8,110,0,0
+340100,yahoo_com-2005-A,longitudinal,Recipient,CI information flow,118,12,106,0,0
+340100,yahoo_com-2005-A,longitudinal,Subject,CI information flow,118,14,104,0,0
+340100,yahoo_com-2005-A,longitudinal,Attribute,CI information flow,118,14,104,0,0
+340100,yahoo_com-2005-A,longitudinal,Aim,Transmission principle,118,11,106,1,2
+340100,yahoo_com-2005-A,longitudinal,Condition,Transmission principle,118,24,93,1,0
+340100,yahoo_com-2005-A,longitudinal,Modality,Transmission principle,118,8,110,0,0
+340100,yahoo_com-2005-A,longitudinal,Consequence,Transmission principle,118,3,115,0,0
+340101,yahoo_com-2004-A,longitudinal,Sender,CI information flow,115,8,107,0,0
+340101,yahoo_com-2004-A,longitudinal,Recipient,CI information flow,115,13,102,0,0
+340101,yahoo_com-2004-A,longitudinal,Subject,CI information flow,115,12,102,1,0
+340101,yahoo_com-2004-A,longitudinal,Attribute,CI information flow,115,15,99,1,1
+340101,yahoo_com-2004-A,longitudinal,Aim,Transmission principle,115,13,101,1,4
+340101,yahoo_com-2004-A,longitudinal,Condition,Transmission principle,115,25,90,0,0
+340101,yahoo_com-2004-A,longitudinal,Modality,Transmission principle,115,9,106,0,0
+340101,yahoo_com-2004-A,longitudinal,Consequence,Transmission principle,115,4,110,1,0
+340103,yahoo_com-2014-A,longitudinal,Sender,CI information flow,56,9,47,0,0
+340103,yahoo_com-2014-A,longitudinal,Recipient,CI information flow,56,17,39,0,0
+340103,yahoo_com-2014-A,longitudinal,Subject,CI information flow,56,16,40,0,0
+340103,yahoo_com-2014-A,longitudinal,Attribute,CI information flow,56,17,39,0,0
+340103,yahoo_com-2014-A,longitudinal,Aim,Transmission principle,56,13,43,0,5
+340103,yahoo_com-2014-A,longitudinal,Condition,Transmission principle,56,17,39,0,0
+340103,yahoo_com-2014-A,longitudinal,Modality,Transmission principle,56,14,42,0,0
+340103,yahoo_com-2014-A,longitudinal,Consequence,Transmission principle,56,4,52,0,0
+340104,yahoo_com-2015-A,longitudinal,Sender,CI information flow,61,8,53,0,0
+340104,yahoo_com-2015-A,longitudinal,Recipient,CI information flow,61,18,43,0,0
+340104,yahoo_com-2015-A,longitudinal,Subject,CI information flow,61,14,47,0,0
+340104,yahoo_com-2015-A,longitudinal,Attribute,CI information flow,61,17,44,0,0
+340104,yahoo_com-2015-A,longitudinal,Aim,Transmission principle,61,12,47,2,3
+340104,yahoo_com-2015-A,longitudinal,Condition,Transmission principle,61,18,42,1,0
+340104,yahoo_com-2015-A,longitudinal,Modality,Transmission principle,61,14,47,0,0
+340104,yahoo_com-2015-A,longitudinal,Consequence,Transmission principle,61,3,58,0,0
+340107,yahoo_com-2017-A,longitudinal,Sender,CI information flow,70,14,56,0,0
+340107,yahoo_com-2017-A,longitudinal,Recipient,CI information flow,70,19,51,0,0
+340107,yahoo_com-2017-A,longitudinal,Subject,CI information flow,70,18,52,0,0
+340107,yahoo_com-2017-A,longitudinal,Attribute,CI information flow,70,21,49,0,0
+340107,yahoo_com-2017-A,longitudinal,Aim,Transmission principle,70,15,55,0,4
+340107,yahoo_com-2017-A,longitudinal,Condition,Transmission principle,70,23,47,0,0
+340107,yahoo_com-2017-A,longitudinal,Modality,Transmission principle,70,21,49,0,0
+340107,yahoo_com-2017-A,longitudinal,Consequence,Transmission principle,70,4,66,0,0
+340109,yahoo_com-2016-A,longitudinal,Sender,CI information flow,70,9,60,1,0
+340109,yahoo_com-2016-A,longitudinal,Recipient,CI information flow,70,18,52,0,0
+340109,yahoo_com-2016-A,longitudinal,Subject,CI information flow,70,16,54,0,0
+340109,yahoo_com-2016-A,longitudinal,Attribute,CI information flow,70,16,54,0,0
+340109,yahoo_com-2016-A,longitudinal,Aim,Transmission principle,70,14,55,1,3
+340109,yahoo_com-2016-A,longitudinal,Condition,Transmission principle,70,21,49,0,0
+340109,yahoo_com-2016-A,longitudinal,Modality,Transmission principle,70,18,52,0,0
+340109,yahoo_com-2016-A,longitudinal,Consequence,Transmission principle,70,5,65,0,0
+340110,yahoo_com-2018-A,Top_N,Sender,CI information flow,70,13,57,0,0
+340110,yahoo_com-2018-A,Top_N,Recipient,CI information flow,70,19,51,0,0
+340110,yahoo_com-2018-A,Top_N,Subject,CI information flow,70,18,52,0,0
+340110,yahoo_com-2018-A,Top_N,Attribute,CI information flow,70,20,50,0,0
+340110,yahoo_com-2018-A,Top_N,Aim,Transmission principle,70,15,54,1,5
+340110,yahoo_com-2018-A,Top_N,Condition,Transmission principle,70,22,48,0,0
+340110,yahoo_com-2018-A,Top_N,Modality,Transmission principle,70,20,50,0,0
+340110,yahoo_com-2018-A,Top_N,Consequence,Transmission principle,70,4,66,0,0
+347108,zemanta_com-2018-B,Top_N,Sender,CI information flow,72,10,62,0,0
+347108,zemanta_com-2018-B,Top_N,Recipient,CI information flow,72,15,57,0,0
+347108,zemanta_com-2018-B,Top_N,Subject,CI information flow,72,5,67,0,0
+347108,zemanta_com-2018-B,Top_N,Attribute,CI information flow,72,18,54,0,0
+347108,zemanta_com-2018-B,Top_N,Aim,Transmission principle,72,19,51,2,8
+347108,zemanta_com-2018-B,Top_N,Condition,Transmission principle,72,15,57,0,0
+347108,zemanta_com-2018-B,Top_N,Modality,Transmission principle,72,10,62,0,0
+347108,zemanta_com-2018-B,Top_N,Consequence,Transmission principle,72,8,64,0,0
+355111,webex_com-2019-B,Top_N,Sender,CI information flow,151,15,136,0,0
+355111,webex_com-2019-B,Top_N,Recipient,CI information flow,151,26,125,0,0
+355111,webex_com-2019-B,Top_N,Subject,CI information flow,151,15,136,0,0
+355111,webex_com-2019-B,Top_N,Attribute,CI information flow,151,29,122,0,0
+355111,webex_com-2019-B,Top_N,Aim,Transmission principle,151,33,117,1,13
+355111,webex_com-2019-B,Top_N,Condition,Transmission principle,151,39,112,0,0
+355111,webex_com-2019-B,Top_N,Modality,Transmission principle,151,22,129,0,0
+355111,webex_com-2019-B,Top_N,Consequence,Transmission principle,151,8,143,0,0
+371021,wordpress_org-2019-B,Top_N,Sender,CI information flow,75,15,60,0,0
+371021,wordpress_org-2019-B,Top_N,Recipient,CI information flow,75,20,54,1,0
+371021,wordpress_org-2019-B,Top_N,Subject,CI information flow,75,11,64,0,0
+371021,wordpress_org-2019-B,Top_N,Attribute,CI information flow,75,26,49,0,0
+371021,wordpress_org-2019-B,Top_N,Aim,Transmission principle,75,19,55,1,3
+371021,wordpress_org-2019-B,Top_N,Condition,Transmission principle,75,29,46,0,0
+371021,wordpress_org-2019-B,Top_N,Modality,Transmission principle,75,16,59,0,0
+371021,wordpress_org-2019-B,Top_N,Consequence,Transmission principle,75,12,63,0,0
+374180,wp_com-2019-B,Top_N,Sender,CI information flow,236,58,178,0,0
+374180,wp_com-2019-B,Top_N,Recipient,CI information flow,236,82,154,0,0
+374180,wp_com-2019-B,Top_N,Subject,CI information flow,236,60,176,0,0
+374180,wp_com-2019-B,Top_N,Attribute,CI information flow,236,82,152,2,0
+374180,wp_com-2019-B,Top_N,Aim,Transmission principle,236,63,157,16,22
+374180,wp_com-2019-B,Top_N,Condition,Transmission principle,236,86,150,0,0
+374180,wp_com-2019-B,Top_N,Modality,Transmission principle,236,56,180,0,0
+374180,wp_com-2019-B,Top_N,Consequence,Transmission principle,236,27,208,1,0
+399838,wal-mart_com-2019-B,Top_N,Sender,CI information flow,177,37,140,0,0
+399838,wal-mart_com-2019-B,Top_N,Recipient,CI information flow,177,48,129,0,0
+399838,wal-mart_com-2019-B,Top_N,Subject,CI information flow,177,26,151,0,0
+399838,wal-mart_com-2019-B,Top_N,Attribute,CI information flow,177,47,130,0,0
+399838,wal-mart_com-2019-B,Top_N,Aim,Transmission principle,177,39,129,9,22
+399838,wal-mart_com-2019-B,Top_N,Condition,Transmission principle,177,50,127,0,0
+399838,wal-mart_com-2019-B,Top_N,Modality,Transmission principle,177,26,151,0,0
+399838,wal-mart_com-2019-B,Top_N,Consequence,Transmission principle,177,5,168,4,0
+446943,tinyurl_com-2019-B,Top_N,Sender,CI information flow,31,7,24,0,0
+446943,tinyurl_com-2019-B,Top_N,Recipient,CI information flow,31,8,23,0,0
+446943,tinyurl_com-2019-B,Top_N,Subject,CI information flow,31,3,28,0,0
+446943,tinyurl_com-2019-B,Top_N,Attribute,CI information flow,31,8,23,0,0
+446943,tinyurl_com-2019-B,Top_N,Aim,Transmission principle,31,8,23,0,1
+446943,tinyurl_com-2019-B,Top_N,Condition,Transmission principle,31,7,24,0,0
+446943,tinyurl_com-2019-B,Top_N,Modality,Transmission principle,31,8,23,0,0
+446943,tinyurl_com-2019-B,Top_N,Consequence,Transmission principle,31,2,28,1,0
+453804,timevalue_com-2017-A,Bottom_N,Sender,CI information flow,48,5,43,0,0
+453804,timevalue_com-2017-A,Bottom_N,Recipient,CI information flow,48,12,36,0,0
+453804,timevalue_com-2017-A,Bottom_N,Subject,CI information flow,48,8,40,0,0
+453804,timevalue_com-2017-A,Bottom_N,Attribute,CI information flow,48,13,35,0,0
+453804,timevalue_com-2017-A,Bottom_N,Aim,Transmission principle,48,17,30,1,3
+453804,timevalue_com-2017-A,Bottom_N,Condition,Transmission principle,48,16,32,0,0
+453804,timevalue_com-2017-A,Bottom_N,Modality,Transmission principle,48,7,41,0,0
+453804,timevalue_com-2017-A,Bottom_N,Consequence,Transmission principle,48,4,44,0,0
+468429,taaz_com-2018-B,Bottom_N,Sender,CI information flow,138,32,106,0,0
+468429,taaz_com-2018-B,Bottom_N,Recipient,CI information flow,138,53,85,0,0
+468429,taaz_com-2018-B,Bottom_N,Subject,CI information flow,138,21,117,0,0
+468429,taaz_com-2018-B,Bottom_N,Attribute,CI information flow,138,46,92,0,0
+468429,taaz_com-2018-B,Bottom_N,Aim,Transmission principle,138,49,87,2,8
+468429,taaz_com-2018-B,Bottom_N,Condition,Transmission principle,138,46,89,3,0
+468429,taaz_com-2018-B,Bottom_N,Modality,Transmission principle,138,31,107,0,0
+468429,taaz_com-2018-B,Bottom_N,Consequence,Transmission principle,138,22,116,0,0
+472250,t_co-2019-B,Top_N,Sender,CI information flow,308,74,234,0,0
+472250,t_co-2019-B,Top_N,Recipient,CI information flow,308,119,189,0,0
+472250,t_co-2019-B,Top_N,Subject,CI information flow,308,82,226,0,0
+472250,t_co-2019-B,Top_N,Attribute,CI information flow,308,141,167,0,0
+472250,t_co-2019-B,Top_N,Aim,Transmission principle,308,114,190,4,18
+472250,t_co-2019-B,Top_N,Condition,Transmission principle,308,124,181,3,0
+472250,t_co-2019-B,Top_N,Modality,Transmission principle,308,66,241,1,0
+472250,t_co-2019-B,Top_N,Consequence,Transmission principle,308,44,263,1,0
+483755,skype_com-2019-B,Top_N,Sender,CI information flow,1579,271,1307,1,1
+483755,skype_com-2019-B,Top_N,Recipient,CI information flow,1579,474,1104,1,0
+483755,skype_com-2019-B,Top_N,Subject,CI information flow,1579,267,1310,2,0
+483755,skype_com-2019-B,Top_N,Attribute,CI information flow,1579,594,983,2,0
+483755,skype_com-2019-B,Top_N,Aim,Transmission principle,1579,516,1029,34,81
+483755,skype_com-2019-B,Top_N,Condition,Transmission principle,1579,500,1076,3,0
+483755,skype_com-2019-B,Top_N,Modality,Transmission principle,1579,217,1362,0,0
+483755,skype_com-2019-B,Top_N,Consequence,Transmission principle,1579,172,1405,2,1
+485086,slideshare_net-2016-A,Top_N,Sender,CI information flow,128,42,86,0,0
+485086,slideshare_net-2016-A,Top_N,Recipient,CI information flow,128,57,71,0,0
+485086,slideshare_net-2016-A,Top_N,Subject,CI information flow,128,40,88,0,0
+485086,slideshare_net-2016-A,Top_N,Attribute,CI information flow,128,59,69,0,0
+485086,slideshare_net-2016-A,Top_N,Aim,Transmission principle,128,49,77,2,10
+485086,slideshare_net-2016-A,Top_N,Condition,Transmission principle,128,61,67,0,0
+485086,slideshare_net-2016-A,Top_N,Modality,Transmission principle,128,38,90,0,0
+485086,slideshare_net-2016-A,Top_N,Consequence,Transmission principle,128,20,108,0,0
+492206,softpicks_net-2019-A,Bottom_N,Sender,CI information flow,39,8,31,0,0
+492206,softpicks_net-2019-A,Bottom_N,Recipient,CI information flow,39,8,31,0,0
+492206,softpicks_net-2019-A,Bottom_N,Subject,CI information flow,39,10,29,0,0
+492206,softpicks_net-2019-A,Bottom_N,Attribute,CI information flow,39,15,24,0,0
+492206,softpicks_net-2019-A,Bottom_N,Aim,Transmission principle,39,10,28,1,4
+492206,softpicks_net-2019-A,Bottom_N,Condition,Transmission principle,39,16,23,0,0
+492206,softpicks_net-2019-A,Bottom_N,Modality,Transmission principle,39,16,23,0,0
+492206,softpicks_net-2019-A,Bottom_N,Consequence,Transmission principle,39,6,32,1,0
+495925,sourceforge_net-2019-B,Top_N,Sender,CI information flow,271,39,232,0,1
+495925,sourceforge_net-2019-B,Top_N,Recipient,CI information flow,271,47,224,0,0
+495925,sourceforge_net-2019-B,Top_N,Subject,CI information flow,271,25,246,0,0
+495925,sourceforge_net-2019-B,Top_N,Attribute,CI information flow,271,55,216,0,0
+495925,sourceforge_net-2019-B,Top_N,Aim,Transmission principle,271,61,198,12,27
+495925,sourceforge_net-2019-B,Top_N,Condition,Transmission principle,271,75,195,1,0
+495925,sourceforge_net-2019-B,Top_N,Modality,Transmission principle,271,54,216,1,0
+495925,sourceforge_net-2019-B,Top_N,Consequence,Transmission principle,271,16,249,6,0
+501734,sciencedirect_com-2019-B,Top_N,Sender,CI information flow,103,24,78,1,0
+501734,sciencedirect_com-2019-B,Top_N,Recipient,CI information flow,103,36,67,0,0
+501734,sciencedirect_com-2019-B,Top_N,Subject,CI information flow,103,34,69,0,0
+501734,sciencedirect_com-2019-B,Top_N,Attribute,CI information flow,103,47,56,0,0
+501734,sciencedirect_com-2019-B,Top_N,Aim,Transmission principle,103,40,59,4,14
+501734,sciencedirect_com-2019-B,Top_N,Condition,Transmission principle,103,57,45,1,0
+501734,sciencedirect_com-2019-B,Top_N,Modality,Transmission principle,103,31,72,0,1
+501734,sciencedirect_com-2019-B,Top_N,Consequence,Transmission principle,103,16,87,0,0
+523766,realplayer_com-2019-B,Bottom_N,Sender,CI information flow,94,23,71,0,0
+523766,realplayer_com-2019-B,Bottom_N,Recipient,CI information flow,94,28,66,0,0
+523766,realplayer_com-2019-B,Bottom_N,Subject,CI information flow,94,10,83,1,0
+523766,realplayer_com-2019-B,Bottom_N,Attribute,CI information flow,94,24,70,0,0
+523766,realplayer_com-2019-B,Bottom_N,Aim,Transmission principle,94,19,71,4,11
+523766,realplayer_com-2019-B,Bottom_N,Condition,Transmission principle,94,29,65,0,0
+523766,realplayer_com-2019-B,Bottom_N,Modality,Transmission principle,94,22,72,0,0
+523766,realplayer_com-2019-B,Bottom_N,Consequence,Transmission principle,94,8,86,0,0
+531756,reuters_com-2019-B,Top_N,Sender,CI information flow,293,38,255,0,0
+531756,reuters_com-2019-B,Top_N,Recipient,CI information flow,293,61,232,0,0
+531756,reuters_com-2019-B,Top_N,Subject,CI information flow,293,31,261,1,1
+531756,reuters_com-2019-B,Top_N,Attribute,CI information flow,293,77,215,1,1
+531756,reuters_com-2019-B,Top_N,Aim,Transmission principle,293,66,214,13,36
+531756,reuters_com-2019-B,Top_N,Condition,Transmission principle,293,67,224,2,1
+531756,reuters_com-2019-B,Top_N,Modality,Transmission principle,293,53,240,0,0
+531756,reuters_com-2019-B,Top_N,Consequence,Transmission principle,293,24,268,1,1
+540260,rubiconproject_com-2018-B,Top_N,Sender,CI information flow,25,3,22,0,0
+540260,rubiconproject_com-2018-B,Top_N,Recipient,CI information flow,25,8,16,1,0
+540260,rubiconproject_com-2018-B,Top_N,Subject,CI information flow,25,4,21,0,0
+540260,rubiconproject_com-2018-B,Top_N,Attribute,CI information flow,25,7,18,0,0
+540260,rubiconproject_com-2018-B,Top_N,Aim,Transmission principle,25,3,22,0,3
+540260,rubiconproject_com-2018-B,Top_N,Condition,Transmission principle,25,6,19,0,0
+540260,rubiconproject_com-2018-B,Top_N,Modality,Transmission principle,25,4,21,0,0
+540260,rubiconproject_com-2018-B,Top_N,Consequence,Transmission principle,25,2,23,0,0
+559090,pubmatic_com-2018-B,Top_N,Sender,CI information flow,204,32,171,1,0
+559090,pubmatic_com-2018-B,Top_N,Recipient,CI information flow,204,54,150,0,0
+559090,pubmatic_com-2018-B,Top_N,Subject,CI information flow,204,30,174,0,0
+559090,pubmatic_com-2018-B,Top_N,Attribute,CI information flow,204,53,151,0,0
+559090,pubmatic_com-2018-B,Top_N,Aim,Transmission principle,204,57,139,8,27
+559090,pubmatic_com-2018-B,Top_N,Condition,Transmission principle,204,48,156,0,0
+559090,pubmatic_com-2018-B,Top_N,Modality,Transmission principle,204,57,147,0,0
+559090,pubmatic_com-2018-B,Top_N,Consequence,Transmission principle,204,11,192,1,0
+571878,paypal_com-2019-B,Top_N,Sender,CI information flow,464,98,364,2,0
+571878,paypal_com-2019-B,Top_N,Recipient,CI information flow,464,125,339,0,0
+571878,paypal_com-2019-B,Top_N,Subject,CI information flow,464,93,371,0,0
+571878,paypal_com-2019-B,Top_N,Attribute,CI information flow,464,137,327,0,0
+571878,paypal_com-2019-B,Top_N,Aim,Transmission principle,464,104,346,14,29
+571878,paypal_com-2019-B,Top_N,Condition,Transmission principle,464,136,328,0,0
+571878,paypal_com-2019-B,Top_N,Modality,Transmission principle,464,111,353,0,0
+571878,paypal_com-2019-B,Top_N,Consequence,Transmission principle,464,36,427,1,0
+588685,pocketwizard_com-2018-B,Bottom_N,Sender,CI information flow,83,14,69,0,0
+588685,pocketwizard_com-2018-B,Bottom_N,Recipient,CI information flow,83,19,63,1,0
+588685,pocketwizard_com-2018-B,Bottom_N,Subject,CI information flow,83,12,71,0,0
+588685,pocketwizard_com-2018-B,Bottom_N,Attribute,CI information flow,83,20,63,0,0
+588685,pocketwizard_com-2018-B,Bottom_N,Aim,Transmission principle,83,11,71,1,7
+588685,pocketwizard_com-2018-B,Bottom_N,Condition,Transmission principle,83,30,53,0,0
+588685,pocketwizard_com-2018-B,Bottom_N,Modality,Transmission principle,83,20,63,0,0
+588685,pocketwizard_com-2018-B,Bottom_N,Consequence,Transmission principle,83,11,71,1,0
+593958,nsf_gov-1999-B,longitudinal,Sender,CI information flow,19,3,16,0,0
+593958,nsf_gov-1999-B,longitudinal,Recipient,CI information flow,19,6,13,0,0
+593958,nsf_gov-1999-B,longitudinal,Subject,CI information flow,19,2,17,0,0
+593958,nsf_gov-1999-B,longitudinal,Attribute,CI information flow,19,10,9,0,0
+593958,nsf_gov-1999-B,longitudinal,Aim,Transmission principle,19,4,15,0,0
+593958,nsf_gov-1999-B,longitudinal,Condition,Transmission principle,19,7,12,0,0
+593958,nsf_gov-1999-B,longitudinal,Modality,Transmission principle,19,1,18,0,0
+593958,nsf_gov-1999-B,longitudinal,Consequence,Transmission principle,19,1,18,0,0
+593959,nsf_gov-2000-A,longitudinal,Sender,CI information flow,19,3,16,0,0
+593959,nsf_gov-2000-A,longitudinal,Recipient,CI information flow,19,6,13,0,0
+593959,nsf_gov-2000-A,longitudinal,Subject,CI information flow,19,2,17,0,0
+593959,nsf_gov-2000-A,longitudinal,Attribute,CI information flow,19,9,10,0,0
+593959,nsf_gov-2000-A,longitudinal,Aim,Transmission principle,19,4,15,0,0
+593959,nsf_gov-2000-A,longitudinal,Condition,Transmission principle,19,7,12,0,0
+593959,nsf_gov-2000-A,longitudinal,Modality,Transmission principle,19,1,18,0,0
+593959,nsf_gov-2000-A,longitudinal,Consequence,Transmission principle,19,1,18,0,0
+593960,nsf_gov-2001-A,longitudinal,Sender,CI information flow,20,2,18,0,0
+593960,nsf_gov-2001-A,longitudinal,Recipient,CI information flow,20,6,14,0,0
+593960,nsf_gov-2001-A,longitudinal,Subject,CI information flow,20,3,17,0,0
+593960,nsf_gov-2001-A,longitudinal,Attribute,CI information flow,20,11,9,0,0
+593960,nsf_gov-2001-A,longitudinal,Aim,Transmission principle,20,4,16,0,0
+593960,nsf_gov-2001-A,longitudinal,Condition,Transmission principle,20,8,12,0,0
+593960,nsf_gov-2001-A,longitudinal,Modality,Transmission principle,20,1,19,0,0
+593960,nsf_gov-2001-A,longitudinal,Consequence,Transmission principle,20,1,19,0,0
+593962,nsf_gov-2002-A,longitudinal,Sender,CI information flow,20,3,17,0,0
+593962,nsf_gov-2002-A,longitudinal,Recipient,CI information flow,20,6,14,0,0
+593962,nsf_gov-2002-A,longitudinal,Subject,CI information flow,20,2,18,0,0
+593962,nsf_gov-2002-A,longitudinal,Attribute,CI information flow,20,10,10,0,0
+593962,nsf_gov-2002-A,longitudinal,Aim,Transmission principle,20,4,16,0,0
+593962,nsf_gov-2002-A,longitudinal,Condition,Transmission principle,20,8,12,0,0
+593962,nsf_gov-2002-A,longitudinal,Modality,Transmission principle,20,1,19,0,0
+593962,nsf_gov-2002-A,longitudinal,Consequence,Transmission principle,20,1,18,1,0
+593963,nsf_gov-2003-A,longitudinal,Sender,CI information flow,20,3,17,0,0
+593963,nsf_gov-2003-A,longitudinal,Recipient,CI information flow,20,6,14,0,0
+593963,nsf_gov-2003-A,longitudinal,Subject,CI information flow,20,2,18,0,0
+593963,nsf_gov-2003-A,longitudinal,Attribute,CI information flow,20,10,10,0,0
+593963,nsf_gov-2003-A,longitudinal,Aim,Transmission principle,20,4,16,0,0
+593963,nsf_gov-2003-A,longitudinal,Condition,Transmission principle,20,8,12,0,0
+593963,nsf_gov-2003-A,longitudinal,Modality,Transmission principle,20,1,19,0,0
+593963,nsf_gov-2003-A,longitudinal,Consequence,Transmission principle,20,1,19,0,0
+593967,nsf_gov-2004-A,longitudinal,Sender,CI information flow,21,3,18,0,0
+593967,nsf_gov-2004-A,longitudinal,Recipient,CI information flow,21,6,15,0,0
+593967,nsf_gov-2004-A,longitudinal,Subject,CI information flow,21,1,20,0,0
+593967,nsf_gov-2004-A,longitudinal,Attribute,CI information flow,21,10,11,0,0
+593967,nsf_gov-2004-A,longitudinal,Aim,Transmission principle,21,4,17,0,1
+593967,nsf_gov-2004-A,longitudinal,Condition,Transmission principle,21,8,13,0,0
+593967,nsf_gov-2004-A,longitudinal,Modality,Transmission principle,21,1,20,0,0
+593967,nsf_gov-2004-A,longitudinal,Consequence,Transmission principle,21,1,20,0,0
+593969,nsf_gov-2005-A,longitudinal,Sender,CI information flow,20,3,17,0,0
+593969,nsf_gov-2005-A,longitudinal,Recipient,CI information flow,20,6,14,0,0
+593969,nsf_gov-2005-A,longitudinal,Subject,CI information flow,20,2,18,0,0
+593969,nsf_gov-2005-A,longitudinal,Attribute,CI information flow,20,10,10,0,0
+593969,nsf_gov-2005-A,longitudinal,Aim,Transmission principle,20,3,17,0,1
+593969,nsf_gov-2005-A,longitudinal,Condition,Transmission principle,20,8,12,0,0
+593969,nsf_gov-2005-A,longitudinal,Modality,Transmission principle,20,1,19,0,0
+593969,nsf_gov-2005-A,longitudinal,Consequence,Transmission principle,20,1,19,0,0
+593970,nsf_gov-2006-A,longitudinal,Sender,CI information flow,24,4,20,0,0
+593970,nsf_gov-2006-A,longitudinal,Recipient,CI information flow,24,7,17,0,0
+593970,nsf_gov-2006-A,longitudinal,Subject,CI information flow,24,1,23,0,0
+593970,nsf_gov-2006-A,longitudinal,Attribute,CI information flow,24,12,12,0,0
+593970,nsf_gov-2006-A,longitudinal,Aim,Transmission principle,24,4,20,0,3
+593970,nsf_gov-2006-A,longitudinal,Condition,Transmission principle,24,11,13,0,0
+593970,nsf_gov-2006-A,longitudinal,Modality,Transmission principle,24,2,22,0,0
+593970,nsf_gov-2006-A,longitudinal,Consequence,Transmission principle,24,2,22,0,0
+593971,nsf_gov-2007-A,longitudinal,Sender,CI information flow,24,4,20,0,0
+593971,nsf_gov-2007-A,longitudinal,Recipient,CI information flow,24,7,17,0,0
+593971,nsf_gov-2007-A,longitudinal,Subject,CI information flow,24,2,22,0,0
+593971,nsf_gov-2007-A,longitudinal,Attribute,CI information flow,24,10,14,0,0
+593971,nsf_gov-2007-A,longitudinal,Aim,Transmission principle,24,5,19,0,4
+593971,nsf_gov-2007-A,longitudinal,Condition,Transmission principle,24,11,13,0,0
+593971,nsf_gov-2007-A,longitudinal,Modality,Transmission principle,24,3,21,0,0
+593971,nsf_gov-2007-A,longitudinal,Consequence,Transmission principle,24,2,22,0,0
+593973,nsf_gov-2008-A,longitudinal,Sender,CI information flow,24,4,20,0,0
+593973,nsf_gov-2008-A,longitudinal,Recipient,CI information flow,24,6,18,0,0
+593973,nsf_gov-2008-A,longitudinal,Subject,CI information flow,24,1,23,0,0
+593973,nsf_gov-2008-A,longitudinal,Attribute,CI information flow,24,9,14,1,0
+593973,nsf_gov-2008-A,longitudinal,Aim,Transmission principle,24,5,19,0,3
+593973,nsf_gov-2008-A,longitudinal,Condition,Transmission principle,24,10,14,0,0
+593973,nsf_gov-2008-A,longitudinal,Modality,Transmission principle,24,2,22,0,0
+593973,nsf_gov-2008-A,longitudinal,Consequence,Transmission principle,24,2,22,0,0
+593974,nsf_gov-2009-A,longitudinal,Sender,CI information flow,24,3,21,0,0
+593974,nsf_gov-2009-A,longitudinal,Recipient,CI information flow,24,6,18,0,0
+593974,nsf_gov-2009-A,longitudinal,Subject,CI information flow,24,1,23,0,0
+593974,nsf_gov-2009-A,longitudinal,Attribute,CI information flow,24,11,13,0,0
+593974,nsf_gov-2009-A,longitudinal,Aim,Transmission principle,24,5,19,0,3
+593974,nsf_gov-2009-A,longitudinal,Condition,Transmission principle,24,10,14,0,0
+593974,nsf_gov-2009-A,longitudinal,Modality,Transmission principle,24,1,23,0,0
+593974,nsf_gov-2009-A,longitudinal,Consequence,Transmission principle,24,1,23,0,0
+593976,nsf_gov-2010-A,longitudinal,Sender,CI information flow,24,3,21,0,0
+593976,nsf_gov-2010-A,longitudinal,Recipient,CI information flow,24,6,18,0,0
+593976,nsf_gov-2010-A,longitudinal,Subject,CI information flow,24,1,23,0,0
+593976,nsf_gov-2010-A,longitudinal,Attribute,CI information flow,24,10,14,0,0
+593976,nsf_gov-2010-A,longitudinal,Aim,Transmission principle,24,5,19,0,4
+593976,nsf_gov-2010-A,longitudinal,Condition,Transmission principle,24,11,13,0,0
+593976,nsf_gov-2010-A,longitudinal,Modality,Transmission principle,24,3,21,0,0
+593976,nsf_gov-2010-A,longitudinal,Consequence,Transmission principle,24,3,21,0,0
+593977,nsf_gov-2011-A,longitudinal,Sender,CI information flow,49,6,43,0,0
+593977,nsf_gov-2011-A,longitudinal,Recipient,CI information flow,49,11,38,0,0
+593977,nsf_gov-2011-A,longitudinal,Subject,CI information flow,49,9,40,0,0
+593977,nsf_gov-2011-A,longitudinal,Attribute,CI information flow,49,17,32,0,0
+593977,nsf_gov-2011-A,longitudinal,Aim,Transmission principle,49,10,38,1,4
+593977,nsf_gov-2011-A,longitudinal,Condition,Transmission principle,49,20,28,1,0
+593977,nsf_gov-2011-A,longitudinal,Modality,Transmission principle,49,6,43,0,0
+593977,nsf_gov-2011-A,longitudinal,Consequence,Transmission principle,49,10,39,0,0
+593981,nsf_gov-2012-A,longitudinal,Sender,CI information flow,49,6,43,0,0
+593981,nsf_gov-2012-A,longitudinal,Recipient,CI information flow,49,11,38,0,0
+593981,nsf_gov-2012-A,longitudinal,Subject,CI information flow,49,9,40,0,0
+593981,nsf_gov-2012-A,longitudinal,Attribute,CI information flow,49,16,32,1,0
+593981,nsf_gov-2012-A,longitudinal,Aim,Transmission principle,49,11,37,1,4
+593981,nsf_gov-2012-A,longitudinal,Condition,Transmission principle,49,19,29,1,0
+593981,nsf_gov-2012-A,longitudinal,Modality,Transmission principle,49,6,43,0,0
+593981,nsf_gov-2012-A,longitudinal,Consequence,Transmission principle,49,7,40,2,0
+593984,nsf_gov-2014-A,longitudinal,Sender,CI information flow,49,7,42,0,0
+593984,nsf_gov-2014-A,longitudinal,Recipient,CI information flow,49,11,38,0,0
+593984,nsf_gov-2014-A,longitudinal,Subject,CI information flow,49,9,40,0,0
+593984,nsf_gov-2014-A,longitudinal,Attribute,CI information flow,49,18,31,0,0
+593984,nsf_gov-2014-A,longitudinal,Aim,Transmission principle,49,10,37,2,4
+593984,nsf_gov-2014-A,longitudinal,Condition,Transmission principle,49,20,28,1,0
+593984,nsf_gov-2014-A,longitudinal,Modality,Transmission principle,49,7,42,0,0
+593984,nsf_gov-2014-A,longitudinal,Consequence,Transmission principle,49,9,40,0,0
+593985,nsf_gov-2013-A,longitudinal,Sender,CI information flow,49,7,42,0,0
+593985,nsf_gov-2013-A,longitudinal,Recipient,CI information flow,49,10,39,0,0
+593985,nsf_gov-2013-A,longitudinal,Subject,CI information flow,49,9,40,0,0
+593985,nsf_gov-2013-A,longitudinal,Attribute,CI information flow,49,16,33,0,0
+593985,nsf_gov-2013-A,longitudinal,Aim,Transmission principle,49,10,37,2,4
+593985,nsf_gov-2013-A,longitudinal,Condition,Transmission principle,49,21,28,0,0
+593985,nsf_gov-2013-A,longitudinal,Modality,Transmission principle,49,6,43,0,0
+593985,nsf_gov-2013-A,longitudinal,Consequence,Transmission principle,49,7,42,0,0
+593987,nsf_gov-2016-A,longitudinal,Sender,CI information flow,49,6,43,0,0
+593987,nsf_gov-2016-A,longitudinal,Recipient,CI information flow,49,11,38,0,0
+593987,nsf_gov-2016-A,longitudinal,Subject,CI information flow,49,9,40,0,0
+593987,nsf_gov-2016-A,longitudinal,Attribute,CI information flow,49,17,32,0,0
+593987,nsf_gov-2016-A,longitudinal,Aim,Transmission principle,49,12,35,2,4
+593987,nsf_gov-2016-A,longitudinal,Condition,Transmission principle,49,18,30,1,0
+593987,nsf_gov-2016-A,longitudinal,Modality,Transmission principle,49,6,43,0,0
+593987,nsf_gov-2016-A,longitudinal,Consequence,Transmission principle,49,7,42,0,0
+593989,nsf_gov-2015-A,longitudinal,Sender,CI information flow,49,6,43,0,0
+593989,nsf_gov-2015-A,longitudinal,Recipient,CI information flow,49,11,38,0,0
+593989,nsf_gov-2015-A,longitudinal,Subject,CI information flow,49,9,40,0,0
+593989,nsf_gov-2015-A,longitudinal,Attribute,CI information flow,49,17,32,0,0
+593989,nsf_gov-2015-A,longitudinal,Aim,Transmission principle,49,11,37,1,4
+593989,nsf_gov-2015-A,longitudinal,Condition,Transmission principle,49,21,28,0,0
+593989,nsf_gov-2015-A,longitudinal,Modality,Transmission principle,49,6,43,0,0
+593989,nsf_gov-2015-A,longitudinal,Consequence,Transmission principle,49,7,41,1,0
+593990,nsf_gov-2017-A,longitudinal,Sender,CI information flow,54,8,46,0,0
+593990,nsf_gov-2017-A,longitudinal,Recipient,CI information flow,54,12,42,0,0
+593990,nsf_gov-2017-A,longitudinal,Subject,CI information flow,54,12,42,0,0
+593990,nsf_gov-2017-A,longitudinal,Attribute,CI information flow,54,19,34,1,0
+593990,nsf_gov-2017-A,longitudinal,Aim,Transmission principle,54,10,43,1,4
+593990,nsf_gov-2017-A,longitudinal,Condition,Transmission principle,54,19,33,2,0
+593990,nsf_gov-2017-A,longitudinal,Modality,Transmission principle,54,6,48,0,0
+593990,nsf_gov-2017-A,longitudinal,Consequence,Transmission principle,54,8,45,1,0
+593993,nsf_gov-2018-B,longitudinal,Sender,CI information flow,73,14,59,0,0
+593993,nsf_gov-2018-B,longitudinal,Recipient,CI information flow,73,19,54,0,0
+593993,nsf_gov-2018-B,longitudinal,Subject,CI information flow,73,15,58,0,0
+593993,nsf_gov-2018-B,longitudinal,Attribute,CI information flow,73,29,44,0,0
+593993,nsf_gov-2018-B,longitudinal,Aim,Transmission principle,73,17,55,1,2
+593993,nsf_gov-2018-B,longitudinal,Condition,Transmission principle,73,23,49,1,0
+593993,nsf_gov-2018-B,longitudinal,Modality,Transmission principle,73,8,65,0,0
+593993,nsf_gov-2018-B,longitudinal,Consequence,Transmission principle,73,7,65,1,0
+596546,nytimes_com-2001-A,longitudinal,Sender,CI information flow,72,15,57,0,0
+596546,nytimes_com-2001-A,longitudinal,Recipient,CI information flow,72,21,51,0,0
+596546,nytimes_com-2001-A,longitudinal,Subject,CI information flow,72,15,56,1,0
+596546,nytimes_com-2001-A,longitudinal,Attribute,CI information flow,72,22,50,0,0
+596546,nytimes_com-2001-A,longitudinal,Aim,Transmission principle,72,18,54,0,7
+596546,nytimes_com-2001-A,longitudinal,Condition,Transmission principle,72,22,50,0,0
+596546,nytimes_com-2001-A,longitudinal,Modality,Transmission principle,72,8,64,0,0
+596546,nytimes_com-2001-A,longitudinal,Consequence,Transmission principle,72,8,64,0,0
+596548,nytimes_com-2003-A,longitudinal,Sender,CI information flow,105,16,89,0,0
+596548,nytimes_com-2003-A,longitudinal,Recipient,CI information flow,105,28,77,0,0
+596548,nytimes_com-2003-A,longitudinal,Subject,CI information flow,105,15,90,0,0
+596548,nytimes_com-2003-A,longitudinal,Attribute,CI information flow,105,27,78,0,0
+596548,nytimes_com-2003-A,longitudinal,Aim,Transmission principle,105,27,77,1,5
+596548,nytimes_com-2003-A,longitudinal,Condition,Transmission principle,105,24,81,0,0
+596548,nytimes_com-2003-A,longitudinal,Modality,Transmission principle,105,11,94,0,0
+596548,nytimes_com-2003-A,longitudinal,Consequence,Transmission principle,105,8,97,0,0
+596550,nytimes_com-2002-A,longitudinal,Sender,CI information flow,87,16,71,0,0
+596550,nytimes_com-2002-A,longitudinal,Recipient,CI information flow,87,21,66,0,0
+596550,nytimes_com-2002-A,longitudinal,Subject,CI information flow,87,14,73,0,0
+596550,nytimes_com-2002-A,longitudinal,Attribute,CI information flow,87,20,67,0,0
+596550,nytimes_com-2002-A,longitudinal,Aim,Transmission principle,87,18,68,1,6
+596550,nytimes_com-2002-A,longitudinal,Condition,Transmission principle,87,21,66,0,0
+596550,nytimes_com-2002-A,longitudinal,Modality,Transmission principle,87,7,80,0,0
+596550,nytimes_com-2002-A,longitudinal,Consequence,Transmission principle,87,5,82,0,0
+596551,nytimes_com-2004-A,longitudinal,Sender,CI information flow,118,18,100,0,0
+596551,nytimes_com-2004-A,longitudinal,Recipient,CI information flow,118,30,88,0,0
+596551,nytimes_com-2004-A,longitudinal,Subject,CI information flow,118,17,101,0,0
+596551,nytimes_com-2004-A,longitudinal,Attribute,CI information flow,118,29,88,1,0
+596551,nytimes_com-2004-A,longitudinal,Aim,Transmission principle,118,32,86,0,6
+596551,nytimes_com-2004-A,longitudinal,Condition,Transmission principle,118,34,84,0,0
+596551,nytimes_com-2004-A,longitudinal,Modality,Transmission principle,118,14,104,0,0
+596551,nytimes_com-2004-A,longitudinal,Consequence,Transmission principle,118,8,109,1,0
+596553,nytimes_com-2005-A,longitudinal,Sender,CI information flow,118,22,96,0,0
+596553,nytimes_com-2005-A,longitudinal,Recipient,CI information flow,118,35,83,0,0
+596553,nytimes_com-2005-A,longitudinal,Subject,CI information flow,118,23,95,0,0
+596553,nytimes_com-2005-A,longitudinal,Attribute,CI information flow,118,33,84,1,0
+596553,nytimes_com-2005-A,longitudinal,Aim,Transmission principle,118,34,84,0,6
+596553,nytimes_com-2005-A,longitudinal,Condition,Transmission principle,118,36,81,1,0
+596553,nytimes_com-2005-A,longitudinal,Modality,Transmission principle,118,16,102,0,0
+596553,nytimes_com-2005-A,longitudinal,Consequence,Transmission principle,118,9,109,0,0
+596555,nytimes_com-2006-A,longitudinal,Sender,CI information flow,122,25,97,0,0
+596555,nytimes_com-2006-A,longitudinal,Recipient,CI information flow,122,37,85,0,0
+596555,nytimes_com-2006-A,longitudinal,Subject,CI information flow,122,22,100,0,0
+596555,nytimes_com-2006-A,longitudinal,Attribute,CI information flow,122,35,86,1,0
+596555,nytimes_com-2006-A,longitudinal,Aim,Transmission principle,122,37,85,0,7
+596555,nytimes_com-2006-A,longitudinal,Condition,Transmission principle,122,36,86,0,0
+596555,nytimes_com-2006-A,longitudinal,Modality,Transmission principle,122,17,105,0,0
+596555,nytimes_com-2006-A,longitudinal,Consequence,Transmission principle,122,11,111,0,0
+596556,nytimes_com-2007-A,longitudinal,Sender,CI information flow,44,6,38,0,0
+596556,nytimes_com-2007-A,longitudinal,Recipient,CI information flow,44,11,33,0,0
+596556,nytimes_com-2007-A,longitudinal,Subject,CI information flow,44,6,38,0,0
+596556,nytimes_com-2007-A,longitudinal,Attribute,CI information flow,44,10,34,0,0
+596556,nytimes_com-2007-A,longitudinal,Aim,Transmission principle,44,9,34,1,4
+596556,nytimes_com-2007-A,longitudinal,Condition,Transmission principle,44,10,34,0,0
+596556,nytimes_com-2007-A,longitudinal,Modality,Transmission principle,44,7,37,0,0
+596556,nytimes_com-2007-A,longitudinal,Consequence,Transmission principle,44,1,43,0,0
+596558,nytimes_com-2008-A,longitudinal,Sender,CI information flow,45,5,40,0,0
+596558,nytimes_com-2008-A,longitudinal,Recipient,CI information flow,45,10,35,0,0
+596558,nytimes_com-2008-A,longitudinal,Subject,CI information flow,45,6,39,0,0
+596558,nytimes_com-2008-A,longitudinal,Attribute,CI information flow,45,10,35,0,0
+596558,nytimes_com-2008-A,longitudinal,Aim,Transmission principle,45,7,37,1,5
+596558,nytimes_com-2008-A,longitudinal,Condition,Transmission principle,45,9,36,0,0
+596558,nytimes_com-2008-A,longitudinal,Modality,Transmission principle,45,9,36,0,0
+596558,nytimes_com-2008-A,longitudinal,Consequence,Transmission principle,45,1,44,0,0
+596560,nytimes_com-2009-A,longitudinal,Sender,CI information flow,45,6,39,0,0
+596560,nytimes_com-2009-A,longitudinal,Recipient,CI information flow,45,11,34,0,0
+596560,nytimes_com-2009-A,longitudinal,Subject,CI information flow,45,6,39,0,0
+596560,nytimes_com-2009-A,longitudinal,Attribute,CI information flow,45,10,35,0,0
+596560,nytimes_com-2009-A,longitudinal,Aim,Transmission principle,45,7,37,1,4
+596560,nytimes_com-2009-A,longitudinal,Condition,Transmission principle,45,11,34,0,0
+596560,nytimes_com-2009-A,longitudinal,Modality,Transmission principle,45,7,38,0,0
+596560,nytimes_com-2009-A,longitudinal,Consequence,Transmission principle,45,1,44,0,0
+596564,nytimes_com-2010-A,longitudinal,Sender,CI information flow,45,6,39,0,0
+596564,nytimes_com-2010-A,longitudinal,Recipient,CI information flow,45,11,34,0,0
+596564,nytimes_com-2010-A,longitudinal,Subject,CI information flow,45,6,39,0,0
+596564,nytimes_com-2010-A,longitudinal,Attribute,CI information flow,45,11,34,0,0
+596564,nytimes_com-2010-A,longitudinal,Aim,Transmission principle,45,7,38,0,4
+596564,nytimes_com-2010-A,longitudinal,Condition,Transmission principle,45,9,36,0,0
+596564,nytimes_com-2010-A,longitudinal,Modality,Transmission principle,45,7,38,0,0
+596564,nytimes_com-2010-A,longitudinal,Consequence,Transmission principle,45,1,44,0,0
+596565,nytimes_com-2011-A,longitudinal,Sender,CI information flow,47,7,40,0,1
+596565,nytimes_com-2011-A,longitudinal,Recipient,CI information flow,47,14,33,0,0
+596565,nytimes_com-2011-A,longitudinal,Subject,CI information flow,47,9,38,0,0
+596565,nytimes_com-2011-A,longitudinal,Attribute,CI information flow,47,14,33,0,0
+596565,nytimes_com-2011-A,longitudinal,Aim,Transmission principle,47,8,38,1,5
+596565,nytimes_com-2011-A,longitudinal,Condition,Transmission principle,47,11,36,0,0
+596565,nytimes_com-2011-A,longitudinal,Modality,Transmission principle,47,10,37,0,0
+596565,nytimes_com-2011-A,longitudinal,Consequence,Transmission principle,47,2,45,0,0
+596566,nytimes_com-2012-A,longitudinal,Sender,CI information flow,235,45,189,1,0
+596566,nytimes_com-2012-A,longitudinal,Recipient,CI information flow,235,69,166,0,0
+596566,nytimes_com-2012-A,longitudinal,Subject,CI information flow,235,41,194,0,0
+596566,nytimes_com-2012-A,longitudinal,Attribute,CI information flow,235,76,159,0,0
+596566,nytimes_com-2012-A,longitudinal,Aim,Transmission principle,235,58,173,4,16
+596566,nytimes_com-2012-A,longitudinal,Condition,Transmission principle,235,67,166,2,0
+596566,nytimes_com-2012-A,longitudinal,Modality,Transmission principle,235,36,199,0,0
+596566,nytimes_com-2012-A,longitudinal,Consequence,Transmission principle,235,21,213,1,0
+596569,nytimes_com-2013-A,longitudinal,Sender,CI information flow,227,39,188,0,1
+596569,nytimes_com-2013-A,longitudinal,Recipient,CI information flow,227,59,168,0,0
+596569,nytimes_com-2013-A,longitudinal,Subject,CI information flow,227,36,190,1,0
+596569,nytimes_com-2013-A,longitudinal,Attribute,CI information flow,227,66,161,0,0
+596569,nytimes_com-2013-A,longitudinal,Aim,Transmission principle,227,55,167,5,15
+596569,nytimes_com-2013-A,longitudinal,Condition,Transmission principle,227,63,163,1,0
+596569,nytimes_com-2013-A,longitudinal,Modality,Transmission principle,227,37,190,0,0
+596569,nytimes_com-2013-A,longitudinal,Consequence,Transmission principle,227,22,205,0,0
+596570,nytimes_com-2014-A,longitudinal,Sender,CI information flow,225,39,185,1,0
+596570,nytimes_com-2014-A,longitudinal,Recipient,CI information flow,225,62,163,0,0
+596570,nytimes_com-2014-A,longitudinal,Subject,CI information flow,225,34,190,1,0
+596570,nytimes_com-2014-A,longitudinal,Attribute,CI information flow,225,64,161,0,0
+596570,nytimes_com-2014-A,longitudinal,Aim,Transmission principle,225,53,170,2,11
+596570,nytimes_com-2014-A,longitudinal,Condition,Transmission principle,225,63,162,0,0
+596570,nytimes_com-2014-A,longitudinal,Modality,Transmission principle,225,39,186,0,0
+596570,nytimes_com-2014-A,longitudinal,Consequence,Transmission principle,225,24,200,1,0
+596572,nytimes_com-2015-A,longitudinal,Sender,CI information flow,170,29,140,1,0
+596572,nytimes_com-2015-A,longitudinal,Recipient,CI information flow,170,47,123,0,0
+596572,nytimes_com-2015-A,longitudinal,Subject,CI information flow,170,28,140,2,1
+596572,nytimes_com-2015-A,longitudinal,Attribute,CI information flow,170,52,118,0,0
+596572,nytimes_com-2015-A,longitudinal,Aim,Transmission principle,170,43,123,4,8
+596572,nytimes_com-2015-A,longitudinal,Condition,Transmission principle,170,50,120,0,0
+596572,nytimes_com-2015-A,longitudinal,Modality,Transmission principle,170,34,136,0,0
+596572,nytimes_com-2015-A,longitudinal,Consequence,Transmission principle,170,17,153,0,0
+596575,nytimes_com-2016-A,longitudinal,Sender,CI information flow,170,29,140,1,0
+596575,nytimes_com-2016-A,longitudinal,Recipient,CI information flow,170,47,123,0,0
+596575,nytimes_com-2016-A,longitudinal,Subject,CI information flow,170,27,143,0,0
+596575,nytimes_com-2016-A,longitudinal,Attribute,CI information flow,170,54,116,0,0
+596575,nytimes_com-2016-A,longitudinal,Aim,Transmission principle,170,42,124,4,8
+596575,nytimes_com-2016-A,longitudinal,Condition,Transmission principle,170,50,120,0,0
+596575,nytimes_com-2016-A,longitudinal,Modality,Transmission principle,170,35,135,0,0
+596575,nytimes_com-2016-A,longitudinal,Consequence,Transmission principle,170,18,152,0,0
+596577,nytimes_com-2017-A,longitudinal,Sender,CI information flow,186,30,155,1,0
+596577,nytimes_com-2017-A,longitudinal,Recipient,CI information flow,186,54,132,0,0
+596577,nytimes_com-2017-A,longitudinal,Subject,CI information flow,186,29,156,1,0
+596577,nytimes_com-2017-A,longitudinal,Attribute,CI information flow,186,58,128,0,0
+596577,nytimes_com-2017-A,longitudinal,Aim,Transmission principle,186,45,137,4,10
+596577,nytimes_com-2017-A,longitudinal,Condition,Transmission principle,186,55,131,0,0
+596577,nytimes_com-2017-A,longitudinal,Modality,Transmission principle,186,36,150,0,0
+596577,nytimes_com-2017-A,longitudinal,Consequence,Transmission principle,186,19,166,1,0
+596579,nytimes_com-2018-A,longitudinal,Sender,CI information flow,215,40,175,0,0
+596579,nytimes_com-2018-A,longitudinal,Recipient,CI information flow,215,49,166,0,0
+596579,nytimes_com-2018-A,longitudinal,Subject,CI information flow,215,35,180,0,0
+596579,nytimes_com-2018-A,longitudinal,Attribute,CI information flow,215,51,163,1,0
+596579,nytimes_com-2018-A,longitudinal,Aim,Transmission principle,215,43,164,8,12
+596579,nytimes_com-2018-A,longitudinal,Condition,Transmission principle,215,57,158,0,0
+596579,nytimes_com-2018-A,longitudinal,Modality,Transmission principle,215,25,190,0,0
+596579,nytimes_com-2018-A,longitudinal,Consequence,Transmission principle,215,20,194,1,0
+596580,nytimes_com-2019-A,Top_N,Sender,CI information flow,230,40,190,0,0
+596580,nytimes_com-2019-A,Top_N,Recipient,CI information flow,230,52,178,0,0
+596580,nytimes_com-2019-A,Top_N,Subject,CI information flow,230,36,194,0,0
+596580,nytimes_com-2019-A,Top_N,Attribute,CI information flow,230,55,174,1,0
+596580,nytimes_com-2019-A,Top_N,Aim,Transmission principle,230,44,181,5,13
+596580,nytimes_com-2019-A,Top_N,Condition,Transmission principle,230,58,172,0,0
+596580,nytimes_com-2019-A,Top_N,Modality,Transmission principle,230,26,204,0,0
+596580,nytimes_com-2019-A,Top_N,Consequence,Transmission principle,230,20,208,2,0
+598517,office_com-2019-B,Top_N,Sender,CI information flow,1579,285,1291,3,3
+598517,office_com-2019-B,Top_N,Recipient,CI information flow,1579,478,1101,0,1
+598517,office_com-2019-B,Top_N,Subject,CI information flow,1579,270,1309,0,0
+598517,office_com-2019-B,Top_N,Attribute,CI information flow,1579,592,984,3,0
+598517,office_com-2019-B,Top_N,Aim,Transmission principle,1579,520,1027,32,77
+598517,office_com-2019-B,Top_N,Condition,Transmission principle,1579,497,1082,0,0
+598517,office_com-2019-B,Top_N,Modality,Transmission principle,1579,224,1355,0,0
+598517,office_com-2019-B,Top_N,Consequence,Transmission principle,1579,164,1409,6,1
+605131,onsale_com-2017-B,Bottom_N,Sender,CI information flow,103,17,86,0,0
+605131,onsale_com-2017-B,Bottom_N,Recipient,CI information flow,103,32,71,0,0
+605131,onsale_com-2017-B,Bottom_N,Subject,CI information flow,103,16,87,0,0
+605131,onsale_com-2017-B,Bottom_N,Attribute,CI information flow,103,33,69,1,0
+605131,onsale_com-2017-B,Bottom_N,Aim,Transmission principle,103,32,70,1,4
+605131,onsale_com-2017-B,Bottom_N,Condition,Transmission principle,103,26,77,0,0
+605131,onsale_com-2017-B,Bottom_N,Modality,Transmission principle,103,28,75,0,0
+605131,onsale_com-2017-B,Bottom_N,Consequence,Transmission principle,103,7,96,0,0
+606900,opera_com-2019-B,Top_N,Sender,CI information flow,99,13,86,0,0
+606900,opera_com-2019-B,Top_N,Recipient,CI information flow,99,28,71,0,0
+606900,opera_com-2019-B,Top_N,Subject,CI information flow,99,6,93,0,0
+606900,opera_com-2019-B,Top_N,Attribute,CI information flow,99,30,69,0,0
+606900,opera_com-2019-B,Top_N,Aim,Transmission principle,99,20,77,2,0
+606900,opera_com-2019-B,Top_N,Condition,Transmission principle,99,37,62,0,0
+606900,opera_com-2019-B,Top_N,Modality,Transmission principle,99,23,76,0,0
+606900,opera_com-2019-B,Top_N,Consequence,Transmission principle,99,9,90,0,0
+623605,naturalwellbeing_com-2019-A,Bottom_N,Sender,CI information flow,47,6,41,0,0
+623605,naturalwellbeing_com-2019-A,Bottom_N,Recipient,CI information flow,47,13,34,0,0
+623605,naturalwellbeing_com-2019-A,Bottom_N,Subject,CI information flow,47,4,43,0,0
+623605,naturalwellbeing_com-2019-A,Bottom_N,Attribute,CI information flow,47,12,35,0,0
+623605,naturalwellbeing_com-2019-A,Bottom_N,Aim,Transmission principle,47,16,30,1,3
+623605,naturalwellbeing_com-2019-A,Bottom_N,Condition,Transmission principle,47,14,32,1,0
+623605,naturalwellbeing_com-2019-A,Bottom_N,Modality,Transmission principle,47,7,40,0,0
+623605,naturalwellbeing_com-2019-A,Bottom_N,Consequence,Transmission principle,47,7,40,0,0
+627141,netflix_com-2019-B,Top_N,Sender,CI information flow,136,21,115,0,0
+627141,netflix_com-2019-B,Top_N,Recipient,CI information flow,136,34,102,0,0
+627141,netflix_com-2019-B,Top_N,Subject,CI information flow,136,18,118,0,0
+627141,netflix_com-2019-B,Top_N,Attribute,CI information flow,136,40,96,0,0
+627141,netflix_com-2019-B,Top_N,Aim,Transmission principle,136,37,93,6,13
+627141,netflix_com-2019-B,Top_N,Condition,Transmission principle,136,36,100,0,0
+627141,netflix_com-2019-B,Top_N,Modality,Transmission principle,136,26,110,0,0
+627141,netflix_com-2019-B,Top_N,Consequence,Transmission principle,136,9,124,3,0
+629982,newrelic_com-2019-B,Top_N,Sender,CI information flow,149,25,124,0,0
+629982,newrelic_com-2019-B,Top_N,Recipient,CI information flow,149,28,121,0,0
+629982,newrelic_com-2019-B,Top_N,Subject,CI information flow,149,28,121,0,0
+629982,newrelic_com-2019-B,Top_N,Attribute,CI information flow,149,33,116,0,0
+629982,newrelic_com-2019-B,Top_N,Aim,Transmission principle,149,27,115,7,22
+629982,newrelic_com-2019-B,Top_N,Condition,Transmission principle,149,40,109,0,0
+629982,newrelic_com-2019-B,Top_N,Modality,Transmission principle,149,25,123,1,0
+629982,newrelic_com-2019-B,Top_N,Consequence,Transmission principle,149,14,134,1,0
+634251,nih_gov-2014-B,Top_N,Sender,CI information flow,184,28,156,0,0
+634251,nih_gov-2014-B,Top_N,Recipient,CI information flow,184,56,128,0,0
+634251,nih_gov-2014-B,Top_N,Subject,CI information flow,184,18,166,0,0
+634251,nih_gov-2014-B,Top_N,Attribute,CI information flow,184,47,137,0,0
+634251,nih_gov-2014-B,Top_N,Aim,Transmission principle,184,44,134,6,30
+634251,nih_gov-2014-B,Top_N,Condition,Transmission principle,184,67,117,0,0
+634251,nih_gov-2014-B,Top_N,Modality,Transmission principle,184,18,166,0,0
+634251,nih_gov-2014-B,Top_N,Consequence,Transmission principle,184,26,158,0,0
+652833,mozilla_org-2019-B,Top_N,Sender,CI information flow,44,8,36,0,0
+652833,mozilla_org-2019-B,Top_N,Recipient,CI information flow,44,3,41,0,0
+652833,mozilla_org-2019-B,Top_N,Subject,CI information flow,44,3,41,0,0
+652833,mozilla_org-2019-B,Top_N,Attribute,CI information flow,44,2,42,0,0
+652833,mozilla_org-2019-B,Top_N,Aim,Transmission principle,44,5,39,0,3
+652833,mozilla_org-2019-B,Top_N,Condition,Transmission principle,44,19,25,0,0
+652833,mozilla_org-2019-B,Top_N,Modality,Transmission principle,44,5,39,0,0
+652833,mozilla_org-2019-B,Top_N,Consequence,Transmission principle,44,5,39,0,0
+661195,macromedia_com-2011-B,Top_N,Sender,CI information flow,151,28,123,0,0
+661195,macromedia_com-2011-B,Top_N,Recipient,CI information flow,151,46,105,0,0
+661195,macromedia_com-2011-B,Top_N,Subject,CI information flow,151,26,124,1,0
+661195,macromedia_com-2011-B,Top_N,Attribute,CI information flow,151,53,98,0,0
+661195,macromedia_com-2011-B,Top_N,Aim,Transmission principle,151,40,108,3,8
+661195,macromedia_com-2011-B,Top_N,Condition,Transmission principle,151,57,94,0,0
+661195,macromedia_com-2011-B,Top_N,Modality,Transmission principle,151,40,111,0,0
+661195,macromedia_com-2011-B,Top_N,Consequence,Transmission principle,151,23,128,0,0
+662082,magazine-agent_com-2018-B,Bottom_N,Sender,CI information flow,35,14,21,0,0
+662082,magazine-agent_com-2018-B,Bottom_N,Recipient,CI information flow,35,15,20,0,0
+662082,magazine-agent_com-2018-B,Bottom_N,Subject,CI information flow,35,10,25,0,0
+662082,magazine-agent_com-2018-B,Bottom_N,Attribute,CI information flow,35,14,21,0,0
+662082,magazine-agent_com-2018-B,Bottom_N,Aim,Transmission principle,35,15,20,0,5
+662082,magazine-agent_com-2018-B,Bottom_N,Condition,Transmission principle,35,13,22,0,0
+662082,magazine-agent_com-2018-B,Bottom_N,Modality,Transmission principle,35,12,23,0,0
+662082,magazine-agent_com-2018-B,Bottom_N,Consequence,Transmission principle,35,3,32,0,0
+681753,mcafee_com-2019-B,Top_N,Sender,CI information flow,114,21,93,0,0
+681753,mcafee_com-2019-B,Top_N,Recipient,CI information flow,114,29,85,0,0
+681753,mcafee_com-2019-B,Top_N,Subject,CI information flow,114,16,98,0,0
+681753,mcafee_com-2019-B,Top_N,Attribute,CI information flow,114,31,83,0,0
+681753,mcafee_com-2019-B,Top_N,Aim,Transmission principle,114,22,85,7,17
+681753,mcafee_com-2019-B,Top_N,Condition,Transmission principle,114,22,92,0,0
+681753,mcafee_com-2019-B,Top_N,Modality,Transmission principle,114,21,93,0,0
+681753,mcafee_com-2019-B,Top_N,Consequence,Transmission principle,114,5,109,0,0
+689897,lifeoptimizer_org-2018-A,Bottom_N,Sender,CI information flow,38,14,24,0,0
+689897,lifeoptimizer_org-2018-A,Bottom_N,Recipient,CI information flow,38,19,19,0,0
+689897,lifeoptimizer_org-2018-A,Bottom_N,Subject,CI information flow,38,7,31,0,0
+689897,lifeoptimizer_org-2018-A,Bottom_N,Attribute,CI information flow,38,20,18,0,0
+689897,lifeoptimizer_org-2018-A,Bottom_N,Aim,Transmission principle,38,12,25,1,1
+689897,lifeoptimizer_org-2018-A,Bottom_N,Condition,Transmission principle,38,18,20,0,0
+689897,lifeoptimizer_org-2018-A,Bottom_N,Modality,Transmission principle,38,14,24,0,0
+689897,lifeoptimizer_org-2018-A,Bottom_N,Consequence,Transmission principle,38,8,30,0,0
+692216,linkedin_com-2016-A,Top_N,Sender,CI information flow,128,39,89,0,0
+692216,linkedin_com-2016-A,Top_N,Recipient,CI information flow,128,58,70,0,0
+692216,linkedin_com-2016-A,Top_N,Subject,CI information flow,128,39,89,0,0
+692216,linkedin_com-2016-A,Top_N,Attribute,CI information flow,128,57,71,0,0
+692216,linkedin_com-2016-A,Top_N,Aim,Transmission principle,128,48,78,2,6
+692216,linkedin_com-2016-A,Top_N,Condition,Transmission principle,128,61,67,0,0
+692216,linkedin_com-2016-A,Top_N,Modality,Transmission principle,128,37,91,0,0
+692216,linkedin_com-2016-A,Top_N,Consequence,Transmission principle,128,21,107,0,0
+694167,literacycenter_net-2019-B,Bottom_N,Sender,CI information flow,20,5,15,0,0
+694167,literacycenter_net-2019-B,Bottom_N,Recipient,CI information flow,20,7,13,0,0
+694167,literacycenter_net-2019-B,Bottom_N,Subject,CI information flow,20,4,16,0,0
+694167,literacycenter_net-2019-B,Bottom_N,Attribute,CI information flow,20,6,14,0,0
+694167,literacycenter_net-2019-B,Bottom_N,Aim,Transmission principle,20,2,17,1,3
+694167,literacycenter_net-2019-B,Bottom_N,Condition,Transmission principle,20,7,13,0,0
+694167,literacycenter_net-2019-B,Bottom_N,Modality,Transmission principle,20,6,14,0,0
+694167,literacycenter_net-2019-B,Bottom_N,Consequence,Transmission principle,20,2,18,0,0
+709522,kaspersky_com-2019-B,Top_N,Sender,CI information flow,323,51,272,0,1
+709522,kaspersky_com-2019-B,Top_N,Recipient,CI information flow,323,82,241,0,0
+709522,kaspersky_com-2019-B,Top_N,Subject,CI information flow,323,38,285,0,0
+709522,kaspersky_com-2019-B,Top_N,Attribute,CI information flow,323,91,232,0,0
+709522,kaspersky_com-2019-B,Top_N,Aim,Transmission principle,323,74,240,9,26
+709522,kaspersky_com-2019-B,Top_N,Condition,Transmission principle,323,104,219,0,0
+709522,kaspersky_com-2019-B,Top_N,Modality,Transmission principle,323,46,277,0,0
+709522,kaspersky_com-2019-B,Top_N,Consequence,Transmission principle,323,33,289,1,0
+725307,intuit_com-2019-B,Top_N,Sender,CI information flow,197,33,164,0,0
+725307,intuit_com-2019-B,Top_N,Recipient,CI information flow,197,50,147,0,0
+725307,intuit_com-2019-B,Top_N,Subject,CI information flow,197,35,162,0,0
+725307,intuit_com-2019-B,Top_N,Attribute,CI information flow,197,49,148,0,0
+725307,intuit_com-2019-B,Top_N,Aim,Transmission principle,197,49,139,9,15
+725307,intuit_com-2019-B,Top_N,Condition,Transmission principle,197,52,144,1,0
+725307,intuit_com-2019-B,Top_N,Modality,Transmission principle,197,45,152,0,0
+725307,intuit_com-2019-B,Top_N,Consequence,Transmission principle,197,10,185,2,0
+746602,hubspot_com-2019-A,Top_N,Sender,CI information flow,142,24,118,0,0
+746602,hubspot_com-2019-A,Top_N,Recipient,CI information flow,142,35,106,1,0
+746602,hubspot_com-2019-A,Top_N,Subject,CI information flow,142,18,124,0,0
+746602,hubspot_com-2019-A,Top_N,Attribute,CI information flow,142,38,103,1,0
+746602,hubspot_com-2019-A,Top_N,Aim,Transmission principle,142,29,108,5,16
+746602,hubspot_com-2019-A,Top_N,Condition,Transmission principle,142,46,95,1,0
+746602,hubspot_com-2019-A,Top_N,Modality,Transmission principle,142,21,121,0,0
+746602,hubspot_com-2019-A,Top_N,Consequence,Transmission principle,142,13,129,0,0
+749817,ibm_com-2019-B,Top_N,Sender,CI information flow,75,11,64,0,0
+749817,ibm_com-2019-B,Top_N,Recipient,CI information flow,75,22,53,0,0
+749817,ibm_com-2019-B,Top_N,Subject,CI information flow,75,11,64,0,0
+749817,ibm_com-2019-B,Top_N,Attribute,CI information flow,75,23,52,0,0
+749817,ibm_com-2019-B,Top_N,Aim,Transmission principle,75,19,54,2,4
+749817,ibm_com-2019-B,Top_N,Condition,Transmission principle,75,30,45,0,0
+749817,ibm_com-2019-B,Top_N,Modality,Transmission principle,75,13,62,0,0
+749817,ibm_com-2019-B,Top_N,Consequence,Transmission principle,75,5,70,0,0
+756383,imdb_com-2019-B,Top_N,Sender,CI information flow,93,25,68,0,0
+756383,imdb_com-2019-B,Top_N,Recipient,CI information flow,93,33,60,0,0
+756383,imdb_com-2019-B,Top_N,Subject,CI information flow,93,14,79,0,0
+756383,imdb_com-2019-B,Top_N,Attribute,CI information flow,93,26,67,0,0
+756383,imdb_com-2019-B,Top_N,Aim,Transmission principle,93,24,65,4,10
+756383,imdb_com-2019-B,Top_N,Condition,Transmission principle,93,31,62,0,0
+756383,imdb_com-2019-B,Top_N,Modality,Transmission principle,93,19,74,0,0
+756383,imdb_com-2019-B,Top_N,Consequence,Transmission principle,93,13,80,0,0
+757165,imomoko_com-2019-A,Bottom_N,Sender,CI information flow,28,8,20,0,0
+757165,imomoko_com-2019-A,Bottom_N,Recipient,CI information flow,28,11,17,0,0
+757165,imomoko_com-2019-A,Bottom_N,Subject,CI information flow,28,7,21,0,0
+757165,imomoko_com-2019-A,Bottom_N,Attribute,CI information flow,28,14,14,0,0
+757165,imomoko_com-2019-A,Bottom_N,Aim,Transmission principle,28,4,24,0,0
+757165,imomoko_com-2019-A,Bottom_N,Condition,Transmission principle,28,9,19,0,0
+757165,imomoko_com-2019-A,Bottom_N,Modality,Transmission principle,28,5,23,0,0
+757165,imomoko_com-2019-A,Bottom_N,Consequence,Transmission principle,28,2,26,0,0
+760751,indigorose_com-2019-A,Bottom_N,Sender,CI information flow,67,12,55,0,1
+760751,indigorose_com-2019-A,Bottom_N,Recipient,CI information flow,67,16,51,0,0
+760751,indigorose_com-2019-A,Bottom_N,Subject,CI information flow,67,10,57,0,0
+760751,indigorose_com-2019-A,Bottom_N,Attribute,CI information flow,67,20,47,0,0
+760751,indigorose_com-2019-A,Bottom_N,Aim,Transmission principle,67,14,52,1,4
+760751,indigorose_com-2019-A,Bottom_N,Condition,Transmission principle,67,17,50,0,0
+760751,indigorose_com-2019-A,Bottom_N,Modality,Transmission principle,67,9,57,1,0
+760751,indigorose_com-2019-A,Bottom_N,Consequence,Transmission principle,67,6,61,0,0
+761736,infobanc_com-2019-A,Bottom_N,Sender,CI information flow,41,6,35,0,0
+761736,infobanc_com-2019-A,Bottom_N,Recipient,CI information flow,41,9,32,0,0
+761736,infobanc_com-2019-A,Bottom_N,Subject,CI information flow,41,4,37,0,0
+761736,infobanc_com-2019-A,Bottom_N,Attribute,CI information flow,41,7,33,1,0
+761736,infobanc_com-2019-A,Bottom_N,Aim,Transmission principle,41,14,25,2,4
+761736,infobanc_com-2019-A,Bottom_N,Condition,Transmission principle,41,11,30,0,0
+761736,infobanc_com-2019-A,Bottom_N,Modality,Transmission principle,41,4,37,0,0
+761736,infobanc_com-2019-A,Bottom_N,Consequence,Transmission principle,41,2,37,2,0
+780386,hipages_com_au-2019-B,Top_N,Sender,CI information flow,51,7,44,0,0
+780386,hipages_com_au-2019-B,Top_N,Recipient,CI information flow,51,10,41,0,0
+780386,hipages_com_au-2019-B,Top_N,Subject,CI information flow,51,7,44,0,0
+780386,hipages_com_au-2019-B,Top_N,Attribute,CI information flow,51,7,44,0,0
+780386,hipages_com_au-2019-B,Top_N,Aim,Transmission principle,51,7,44,0,3
+780386,hipages_com_au-2019-B,Top_N,Condition,Transmission principle,51,7,44,0,0
+780386,hipages_com_au-2019-B,Top_N,Modality,Transmission principle,51,8,43,0,0
+780386,hipages_com_au-2019-B,Top_N,Consequence,Transmission principle,51,3,47,1,0
+782944,holidaywatchdog_com-2019-A,Bottom_N,Sender,CI information flow,173,37,135,1,0
+782944,holidaywatchdog_com-2019-A,Bottom_N,Recipient,CI information flow,173,52,120,1,0
+782944,holidaywatchdog_com-2019-A,Bottom_N,Subject,CI information flow,173,34,139,0,0
+782944,holidaywatchdog_com-2019-A,Bottom_N,Attribute,CI information flow,173,54,119,0,0
+782944,holidaywatchdog_com-2019-A,Bottom_N,Aim,Transmission principle,173,31,137,5,13
+782944,holidaywatchdog_com-2019-A,Bottom_N,Condition,Transmission principle,173,68,105,0,0
+782944,holidaywatchdog_com-2019-A,Bottom_N,Modality,Transmission principle,173,45,128,0,0
+782944,holidaywatchdog_com-2019-A,Bottom_N,Consequence,Transmission principle,173,15,157,1,0
+788051,healthscout_com-2017-A,Bottom_N,Sender,CI information flow,89,14,74,1,0
+788051,healthscout_com-2017-A,Bottom_N,Recipient,CI information flow,89,20,69,0,0
+788051,healthscout_com-2017-A,Bottom_N,Subject,CI information flow,89,13,76,0,0
+788051,healthscout_com-2017-A,Bottom_N,Attribute,CI information flow,89,22,67,0,0
+788051,healthscout_com-2017-A,Bottom_N,Aim,Transmission principle,89,17,72,0,8
+788051,healthscout_com-2017-A,Bottom_N,Condition,Transmission principle,89,24,65,0,0
+788051,healthscout_com-2017-A,Bottom_N,Modality,Transmission principle,89,24,65,0,0
+788051,healthscout_com-2017-A,Bottom_N,Consequence,Transmission principle,89,10,79,0,0
+794865,geico_com-2006-A,longitudinal,Sender,CI information flow,44,10,34,0,0
+794865,geico_com-2006-A,longitudinal,Recipient,CI information flow,44,20,24,0,0
+794865,geico_com-2006-A,longitudinal,Subject,CI information flow,44,12,32,0,0
+794865,geico_com-2006-A,longitudinal,Attribute,CI information flow,44,21,23,0,0
+794865,geico_com-2006-A,longitudinal,Aim,Transmission principle,44,11,32,1,4
+794865,geico_com-2006-A,longitudinal,Condition,Transmission principle,44,19,25,0,0
+794865,geico_com-2006-A,longitudinal,Modality,Transmission principle,44,11,33,0,0
+794865,geico_com-2006-A,longitudinal,Consequence,Transmission principle,44,5,39,0,0
+794866,geico_com-2005-A,longitudinal,Sender,CI information flow,44,10,34,0,0
+794866,geico_com-2005-A,longitudinal,Recipient,CI information flow,44,20,24,0,0
+794866,geico_com-2005-A,longitudinal,Subject,CI information flow,44,12,32,0,0
+794866,geico_com-2005-A,longitudinal,Attribute,CI information flow,44,20,24,0,0
+794866,geico_com-2005-A,longitudinal,Aim,Transmission principle,44,11,31,2,3
+794866,geico_com-2005-A,longitudinal,Condition,Transmission principle,44,18,26,0,0
+794866,geico_com-2005-A,longitudinal,Modality,Transmission principle,44,11,33,0,0
+794866,geico_com-2005-A,longitudinal,Consequence,Transmission principle,44,5,39,0,0
+794867,geico_com-2004-B,longitudinal,Sender,CI information flow,45,7,38,0,0
+794867,geico_com-2004-B,longitudinal,Recipient,CI information flow,45,19,26,0,0
+794867,geico_com-2004-B,longitudinal,Subject,CI information flow,45,10,35,0,0
+794867,geico_com-2004-B,longitudinal,Attribute,CI information flow,45,16,29,0,0
+794867,geico_com-2004-B,longitudinal,Aim,Transmission principle,45,12,32,1,2
+794867,geico_com-2004-B,longitudinal,Condition,Transmission principle,45,21,24,0,0
+794867,geico_com-2004-B,longitudinal,Modality,Transmission principle,45,10,35,0,0
+794867,geico_com-2004-B,longitudinal,Consequence,Transmission principle,45,5,40,0,0
+794868,geico_com-2007-A,longitudinal,Sender,CI information flow,68,12,56,0,0
+794868,geico_com-2007-A,longitudinal,Recipient,CI information flow,68,20,48,0,0
+794868,geico_com-2007-A,longitudinal,Subject,CI information flow,68,9,59,0,0
+794868,geico_com-2007-A,longitudinal,Attribute,CI information flow,68,21,47,0,0
+794868,geico_com-2007-A,longitudinal,Aim,Transmission principle,68,17,48,3,5
+794868,geico_com-2007-A,longitudinal,Condition,Transmission principle,68,16,52,0,0
+794868,geico_com-2007-A,longitudinal,Modality,Transmission principle,68,18,50,0,0
+794868,geico_com-2007-A,longitudinal,Consequence,Transmission principle,68,4,64,0,0
+794870,geico_com-2008-A,longitudinal,Sender,CI information flow,70,11,59,0,0
+794870,geico_com-2008-A,longitudinal,Recipient,CI information flow,70,18,52,0,0
+794870,geico_com-2008-A,longitudinal,Subject,CI information flow,70,10,60,0,0
+794870,geico_com-2008-A,longitudinal,Attribute,CI information flow,70,22,48,0,0
+794870,geico_com-2008-A,longitudinal,Aim,Transmission principle,70,17,53,0,9
+794870,geico_com-2008-A,longitudinal,Condition,Transmission principle,70,16,54,0,0
+794870,geico_com-2008-A,longitudinal,Modality,Transmission principle,70,19,51,0,0
+794870,geico_com-2008-A,longitudinal,Consequence,Transmission principle,70,4,66,0,0
+794873,geico_com-2019-A,longitudinal,Sender,CI information flow,81,14,67,0,0
+794873,geico_com-2019-A,longitudinal,Recipient,CI information flow,81,26,55,0,0
+794873,geico_com-2019-A,longitudinal,Subject,CI information flow,81,10,71,0,0
+794873,geico_com-2019-A,longitudinal,Attribute,CI information flow,81,27,54,0,0
+794873,geico_com-2019-A,longitudinal,Aim,Transmission principle,81,22,57,2,5
+794873,geico_com-2019-A,longitudinal,Condition,Transmission principle,81,22,59,0,0
+794873,geico_com-2019-A,longitudinal,Modality,Transmission principle,81,21,60,0,0
+794873,geico_com-2019-A,longitudinal,Consequence,Transmission principle,81,5,76,0,0
+794874,geico_com-2018-A,longitudinal,Sender,CI information flow,81,15,66,0,0
+794874,geico_com-2018-A,longitudinal,Recipient,CI information flow,81,23,58,0,0
+794874,geico_com-2018-A,longitudinal,Subject,CI information flow,81,10,71,0,0
+794874,geico_com-2018-A,longitudinal,Attribute,CI information flow,81,28,53,0,0
+794874,geico_com-2018-A,longitudinal,Aim,Transmission principle,81,22,59,0,5
+794874,geico_com-2018-A,longitudinal,Condition,Transmission principle,81,20,61,0,0
+794874,geico_com-2018-A,longitudinal,Modality,Transmission principle,81,20,61,0,0
+794874,geico_com-2018-A,longitudinal,Consequence,Transmission principle,81,4,76,1,0
+801094,github_com-2009-A,longitudinal,Sender,CI information flow,17,8,9,0,0
+801094,github_com-2009-A,longitudinal,Recipient,CI information flow,17,8,9,0,0
+801094,github_com-2009-A,longitudinal,Subject,CI information flow,17,4,13,0,0
+801094,github_com-2009-A,longitudinal,Attribute,CI information flow,17,8,9,0,0
+801094,github_com-2009-A,longitudinal,Aim,Transmission principle,17,6,11,0,2
+801094,github_com-2009-A,longitudinal,Condition,Transmission principle,17,9,8,0,0
+801094,github_com-2009-A,longitudinal,Modality,Transmission principle,17,4,13,0,0
+801094,github_com-2009-A,longitudinal,Consequence,Transmission principle,17,3,13,1,0
+801096,github_com-2010-A,longitudinal,Sender,CI information flow,17,8,9,0,0
+801096,github_com-2010-A,longitudinal,Recipient,CI information flow,17,8,9,0,0
+801096,github_com-2010-A,longitudinal,Subject,CI information flow,17,4,13,0,0
+801096,github_com-2010-A,longitudinal,Attribute,CI information flow,17,8,9,0,0
+801096,github_com-2010-A,longitudinal,Aim,Transmission principle,17,6,11,0,2
+801096,github_com-2010-A,longitudinal,Condition,Transmission principle,17,7,10,0,0
+801096,github_com-2010-A,longitudinal,Modality,Transmission principle,17,5,12,0,0
+801096,github_com-2010-A,longitudinal,Consequence,Transmission principle,17,2,14,1,0
+801098,github_com-2012-A,longitudinal,Sender,CI information flow,17,6,11,0,0
+801098,github_com-2012-A,longitudinal,Recipient,CI information flow,17,7,10,0,0
+801098,github_com-2012-A,longitudinal,Subject,CI information flow,17,3,14,0,0
+801098,github_com-2012-A,longitudinal,Attribute,CI information flow,17,8,9,0,0
+801098,github_com-2012-A,longitudinal,Aim,Transmission principle,17,4,10,3,3
+801098,github_com-2012-A,longitudinal,Condition,Transmission principle,17,8,9,0,0
+801098,github_com-2012-A,longitudinal,Modality,Transmission principle,17,5,12,0,0
+801098,github_com-2012-A,longitudinal,Consequence,Transmission principle,17,2,15,0,0
+801099,github_com-2013-A,longitudinal,Sender,CI information flow,22,7,15,0,0
+801099,github_com-2013-A,longitudinal,Recipient,CI information flow,22,9,13,0,0
+801099,github_com-2013-A,longitudinal,Subject,CI information flow,22,3,19,0,0
+801099,github_com-2013-A,longitudinal,Attribute,CI information flow,22,8,14,0,0
+801099,github_com-2013-A,longitudinal,Aim,Transmission principle,22,7,14,1,3
+801099,github_com-2013-A,longitudinal,Condition,Transmission principle,22,8,13,1,0
+801099,github_com-2013-A,longitudinal,Modality,Transmission principle,22,5,17,0,0
+801099,github_com-2013-A,longitudinal,Consequence,Transmission principle,22,4,18,0,0
+801100,github_com-2014-A,longitudinal,Sender,CI information flow,22,6,16,0,0
+801100,github_com-2014-A,longitudinal,Recipient,CI information flow,22,8,14,0,0
+801100,github_com-2014-A,longitudinal,Subject,CI information flow,22,3,19,0,0
+801100,github_com-2014-A,longitudinal,Attribute,CI information flow,22,7,15,0,0
+801100,github_com-2014-A,longitudinal,Aim,Transmission principle,22,7,15,0,3
+801100,github_com-2014-A,longitudinal,Condition,Transmission principle,22,9,13,0,0
+801100,github_com-2014-A,longitudinal,Modality,Transmission principle,22,5,17,0,0
+801100,github_com-2014-A,longitudinal,Consequence,Transmission principle,22,4,18,0,0
+801103,github_com-2019-B,Top_N,Sender,CI information flow,245,44,201,0,0
+801103,github_com-2019-B,Top_N,Recipient,CI information flow,245,81,164,0,0
+801103,github_com-2019-B,Top_N,Subject,CI information flow,245,51,194,0,0
+801103,github_com-2019-B,Top_N,Attribute,CI information flow,245,86,158,1,0
+801103,github_com-2019-B,Top_N,Aim,Transmission principle,245,56,184,5,22
+801103,github_com-2019-B,Top_N,Condition,Transmission principle,245,88,157,0,0
+801103,github_com-2019-B,Top_N,Modality,Transmission principle,245,54,191,0,0
+801103,github_com-2019-B,Top_N,Consequence,Transmission principle,245,27,218,0,0
+808070,google_com-2011-A,longitudinal,Sender,CI information flow,10,0,10,0,0
+808070,google_com-2011-A,longitudinal,Recipient,CI information flow,10,0,10,0,0
+808070,google_com-2011-A,longitudinal,Subject,CI information flow,10,0,10,0,0
+808070,google_com-2011-A,longitudinal,Attribute,CI information flow,10,0,10,0,0
+808070,google_com-2011-A,longitudinal,Aim,Transmission principle,10,1,9,0,0
+808070,google_com-2011-A,longitudinal,Condition,Transmission principle,10,0,10,0,0
+808070,google_com-2011-A,longitudinal,Modality,Transmission principle,10,0,10,0,0
+808070,google_com-2011-A,longitudinal,Consequence,Transmission principle,10,0,10,0,0
+808072,google_com-2010-A,longitudinal,Sender,CI information flow,9,1,8,0,0
+808072,google_com-2010-A,longitudinal,Recipient,CI information flow,9,0,9,0,0
+808072,google_com-2010-A,longitudinal,Subject,CI information flow,9,0,9,0,0
+808072,google_com-2010-A,longitudinal,Attribute,CI information flow,9,0,9,0,0
+808072,google_com-2010-A,longitudinal,Aim,Transmission principle,9,1,8,0,1
+808072,google_com-2010-A,longitudinal,Condition,Transmission principle,9,1,8,0,0
+808072,google_com-2010-A,longitudinal,Modality,Transmission principle,9,0,9,0,0
+808072,google_com-2010-A,longitudinal,Consequence,Transmission principle,9,0,9,0,0
+808074,google_com-2015-A,longitudinal,Sender,CI information flow,117,18,99,0,0
+808074,google_com-2015-A,longitudinal,Recipient,CI information flow,117,37,80,0,0
+808074,google_com-2015-A,longitudinal,Subject,CI information flow,117,22,95,0,0
+808074,google_com-2015-A,longitudinal,Attribute,CI information flow,117,44,73,0,0
+808074,google_com-2015-A,longitudinal,Aim,Transmission principle,117,35,77,5,7
+808074,google_com-2015-A,longitudinal,Condition,Transmission principle,117,44,73,0,0
+808074,google_com-2015-A,longitudinal,Modality,Transmission principle,117,27,90,0,0
+808074,google_com-2015-A,longitudinal,Consequence,Transmission principle,117,19,98,0,0
+812967,gravatar_com-2019-B,Top_N,Sender,CI information flow,236,58,178,0,0
+812967,gravatar_com-2019-B,Top_N,Recipient,CI information flow,236,79,157,0,0
+812967,gravatar_com-2019-B,Top_N,Subject,CI information flow,236,57,179,0,0
+812967,gravatar_com-2019-B,Top_N,Attribute,CI information flow,236,80,155,1,0
+812967,gravatar_com-2019-B,Top_N,Aim,Transmission principle,236,64,164,8,18
+812967,gravatar_com-2019-B,Top_N,Condition,Transmission principle,236,84,152,0,0
+812967,gravatar_com-2019-B,Top_N,Modality,Transmission principle,236,56,180,0,0
+812967,gravatar_com-2019-B,Top_N,Consequence,Transmission principle,236,29,207,0,0
+814012,greendiary_com-2017-B,Bottom_N,Sender,CI information flow,117,22,95,0,0
+814012,greendiary_com-2017-B,Bottom_N,Recipient,CI information flow,117,26,91,0,0
+814012,greendiary_com-2017-B,Bottom_N,Subject,CI information flow,117,15,102,0,0
+814012,greendiary_com-2017-B,Bottom_N,Attribute,CI information flow,117,31,83,3,0
+814012,greendiary_com-2017-B,Bottom_N,Aim,Transmission principle,117,26,89,2,5
+814012,greendiary_com-2017-B,Bottom_N,Condition,Transmission principle,117,38,79,0,0
+814012,greendiary_com-2017-B,Bottom_N,Modality,Transmission principle,117,28,89,0,0
+814012,greendiary_com-2017-B,Bottom_N,Consequence,Transmission principle,117,8,109,0,0
+815971,github_com-2008-B,longitudinal,Sender,CI information flow,17,8,9,0,0
+815971,github_com-2008-B,longitudinal,Recipient,CI information flow,17,7,10,0,0
+815971,github_com-2008-B,longitudinal,Subject,CI information flow,17,4,13,0,0
+815971,github_com-2008-B,longitudinal,Attribute,CI information flow,17,8,9,0,0
+815971,github_com-2008-B,longitudinal,Aim,Transmission principle,17,6,10,1,2
+815971,github_com-2008-B,longitudinal,Condition,Transmission principle,17,8,9,0,0
+815971,github_com-2008-B,longitudinal,Modality,Transmission principle,17,4,13,0,0
+815971,github_com-2008-B,longitudinal,Consequence,Transmission principle,17,2,14,1,0
+815973,github_com-2016-A,longitudinal,Sender,CI information flow,22,8,14,0,0
+815973,github_com-2016-A,longitudinal,Recipient,CI information flow,22,8,14,0,0
+815973,github_com-2016-A,longitudinal,Subject,CI information flow,22,4,18,0,0
+815973,github_com-2016-A,longitudinal,Attribute,CI information flow,22,9,13,0,0
+815973,github_com-2016-A,longitudinal,Aim,Transmission principle,22,6,15,1,2
+815973,github_com-2016-A,longitudinal,Condition,Transmission principle,22,8,13,1,0
+815973,github_com-2016-A,longitudinal,Modality,Transmission principle,22,5,17,0,0
+815973,github_com-2016-A,longitudinal,Consequence,Transmission principle,22,3,19,0,0
+816205,google_com-2017-A,longitudinal,Sender,CI information flow,119,18,100,1,0
+816205,google_com-2017-A,longitudinal,Recipient,CI information flow,119,36,83,0,0
+816205,google_com-2017-A,longitudinal,Subject,CI information flow,119,24,95,0,0
+816205,google_com-2017-A,longitudinal,Attribute,CI information flow,119,47,72,0,0
+816205,google_com-2017-A,longitudinal,Aim,Transmission principle,119,38,79,2,6
+816205,google_com-2017-A,longitudinal,Condition,Transmission principle,119,44,75,0,0
+816205,google_com-2017-A,longitudinal,Modality,Transmission principle,119,28,91,0,0
+816205,google_com-2017-A,longitudinal,Consequence,Transmission principle,119,18,101,0,0
+816207,google_com-2017-B,Top_N,Sender,CI information flow,116,17,99,0,0
+816207,google_com-2017-B,Top_N,Recipient,CI information flow,116,36,80,0,0
+816207,google_com-2017-B,Top_N,Subject,CI information flow,116,21,95,0,0
+816207,google_com-2017-B,Top_N,Attribute,CI information flow,116,47,69,0,0
+816207,google_com-2017-B,Top_N,Aim,Transmission principle,116,33,80,3,7
+816207,google_com-2017-B,Top_N,Condition,Transmission principle,116,43,73,0,0
+816207,google_com-2017-B,Top_N,Modality,Transmission principle,116,27,89,0,0
+816207,google_com-2017-B,Top_N,Consequence,Transmission principle,116,13,103,0,0
+816208,google_com-2016-A,longitudinal,Sender,CI information flow,119,19,100,0,0
+816208,google_com-2016-A,longitudinal,Recipient,CI information flow,119,34,85,0,0
+816208,google_com-2016-A,longitudinal,Subject,CI information flow,119,24,95,0,0
+816208,google_com-2016-A,longitudinal,Attribute,CI information flow,119,45,74,0,0
+816208,google_com-2016-A,longitudinal,Aim,Transmission principle,119,36,79,4,6
+816208,google_com-2016-A,longitudinal,Condition,Transmission principle,119,45,74,0,0
+816208,google_com-2016-A,longitudinal,Modality,Transmission principle,119,27,92,0,0
+816208,google_com-2016-A,longitudinal,Consequence,Transmission principle,119,16,103,0,0
+825920,forbes_com-2018-B,Top_N,Sender,CI information flow,157,47,110,0,0
+825920,forbes_com-2018-B,Top_N,Recipient,CI information flow,157,58,99,0,0
+825920,forbes_com-2018-B,Top_N,Subject,CI information flow,157,29,128,0,0
+825920,forbes_com-2018-B,Top_N,Attribute,CI information flow,157,53,104,0,0
+825920,forbes_com-2018-B,Top_N,Aim,Transmission principle,157,50,105,2,11
+825920,forbes_com-2018-B,Top_N,Condition,Transmission principle,157,60,97,0,0
+825920,forbes_com-2018-B,Top_N,Modality,Transmission principle,157,35,122,0,0
+825920,forbes_com-2018-B,Top_N,Consequence,Transmission principle,157,23,134,0,0
+855574,facebook_com-2007-A,longitudinal,Sender,CI information flow,152,33,119,0,0
+855574,facebook_com-2007-A,longitudinal,Recipient,CI information flow,152,49,102,1,0
+855574,facebook_com-2007-A,longitudinal,Subject,CI information flow,152,31,121,0,0
+855574,facebook_com-2007-A,longitudinal,Attribute,CI information flow,152,50,102,0,0
+855574,facebook_com-2007-A,longitudinal,Aim,Transmission principle,152,31,118,3,7
+855574,facebook_com-2007-A,longitudinal,Condition,Transmission principle,152,56,96,0,0
+855574,facebook_com-2007-A,longitudinal,Modality,Transmission principle,152,39,113,0,0
+855574,facebook_com-2007-A,longitudinal,Consequence,Transmission principle,152,15,137,0,0
+855576,facebook_com-2005-B,longitudinal,Sender,CI information flow,11,4,7,0,0
+855576,facebook_com-2005-B,longitudinal,Recipient,CI information flow,11,6,5,0,0
+855576,facebook_com-2005-B,longitudinal,Subject,CI information flow,11,5,6,0,0
+855576,facebook_com-2005-B,longitudinal,Attribute,CI information flow,11,7,4,0,0
+855576,facebook_com-2005-B,longitudinal,Aim,Transmission principle,11,1,10,0,0
+855576,facebook_com-2005-B,longitudinal,Condition,Transmission principle,11,5,6,0,0
+855576,facebook_com-2005-B,longitudinal,Modality,Transmission principle,11,1,10,0,0
+855576,facebook_com-2005-B,longitudinal,Consequence,Transmission principle,11,0,11,0,0
+855577,facebook_com-2006-A,longitudinal,Sender,CI information flow,120,28,92,0,0
+855577,facebook_com-2006-A,longitudinal,Recipient,CI information flow,120,40,80,0,0
+855577,facebook_com-2006-A,longitudinal,Subject,CI information flow,120,30,90,0,0
+855577,facebook_com-2006-A,longitudinal,Attribute,CI information flow,120,42,78,0,0
+855577,facebook_com-2006-A,longitudinal,Aim,Transmission principle,120,31,88,1,6
+855577,facebook_com-2006-A,longitudinal,Condition,Transmission principle,120,48,72,0,0
+855577,facebook_com-2006-A,longitudinal,Modality,Transmission principle,120,32,88,0,0
+855577,facebook_com-2006-A,longitudinal,Consequence,Transmission principle,120,11,109,0,0
+855580,facebook_com-2008-A,longitudinal,Sender,CI information flow,157,38,119,0,0
+855580,facebook_com-2008-A,longitudinal,Recipient,CI information flow,157,55,101,1,0
+855580,facebook_com-2008-A,longitudinal,Subject,CI information flow,157,33,124,0,0
+855580,facebook_com-2008-A,longitudinal,Attribute,CI information flow,157,54,103,0,0
+855580,facebook_com-2008-A,longitudinal,Aim,Transmission principle,157,34,121,2,9
+855580,facebook_com-2008-A,longitudinal,Condition,Transmission principle,157,58,99,0,0
+855580,facebook_com-2008-A,longitudinal,Modality,Transmission principle,157,39,118,0,0
+855580,facebook_com-2008-A,longitudinal,Consequence,Transmission principle,157,18,139,0,0
+855581,facebook_com-2010-A,longitudinal,Sender,CI information flow,304,57,247,0,0
+855581,facebook_com-2010-A,longitudinal,Recipient,CI information flow,304,79,225,0,0
+855581,facebook_com-2010-A,longitudinal,Subject,CI information flow,304,51,253,0,0
+855581,facebook_com-2010-A,longitudinal,Attribute,CI information flow,304,89,215,0,0
+855581,facebook_com-2010-A,longitudinal,Aim,Transmission principle,304,63,236,5,13
+855581,facebook_com-2010-A,longitudinal,Condition,Transmission principle,304,102,202,0,0
+855581,facebook_com-2010-A,longitudinal,Modality,Transmission principle,304,61,243,0,0
+855581,facebook_com-2010-A,longitudinal,Consequence,Transmission principle,304,40,264,0,0
+855582,facebook_com-2009-B,longitudinal,Sender,CI information flow,269,52,217,0,1
+855582,facebook_com-2009-B,longitudinal,Recipient,CI information flow,269,70,199,0,0
+855582,facebook_com-2009-B,longitudinal,Subject,CI information flow,269,41,228,0,0
+855582,facebook_com-2009-B,longitudinal,Attribute,CI information flow,269,78,191,0,0
+855582,facebook_com-2009-B,longitudinal,Aim,Transmission principle,269,63,202,4,13
+855582,facebook_com-2009-B,longitudinal,Condition,Transmission principle,269,81,187,1,0
+855582,facebook_com-2009-B,longitudinal,Modality,Transmission principle,269,51,218,0,0
+855582,facebook_com-2009-B,longitudinal,Consequence,Transmission principle,269,31,238,0,0
+855583,facebook_com-2011-A,longitudinal,Sender,CI information flow,308,61,247,0,0
+855583,facebook_com-2011-A,longitudinal,Recipient,CI information flow,308,79,228,1,0
+855583,facebook_com-2011-A,longitudinal,Subject,CI information flow,308,54,254,0,0
+855583,facebook_com-2011-A,longitudinal,Attribute,CI information flow,308,86,221,1,0
+855583,facebook_com-2011-A,longitudinal,Aim,Transmission principle,308,66,235,7,18
+855583,facebook_com-2011-A,longitudinal,Condition,Transmission principle,308,100,208,0,0
+855583,facebook_com-2011-A,longitudinal,Modality,Transmission principle,308,64,244,0,0
+855583,facebook_com-2011-A,longitudinal,Consequence,Transmission principle,308,39,269,0,0
+855584,facebook_com-2016-A,longitudinal,Sender,CI information flow,120,42,77,1,0
+855584,facebook_com-2016-A,longitudinal,Recipient,CI information flow,120,44,76,0,0
+855584,facebook_com-2016-A,longitudinal,Subject,CI information flow,120,28,92,0,0
+855584,facebook_com-2016-A,longitudinal,Attribute,CI information flow,120,55,65,0,0
+855584,facebook_com-2016-A,longitudinal,Aim,Transmission principle,120,29,89,2,4
+855584,facebook_com-2016-A,longitudinal,Condition,Transmission principle,120,39,81,0,0
+855584,facebook_com-2016-A,longitudinal,Modality,Transmission principle,120,24,96,0,0
+855584,facebook_com-2016-A,longitudinal,Consequence,Transmission principle,120,8,112,0,0
+855585,facebook_com-2015-B,longitudinal,Sender,CI information flow,120,41,79,0,0
+855585,facebook_com-2015-B,longitudinal,Recipient,CI information flow,120,44,76,0,0
+855585,facebook_com-2015-B,longitudinal,Subject,CI information flow,120,26,94,0,0
+855585,facebook_com-2015-B,longitudinal,Attribute,CI information flow,120,55,65,0,0
+855585,facebook_com-2015-B,longitudinal,Aim,Transmission principle,120,26,92,2,3
+855585,facebook_com-2015-B,longitudinal,Condition,Transmission principle,120,42,78,0,0
+855585,facebook_com-2015-B,longitudinal,Modality,Transmission principle,120,24,96,0,0
+855585,facebook_com-2015-B,longitudinal,Consequence,Transmission principle,120,7,113,0,0
+855586,facebook_com-2017-B,longitudinal,Sender,CI information flow,120,40,79,1,0
+855586,facebook_com-2017-B,longitudinal,Recipient,CI information flow,120,44,76,0,0
+855586,facebook_com-2017-B,longitudinal,Subject,CI information flow,120,27,93,0,0
+855586,facebook_com-2017-B,longitudinal,Attribute,CI information flow,120,56,64,0,0
+855586,facebook_com-2017-B,longitudinal,Aim,Transmission principle,120,30,89,1,4
+855586,facebook_com-2017-B,longitudinal,Condition,Transmission principle,120,40,79,1,0
+855586,facebook_com-2017-B,longitudinal,Modality,Transmission principle,120,24,96,0,0
+855586,facebook_com-2017-B,longitudinal,Consequence,Transmission principle,120,7,113,0,0
+855587,facebook_com-2019-A,longitudinal,Sender,CI information flow,163,70,93,0,0
+855587,facebook_com-2019-A,longitudinal,Recipient,CI information flow,163,77,86,0,0
+855587,facebook_com-2019-A,longitudinal,Subject,CI information flow,163,61,101,1,0
+855587,facebook_com-2019-A,longitudinal,Attribute,CI information flow,163,94,69,0,0
+855587,facebook_com-2019-A,longitudinal,Aim,Transmission principle,163,49,112,2,1
+855587,facebook_com-2019-A,longitudinal,Condition,Transmission principle,163,64,99,0,0
+855587,facebook_com-2019-A,longitudinal,Modality,Transmission principle,163,49,114,0,0
+855587,facebook_com-2019-A,longitudinal,Consequence,Transmission principle,163,16,146,1,0
+855588,facebook_com-2019-B,Top_N,Sender,CI information flow,164,70,94,0,0
+855588,facebook_com-2019-B,Top_N,Recipient,CI information flow,164,78,86,0,0
+855588,facebook_com-2019-B,Top_N,Subject,CI information flow,164,62,102,0,0
+855588,facebook_com-2019-B,Top_N,Attribute,CI information flow,164,94,70,0,0
+855588,facebook_com-2019-B,Top_N,Aim,Transmission principle,164,50,112,2,2
+855588,facebook_com-2019-B,Top_N,Condition,Transmission principle,164,62,102,0,0
+855588,facebook_com-2019-B,Top_N,Modality,Transmission principle,164,47,117,0,0
+855588,facebook_com-2019-B,Top_N,Consequence,Transmission principle,164,17,147,0,0
+873125,dxpnet_com-2019-A,Bottom_N,Sender,CI information flow,54,4,50,0,0
+873125,dxpnet_com-2019-A,Bottom_N,Recipient,CI information flow,54,12,42,0,0
+873125,dxpnet_com-2019-A,Bottom_N,Subject,CI information flow,54,7,47,0,0
+873125,dxpnet_com-2019-A,Bottom_N,Attribute,CI information flow,54,13,41,0,0
+873125,dxpnet_com-2019-A,Bottom_N,Aim,Transmission principle,54,11,41,2,7
+873125,dxpnet_com-2019-A,Bottom_N,Condition,Transmission principle,54,20,34,0,0
+873125,dxpnet_com-2019-A,Bottom_N,Modality,Transmission principle,54,6,48,0,0
+873125,dxpnet_com-2019-A,Bottom_N,Consequence,Transmission principle,54,6,48,0,0
+876472,ebay_com-2019-B,Top_N,Sender,CI information flow,41,6,34,1,0
+876472,ebay_com-2019-B,Top_N,Recipient,CI information flow,41,11,30,0,0
+876472,ebay_com-2019-B,Top_N,Subject,CI information flow,41,10,31,0,0
+876472,ebay_com-2019-B,Top_N,Attribute,CI information flow,41,14,27,0,0
+876472,ebay_com-2019-B,Top_N,Aim,Transmission principle,41,9,31,1,2
+876472,ebay_com-2019-B,Top_N,Condition,Transmission principle,41,19,22,0,0
+876472,ebay_com-2019-B,Top_N,Modality,Transmission principle,41,5,35,1,0
+876472,ebay_com-2019-B,Top_N,Consequence,Transmission principle,41,10,31,0,0
+881204,eff_org-2000-B,longitudinal,Sender,CI information flow,51,7,44,0,0
+881204,eff_org-2000-B,longitudinal,Recipient,CI information flow,51,10,41,0,0
+881204,eff_org-2000-B,longitudinal,Subject,CI information flow,51,3,48,0,0
+881204,eff_org-2000-B,longitudinal,Attribute,CI information flow,51,10,41,0,0
+881204,eff_org-2000-B,longitudinal,Aim,Transmission principle,51,4,45,2,7
+881204,eff_org-2000-B,longitudinal,Condition,Transmission principle,51,14,37,0,0
+881204,eff_org-2000-B,longitudinal,Modality,Transmission principle,51,7,43,1,0
+881204,eff_org-2000-B,longitudinal,Consequence,Transmission principle,51,2,49,0,0
+881206,eff_org-2001-B,longitudinal,Sender,CI information flow,51,7,44,0,0
+881206,eff_org-2001-B,longitudinal,Recipient,CI information flow,51,10,41,0,0
+881206,eff_org-2001-B,longitudinal,Subject,CI information flow,51,3,48,0,0
+881206,eff_org-2001-B,longitudinal,Attribute,CI information flow,51,11,40,0,0
+881206,eff_org-2001-B,longitudinal,Aim,Transmission principle,51,4,46,1,8
+881206,eff_org-2001-B,longitudinal,Condition,Transmission principle,51,13,38,0,0
+881206,eff_org-2001-B,longitudinal,Modality,Transmission principle,51,10,41,0,0
+881206,eff_org-2001-B,longitudinal,Consequence,Transmission principle,51,3,48,0,0
+881207,eff_org-2002-A,longitudinal,Sender,CI information flow,24,3,21,0,0
+881207,eff_org-2002-A,longitudinal,Recipient,CI information flow,24,7,17,0,0
+881207,eff_org-2002-A,longitudinal,Subject,CI information flow,24,7,17,0,0
+881207,eff_org-2002-A,longitudinal,Attribute,CI information flow,24,7,17,0,0
+881207,eff_org-2002-A,longitudinal,Aim,Transmission principle,24,6,17,1,3
+881207,eff_org-2002-A,longitudinal,Condition,Transmission principle,24,11,13,0,0
+881207,eff_org-2002-A,longitudinal,Modality,Transmission principle,24,5,19,0,0
+881207,eff_org-2002-A,longitudinal,Consequence,Transmission principle,24,3,21,0,0
+881209,eff_org-2003-A,longitudinal,Sender,CI information flow,24,3,21,0,0
+881209,eff_org-2003-A,longitudinal,Recipient,CI information flow,24,7,17,0,0
+881209,eff_org-2003-A,longitudinal,Subject,CI information flow,24,6,18,0,0
+881209,eff_org-2003-A,longitudinal,Attribute,CI information flow,24,7,16,1,0
+881209,eff_org-2003-A,longitudinal,Aim,Transmission principle,24,5,19,0,1
+881209,eff_org-2003-A,longitudinal,Condition,Transmission principle,24,10,14,0,0
+881209,eff_org-2003-A,longitudinal,Modality,Transmission principle,24,5,19,0,0
+881209,eff_org-2003-A,longitudinal,Consequence,Transmission principle,24,2,21,1,0
+881210,eff_org-2004-A,longitudinal,Sender,CI information flow,27,4,23,0,0
+881210,eff_org-2004-A,longitudinal,Recipient,CI information flow,27,7,20,0,0
+881210,eff_org-2004-A,longitudinal,Subject,CI information flow,27,7,20,0,0
+881210,eff_org-2004-A,longitudinal,Attribute,CI information flow,27,5,22,0,0
+881210,eff_org-2004-A,longitudinal,Aim,Transmission principle,27,4,23,0,2
+881210,eff_org-2004-A,longitudinal,Condition,Transmission principle,27,12,15,0,0
+881210,eff_org-2004-A,longitudinal,Modality,Transmission principle,27,4,23,0,0
+881210,eff_org-2004-A,longitudinal,Consequence,Transmission principle,27,3,23,1,0
+881213,eff_org-2006-A,longitudinal,Sender,CI information flow,68,12,56,0,0
+881213,eff_org-2006-A,longitudinal,Recipient,CI information flow,68,26,42,0,0
+881213,eff_org-2006-A,longitudinal,Subject,CI information flow,68,15,53,0,0
+881213,eff_org-2006-A,longitudinal,Attribute,CI information flow,68,32,36,0,0
+881213,eff_org-2006-A,longitudinal,Aim,Transmission principle,68,15,52,1,2
+881213,eff_org-2006-A,longitudinal,Condition,Transmission principle,68,31,36,1,0
+881213,eff_org-2006-A,longitudinal,Modality,Transmission principle,68,21,47,0,0
+881213,eff_org-2006-A,longitudinal,Consequence,Transmission principle,68,10,58,0,0
+881215,eff_org-2005-A,longitudinal,Sender,CI information flow,27,4,23,0,0
+881215,eff_org-2005-A,longitudinal,Recipient,CI information flow,27,8,19,0,0
+881215,eff_org-2005-A,longitudinal,Subject,CI information flow,27,6,21,0,0
+881215,eff_org-2005-A,longitudinal,Attribute,CI information flow,27,6,21,0,0
+881215,eff_org-2005-A,longitudinal,Aim,Transmission principle,27,4,23,0,2
+881215,eff_org-2005-A,longitudinal,Condition,Transmission principle,27,11,16,0,0
+881215,eff_org-2005-A,longitudinal,Modality,Transmission principle,27,4,23,0,0
+881215,eff_org-2005-A,longitudinal,Consequence,Transmission principle,27,2,25,0,0
+881216,eff_org-2007-A,longitudinal,Sender,CI information flow,68,11,57,0,0
+881216,eff_org-2007-A,longitudinal,Recipient,CI information flow,68,27,41,0,0
+881216,eff_org-2007-A,longitudinal,Subject,CI information flow,68,14,54,0,0
+881216,eff_org-2007-A,longitudinal,Attribute,CI information flow,68,31,37,0,0
+881216,eff_org-2007-A,longitudinal,Aim,Transmission principle,68,15,53,0,1
+881216,eff_org-2007-A,longitudinal,Condition,Transmission principle,68,31,37,0,0
+881216,eff_org-2007-A,longitudinal,Modality,Transmission principle,68,20,48,0,0
+881216,eff_org-2007-A,longitudinal,Consequence,Transmission principle,68,12,56,0,0
+881219,eff_org-2010-A,longitudinal,Sender,CI information flow,70,13,57,0,0
+881219,eff_org-2010-A,longitudinal,Recipient,CI information flow,70,23,47,0,0
+881219,eff_org-2010-A,longitudinal,Subject,CI information flow,70,15,55,0,0
+881219,eff_org-2010-A,longitudinal,Attribute,CI information flow,70,27,43,0,0
+881219,eff_org-2010-A,longitudinal,Aim,Transmission principle,70,16,54,0,1
+881219,eff_org-2010-A,longitudinal,Condition,Transmission principle,70,31,39,0,0
+881219,eff_org-2010-A,longitudinal,Modality,Transmission principle,70,18,52,0,0
+881219,eff_org-2010-A,longitudinal,Consequence,Transmission principle,70,12,58,0,0
+881221,eff_org-2008-A,longitudinal,Sender,CI information flow,67,9,58,0,0
+881221,eff_org-2008-A,longitudinal,Recipient,CI information flow,67,26,41,0,0
+881221,eff_org-2008-A,longitudinal,Subject,CI information flow,67,16,51,0,0
+881221,eff_org-2008-A,longitudinal,Attribute,CI information flow,67,29,38,0,0
+881221,eff_org-2008-A,longitudinal,Aim,Transmission principle,67,16,51,0,0
+881221,eff_org-2008-A,longitudinal,Condition,Transmission principle,67,32,35,0,0
+881221,eff_org-2008-A,longitudinal,Modality,Transmission principle,67,20,47,0,0
+881221,eff_org-2008-A,longitudinal,Consequence,Transmission principle,67,11,56,0,0
+881223,eff_org-2009-A,longitudinal,Sender,CI information flow,70,11,59,0,0
+881223,eff_org-2009-A,longitudinal,Recipient,CI information flow,70,26,44,0,0
+881223,eff_org-2009-A,longitudinal,Subject,CI information flow,70,13,57,0,0
+881223,eff_org-2009-A,longitudinal,Attribute,CI information flow,70,29,41,0,0
+881223,eff_org-2009-A,longitudinal,Aim,Transmission principle,70,17,52,1,4
+881223,eff_org-2009-A,longitudinal,Condition,Transmission principle,70,29,40,1,0
+881223,eff_org-2009-A,longitudinal,Modality,Transmission principle,70,17,53,0,0
+881223,eff_org-2009-A,longitudinal,Consequence,Transmission principle,70,10,60,0,0
+881224,eff_org-2011-A,longitudinal,Sender,CI information flow,75,16,59,0,0
+881224,eff_org-2011-A,longitudinal,Recipient,CI information flow,75,29,46,0,0
+881224,eff_org-2011-A,longitudinal,Subject,CI information flow,75,16,59,0,0
+881224,eff_org-2011-A,longitudinal,Attribute,CI information flow,75,34,41,0,0
+881224,eff_org-2011-A,longitudinal,Aim,Transmission principle,75,18,57,0,5
+881224,eff_org-2011-A,longitudinal,Condition,Transmission principle,75,35,39,1,0
+881224,eff_org-2011-A,longitudinal,Modality,Transmission principle,75,21,54,0,0
+881224,eff_org-2011-A,longitudinal,Consequence,Transmission principle,75,13,62,0,0
+881225,eff_org-2012-A,longitudinal,Sender,CI information flow,74,16,58,0,0
+881225,eff_org-2012-A,longitudinal,Recipient,CI information flow,74,31,43,0,0
+881225,eff_org-2012-A,longitudinal,Subject,CI information flow,74,16,58,0,0
+881225,eff_org-2012-A,longitudinal,Attribute,CI information flow,74,34,40,0,0
+881225,eff_org-2012-A,longitudinal,Aim,Transmission principle,74,17,55,2,3
+881225,eff_org-2012-A,longitudinal,Condition,Transmission principle,74,34,39,1,0
+881225,eff_org-2012-A,longitudinal,Modality,Transmission principle,74,22,52,0,0
+881225,eff_org-2012-A,longitudinal,Consequence,Transmission principle,74,6,68,0,0
+881228,eff_org-2013-A,longitudinal,Sender,CI information flow,76,12,64,0,0
+881228,eff_org-2013-A,longitudinal,Recipient,CI information flow,76,27,49,0,0
+881228,eff_org-2013-A,longitudinal,Subject,CI information flow,76,12,64,0,0
+881228,eff_org-2013-A,longitudinal,Attribute,CI information flow,76,32,44,0,0
+881228,eff_org-2013-A,longitudinal,Aim,Transmission principle,76,19,57,0,5
+881228,eff_org-2013-A,longitudinal,Condition,Transmission principle,76,37,38,1,0
+881228,eff_org-2013-A,longitudinal,Modality,Transmission principle,76,19,57,0,0
+881228,eff_org-2013-A,longitudinal,Consequence,Transmission principle,76,8,68,0,0
+881229,eff_org-2015-A,longitudinal,Sender,CI information flow,80,14,66,0,0
+881229,eff_org-2015-A,longitudinal,Recipient,CI information flow,80,28,52,0,0
+881229,eff_org-2015-A,longitudinal,Subject,CI information flow,80,14,66,0,0
+881229,eff_org-2015-A,longitudinal,Attribute,CI information flow,80,32,48,0,0
+881229,eff_org-2015-A,longitudinal,Aim,Transmission principle,80,19,61,0,6
+881229,eff_org-2015-A,longitudinal,Condition,Transmission principle,80,33,45,2,0
+881229,eff_org-2015-A,longitudinal,Modality,Transmission principle,80,23,57,0,0
+881229,eff_org-2015-A,longitudinal,Consequence,Transmission principle,80,10,68,2,0
+881231,eff_org-2014-A,longitudinal,Sender,CI information flow,82,14,68,0,0
+881231,eff_org-2014-A,longitudinal,Recipient,CI information flow,82,30,52,0,0
+881231,eff_org-2014-A,longitudinal,Subject,CI information flow,82,14,68,0,0
+881231,eff_org-2014-A,longitudinal,Attribute,CI information flow,82,34,48,0,0
+881231,eff_org-2014-A,longitudinal,Aim,Transmission principle,82,20,60,2,6
+881231,eff_org-2014-A,longitudinal,Condition,Transmission principle,82,32,48,2,0
+881231,eff_org-2014-A,longitudinal,Modality,Transmission principle,82,21,61,0,0
+881231,eff_org-2014-A,longitudinal,Consequence,Transmission principle,82,10,71,1,0
+881236,eff_org-2019-A,longitudinal,Sender,CI information flow,101,16,65,20,20
+881236,eff_org-2019-A,longitudinal,Recipient,CI information flow,101,27,54,20,21
+881236,eff_org-2019-A,longitudinal,Subject,CI information flow,101,13,68,20,20
+881236,eff_org-2019-A,longitudinal,Attribute,CI information flow,101,38,43,20,20
+881236,eff_org-2019-A,longitudinal,Aim,Transmission principle,101,18,61,22,26
+881236,eff_org-2019-A,longitudinal,Condition,Transmission principle,101,40,39,22,20
+881236,eff_org-2019-A,longitudinal,Modality,Transmission principle,101,22,59,20,20
+881236,eff_org-2019-A,longitudinal,Consequence,Transmission principle,101,6,73,22,20
+881237,eff_org-2016-A,longitudinal,Sender,CI information flow,80,15,65,0,0
+881237,eff_org-2016-A,longitudinal,Recipient,CI information flow,80,28,52,0,0
+881237,eff_org-2016-A,longitudinal,Subject,CI information flow,80,14,66,0,0
+881237,eff_org-2016-A,longitudinal,Attribute,CI information flow,80,33,47,0,0
+881237,eff_org-2016-A,longitudinal,Aim,Transmission principle,80,22,56,2,5
+881237,eff_org-2016-A,longitudinal,Condition,Transmission principle,80,32,46,2,0
+881237,eff_org-2016-A,longitudinal,Modality,Transmission principle,80,24,56,0,0
+881237,eff_org-2016-A,longitudinal,Consequence,Transmission principle,80,11,67,2,0
+881239,eff_org-2018-A,longitudinal,Sender,CI information flow,84,12,71,1,0
+881239,eff_org-2018-A,longitudinal,Recipient,CI information flow,84,31,53,0,0
+881239,eff_org-2018-A,longitudinal,Subject,CI information flow,84,14,70,0,0
+881239,eff_org-2018-A,longitudinal,Attribute,CI information flow,84,32,52,0,0
+881239,eff_org-2018-A,longitudinal,Aim,Transmission principle,84,20,63,1,3
+881239,eff_org-2018-A,longitudinal,Condition,Transmission principle,84,32,50,2,0
+881239,eff_org-2018-A,longitudinal,Modality,Transmission principle,84,21,63,0,0
+881239,eff_org-2018-A,longitudinal,Consequence,Transmission principle,84,11,70,3,0
+881240,eff_org-2017-A,longitudinal,Sender,CI information flow,82,14,67,1,0
+881240,eff_org-2017-A,longitudinal,Recipient,CI information flow,82,29,53,0,0
+881240,eff_org-2017-A,longitudinal,Subject,CI information flow,82,15,67,0,0
+881240,eff_org-2017-A,longitudinal,Attribute,CI information flow,82,32,50,0,0
+881240,eff_org-2017-A,longitudinal,Aim,Transmission principle,82,21,60,1,5
+881240,eff_org-2017-A,longitudinal,Condition,Transmission principle,82,31,49,2,0
+881240,eff_org-2017-A,longitudinal,Modality,Transmission principle,82,21,61,0,0
+881240,eff_org-2017-A,longitudinal,Consequence,Transmission principle,82,10,69,3,0
+895840,deltastock_com-2019-B,Bottom_N,Sender,CI information flow,87,13,72,2,0
+895840,deltastock_com-2019-B,Bottom_N,Recipient,CI information flow,87,32,54,1,0
+895840,deltastock_com-2019-B,Bottom_N,Subject,CI information flow,87,12,74,1,0
+895840,deltastock_com-2019-B,Bottom_N,Attribute,CI information flow,87,30,57,0,0
+895840,deltastock_com-2019-B,Bottom_N,Aim,Transmission principle,87,31,52,4,9
+895840,deltastock_com-2019-B,Bottom_N,Condition,Transmission principle,87,30,57,0,0
+895840,deltastock_com-2019-B,Bottom_N,Modality,Transmission principle,87,11,76,0,0
+895840,deltastock_com-2019-B,Bottom_N,Consequence,Transmission principle,87,9,78,0,0
+899288,deviantart_com-2019-A,Top_N,Sender,CI information flow,161,27,132,2,0
+899288,deviantart_com-2019-A,Top_N,Recipient,CI information flow,161,49,112,0,0
+899288,deviantart_com-2019-A,Top_N,Subject,CI information flow,161,29,132,0,0
+899288,deviantart_com-2019-A,Top_N,Attribute,CI information flow,161,51,109,1,0
+899288,deviantart_com-2019-A,Top_N,Aim,Transmission principle,161,34,120,7,13
+899288,deviantart_com-2019-A,Top_N,Condition,Transmission principle,161,53,106,2,0
+899288,deviantart_com-2019-A,Top_N,Modality,Transmission principle,161,38,123,0,0
+899288,deviantart_com-2019-A,Top_N,Consequence,Transmission principle,161,24,137,0,0
+907403,dnamagazine_com_au-2019-B,Bottom_N,Sender,CI information flow,167,24,143,0,0
+907403,dnamagazine_com_au-2019-B,Bottom_N,Recipient,CI information flow,167,51,116,0,0
+907403,dnamagazine_com_au-2019-B,Bottom_N,Subject,CI information flow,167,21,146,0,0
+907403,dnamagazine_com_au-2019-B,Bottom_N,Attribute,CI information flow,167,71,96,0,0
+907403,dnamagazine_com_au-2019-B,Bottom_N,Aim,Transmission principle,167,41,122,4,17
+907403,dnamagazine_com_au-2019-B,Bottom_N,Condition,Transmission principle,167,52,114,1,0
+907403,dnamagazine_com_au-2019-B,Bottom_N,Modality,Transmission principle,167,28,139,0,0
+907403,dnamagazine_com_au-2019-B,Bottom_N,Consequence,Transmission principle,167,16,151,0,0
+911224,doubleverify_com-2019-B,Top_N,Sender,CI information flow,62,15,47,0,0
+911224,doubleverify_com-2019-B,Top_N,Recipient,CI information flow,62,19,43,0,0
+911224,doubleverify_com-2019-B,Top_N,Subject,CI information flow,62,6,56,0,0
+911224,doubleverify_com-2019-B,Top_N,Attribute,CI information flow,62,30,32,0,0
+911224,doubleverify_com-2019-B,Top_N,Aim,Transmission principle,62,35,25,2,7
+911224,doubleverify_com-2019-B,Top_N,Condition,Transmission principle,62,13,49,0,0
+911224,doubleverify_com-2019-B,Top_N,Modality,Transmission principle,62,10,52,0,0
+911224,doubleverify_com-2019-B,Top_N,Consequence,Transmission principle,62,2,60,0,0
+929139,creativecommons_org-2019-B,Top_N,Sender,CI information flow,109,29,80,0,0
+929139,creativecommons_org-2019-B,Top_N,Recipient,CI information flow,109,36,73,0,0
+929139,creativecommons_org-2019-B,Top_N,Subject,CI information flow,109,23,86,0,0
+929139,creativecommons_org-2019-B,Top_N,Attribute,CI information flow,109,42,67,0,0
+929139,creativecommons_org-2019-B,Top_N,Aim,Transmission principle,109,26,81,2,9
+929139,creativecommons_org-2019-B,Top_N,Condition,Transmission principle,109,42,67,0,0
+929139,creativecommons_org-2019-B,Top_N,Modality,Transmission principle,109,39,70,0,0
+929139,creativecommons_org-2019-B,Top_N,Consequence,Transmission principle,109,13,96,0,0
+937442,dailymail_co_uk-2019-B,Top_N,Sender,CI information flow,276,55,218,3,1
+937442,dailymail_co_uk-2019-B,Top_N,Recipient,CI information flow,276,87,187,2,0
+937442,dailymail_co_uk-2019-B,Top_N,Subject,CI information flow,276,56,219,1,0
+937442,dailymail_co_uk-2019-B,Top_N,Attribute,CI information flow,276,97,178,1,0
+937442,dailymail_co_uk-2019-B,Top_N,Aim,Transmission principle,276,93,170,13,34
+937442,dailymail_co_uk-2019-B,Top_N,Condition,Transmission principle,276,79,196,1,0
+937442,dailymail_co_uk-2019-B,Top_N,Modality,Transmission principle,276,54,222,0,0
+937442,dailymail_co_uk-2019-B,Top_N,Consequence,Transmission principle,276,27,247,2,0
+943729,casalemedia_com-2014-B,Top_N,Sender,CI information flow,46,8,38,0,1
+943729,casalemedia_com-2014-B,Top_N,Recipient,CI information flow,46,12,34,0,0
+943729,casalemedia_com-2014-B,Top_N,Subject,CI information flow,46,8,38,0,0
+943729,casalemedia_com-2014-B,Top_N,Attribute,CI information flow,46,13,33,0,0
+943729,casalemedia_com-2014-B,Top_N,Aim,Transmission principle,46,10,35,1,6
+943729,casalemedia_com-2014-B,Top_N,Condition,Transmission principle,46,11,35,0,0
+943729,casalemedia_com-2014-B,Top_N,Modality,Transmission principle,46,8,38,0,0
+943729,casalemedia_com-2014-B,Top_N,Consequence,Transmission principle,46,1,45,0,0
+947116,cdc_gov-2018-A,Top_N,Sender,CI information flow,121,29,92,0,0
+947116,cdc_gov-2018-A,Top_N,Recipient,CI information flow,121,33,88,0,0
+947116,cdc_gov-2018-A,Top_N,Subject,CI information flow,121,21,100,0,0
+947116,cdc_gov-2018-A,Top_N,Attribute,CI information flow,121,39,81,1,0
+947116,cdc_gov-2018-A,Top_N,Aim,Transmission principle,121,33,86,2,5
+947116,cdc_gov-2018-A,Top_N,Condition,Transmission principle,121,46,75,0,0
+947116,cdc_gov-2018-A,Top_N,Modality,Transmission principle,121,30,91,0,0
+947116,cdc_gov-2018-A,Top_N,Consequence,Transmission principle,121,16,104,1,0
+957588,cisco_com-2019-B,Top_N,Sender,CI information flow,151,16,135,0,1
+957588,cisco_com-2019-B,Top_N,Recipient,CI information flow,151,27,124,0,0
+957588,cisco_com-2019-B,Top_N,Subject,CI information flow,151,13,138,0,0
+957588,cisco_com-2019-B,Top_N,Attribute,CI information flow,151,33,118,0,0
+957588,cisco_com-2019-B,Top_N,Aim,Transmission principle,151,34,116,1,9
+957588,cisco_com-2019-B,Top_N,Condition,Transmission principle,151,37,113,1,0
+957588,cisco_com-2019-B,Top_N,Modality,Transmission principle,151,21,130,0,0
+957588,cisco_com-2019-B,Top_N,Consequence,Transmission principle,151,10,141,0,0
+972314,bontrager_com-2015-B,Bottom_N,Sender,CI information flow,56,13,43,0,0
+972314,bontrager_com-2015-B,Bottom_N,Recipient,CI information flow,56,16,40,0,0
+972314,bontrager_com-2015-B,Bottom_N,Subject,CI information flow,56,11,45,0,0
+972314,bontrager_com-2015-B,Bottom_N,Attribute,CI information flow,56,21,35,0,0
+972314,bontrager_com-2015-B,Bottom_N,Aim,Transmission principle,56,15,41,0,2
+972314,bontrager_com-2015-B,Bottom_N,Condition,Transmission principle,56,14,41,1,0
+972314,bontrager_com-2015-B,Bottom_N,Modality,Transmission principle,56,12,44,0,0
+972314,bontrager_com-2015-B,Bottom_N,Consequence,Transmission principle,56,5,51,0,0
+985431,buzzfeed_com-2008-A,longitudinal,Sender,CI information flow,20,3,17,0,0
+985431,buzzfeed_com-2008-A,longitudinal,Recipient,CI information flow,20,5,15,0,0
+985431,buzzfeed_com-2008-A,longitudinal,Subject,CI information flow,20,2,18,0,0
+985431,buzzfeed_com-2008-A,longitudinal,Attribute,CI information flow,20,7,13,0,0
+985431,buzzfeed_com-2008-A,longitudinal,Aim,Transmission principle,20,3,17,0,0
+985431,buzzfeed_com-2008-A,longitudinal,Condition,Transmission principle,20,8,12,0,0
+985431,buzzfeed_com-2008-A,longitudinal,Modality,Transmission principle,20,6,14,0,0
+985431,buzzfeed_com-2008-A,longitudinal,Consequence,Transmission principle,20,4,16,0,0
+985432,buzzfeed_com-2007-A,longitudinal,Sender,CI information flow,20,3,17,0,0
+985432,buzzfeed_com-2007-A,longitudinal,Recipient,CI information flow,20,5,15,0,0
+985432,buzzfeed_com-2007-A,longitudinal,Subject,CI information flow,20,2,18,0,0
+985432,buzzfeed_com-2007-A,longitudinal,Attribute,CI information flow,20,8,12,0,0
+985432,buzzfeed_com-2007-A,longitudinal,Aim,Transmission principle,20,3,17,0,0
+985432,buzzfeed_com-2007-A,longitudinal,Condition,Transmission principle,20,8,12,0,0
+985432,buzzfeed_com-2007-A,longitudinal,Modality,Transmission principle,20,6,14,0,0
+985432,buzzfeed_com-2007-A,longitudinal,Consequence,Transmission principle,20,6,14,0,0
+985436,buzzfeed_com-2009-A,longitudinal,Sender,CI information flow,20,4,16,0,0
+985436,buzzfeed_com-2009-A,longitudinal,Recipient,CI information flow,20,5,15,0,0
+985436,buzzfeed_com-2009-A,longitudinal,Subject,CI information flow,20,2,18,0,0
+985436,buzzfeed_com-2009-A,longitudinal,Attribute,CI information flow,20,8,12,0,0
+985436,buzzfeed_com-2009-A,longitudinal,Aim,Transmission principle,20,4,16,0,0
+985436,buzzfeed_com-2009-A,longitudinal,Condition,Transmission principle,20,8,12,0,0
+985436,buzzfeed_com-2009-A,longitudinal,Modality,Transmission principle,20,6,14,0,0
+985436,buzzfeed_com-2009-A,longitudinal,Consequence,Transmission principle,20,4,16,0,0
+985437,buzzfeed_com-2011-A,longitudinal,Sender,CI information flow,20,4,16,0,0
+985437,buzzfeed_com-2011-A,longitudinal,Recipient,CI information flow,20,5,15,0,0
+985437,buzzfeed_com-2011-A,longitudinal,Subject,CI information flow,20,2,18,0,0
+985437,buzzfeed_com-2011-A,longitudinal,Attribute,CI information flow,20,7,13,0,0
+985437,buzzfeed_com-2011-A,longitudinal,Aim,Transmission principle,20,4,16,0,0
+985437,buzzfeed_com-2011-A,longitudinal,Condition,Transmission principle,20,8,12,0,0
+985437,buzzfeed_com-2011-A,longitudinal,Modality,Transmission principle,20,6,14,0,0
+985437,buzzfeed_com-2011-A,longitudinal,Consequence,Transmission principle,20,4,16,0,0
+985438,buzzfeed_com-2014-B,longitudinal,Sender,CI information flow,125,26,99,0,0
+985438,buzzfeed_com-2014-B,longitudinal,Recipient,CI information flow,125,50,75,0,0
+985438,buzzfeed_com-2014-B,longitudinal,Subject,CI information flow,125,18,107,0,0
+985438,buzzfeed_com-2014-B,longitudinal,Attribute,CI information flow,125,45,80,0,0
+985438,buzzfeed_com-2014-B,longitudinal,Aim,Transmission principle,125,34,85,6,12
+985438,buzzfeed_com-2014-B,longitudinal,Condition,Transmission principle,125,37,87,1,0
+985438,buzzfeed_com-2014-B,longitudinal,Modality,Transmission principle,125,36,89,0,0
+985438,buzzfeed_com-2014-B,longitudinal,Consequence,Transmission principle,125,17,108,0,0
+985439,buzzfeed_com-2015-A,longitudinal,Sender,CI information flow,125,25,100,0,0
+985439,buzzfeed_com-2015-A,longitudinal,Recipient,CI information flow,125,48,77,0,0
+985439,buzzfeed_com-2015-A,longitudinal,Subject,CI information flow,125,19,106,0,0
+985439,buzzfeed_com-2015-A,longitudinal,Attribute,CI information flow,125,44,81,0,0
+985439,buzzfeed_com-2015-A,longitudinal,Aim,Transmission principle,125,33,88,4,10
+985439,buzzfeed_com-2015-A,longitudinal,Condition,Transmission principle,125,40,85,0,0
+985439,buzzfeed_com-2015-A,longitudinal,Modality,Transmission principle,125,36,89,0,0
+985439,buzzfeed_com-2015-A,longitudinal,Consequence,Transmission principle,125,18,107,0,0
+985442,buzzfeed_com-2016-A,longitudinal,Sender,CI information flow,125,26,99,0,0
+985442,buzzfeed_com-2016-A,longitudinal,Recipient,CI information flow,125,47,78,0,0
+985442,buzzfeed_com-2016-A,longitudinal,Subject,CI information flow,125,18,107,0,0
+985442,buzzfeed_com-2016-A,longitudinal,Attribute,CI information flow,125,45,80,0,0
+985442,buzzfeed_com-2016-A,longitudinal,Aim,Transmission principle,125,32,89,4,9
+985442,buzzfeed_com-2016-A,longitudinal,Condition,Transmission principle,125,37,88,0,0
+985442,buzzfeed_com-2016-A,longitudinal,Modality,Transmission principle,125,37,88,0,0
+985442,buzzfeed_com-2016-A,longitudinal,Consequence,Transmission principle,125,19,106,0,0
+990416,buzzfeed_com-2019-A,longitudinal,Sender,CI information flow,206,29,177,0,1
+990416,buzzfeed_com-2019-A,longitudinal,Recipient,CI information flow,206,54,152,0,0
+990416,buzzfeed_com-2019-A,longitudinal,Subject,CI information flow,206,41,165,0,0
+990416,buzzfeed_com-2019-A,longitudinal,Attribute,CI information flow,206,71,135,0,0
+990416,buzzfeed_com-2019-A,longitudinal,Aim,Transmission principle,206,60,139,7,20
+990416,buzzfeed_com-2019-A,longitudinal,Condition,Transmission principle,206,49,157,0,0
+990416,buzzfeed_com-2019-A,longitudinal,Modality,Transmission principle,206,38,168,0,0
+990416,buzzfeed_com-2019-A,longitudinal,Consequence,Transmission principle,206,19,186,1,0
+994618,badoo_com-2019-B,Top_N,Sender,CI information flow,171,30,141,0,2
+994618,badoo_com-2019-B,Top_N,Recipient,CI information flow,171,48,123,0,1
+994618,badoo_com-2019-B,Top_N,Subject,CI information flow,171,25,145,1,0
+994618,badoo_com-2019-B,Top_N,Attribute,CI information flow,171,47,124,0,0
+994618,badoo_com-2019-B,Top_N,Aim,Transmission principle,171,58,106,7,18
+994618,badoo_com-2019-B,Top_N,Condition,Transmission principle,171,52,118,1,0
+994618,badoo_com-2019-B,Top_N,Modality,Transmission principle,171,30,139,2,2
+994618,badoo_com-2019-B,Top_N,Consequence,Transmission principle,171,29,139,3,1
+996607,bankofamerica_com-2006-A,longitudinal,Sender,CI information flow,26,9,17,0,0
+996607,bankofamerica_com-2006-A,longitudinal,Recipient,CI information flow,26,10,16,0,0
+996607,bankofamerica_com-2006-A,longitudinal,Subject,CI information flow,26,8,18,0,0
+996607,bankofamerica_com-2006-A,longitudinal,Attribute,CI information flow,26,18,8,0,0
+996607,bankofamerica_com-2006-A,longitudinal,Aim,Transmission principle,26,7,18,1,0
+996607,bankofamerica_com-2006-A,longitudinal,Condition,Transmission principle,26,10,16,0,0
+996607,bankofamerica_com-2006-A,longitudinal,Modality,Transmission principle,26,12,14,0,0
+996607,bankofamerica_com-2006-A,longitudinal,Consequence,Transmission principle,26,1,25,0,0
+996608,bankofamerica_com-2005-B,longitudinal,Sender,CI information flow,26,10,16,0,0
+996608,bankofamerica_com-2005-B,longitudinal,Recipient,CI information flow,26,9,17,0,0
+996608,bankofamerica_com-2005-B,longitudinal,Subject,CI information flow,26,8,18,0,0
+996608,bankofamerica_com-2005-B,longitudinal,Attribute,CI information flow,26,17,9,0,0
+996608,bankofamerica_com-2005-B,longitudinal,Aim,Transmission principle,26,6,20,0,0
+996608,bankofamerica_com-2005-B,longitudinal,Condition,Transmission principle,26,9,17,0,0
+996608,bankofamerica_com-2005-B,longitudinal,Modality,Transmission principle,26,12,14,0,0
+996608,bankofamerica_com-2005-B,longitudinal,Consequence,Transmission principle,26,2,24,0,0
+996610,bankofamerica_com-2018-A,longitudinal,Sender,CI information flow,110,23,87,0,1
+996610,bankofamerica_com-2018-A,longitudinal,Recipient,CI information flow,110,26,83,1,0
+996610,bankofamerica_com-2018-A,longitudinal,Subject,CI information flow,110,8,102,0,0
+996610,bankofamerica_com-2018-A,longitudinal,Attribute,CI information flow,110,29,81,0,0
+996610,bankofamerica_com-2018-A,longitudinal,Aim,Transmission principle,110,32,75,3,10
+996610,bankofamerica_com-2018-A,longitudinal,Condition,Transmission principle,110,27,83,0,0
+996610,bankofamerica_com-2018-A,longitudinal,Modality,Transmission principle,110,26,84,0,0
+996610,bankofamerica_com-2018-A,longitudinal,Consequence,Transmission principle,110,13,96,1,0
+996613,bankofamerica_com-2016-A,longitudinal,Sender,CI information flow,111,22,89,0,1
+996613,bankofamerica_com-2016-A,longitudinal,Recipient,CI information flow,111,26,85,0,0
+996613,bankofamerica_com-2016-A,longitudinal,Subject,CI information flow,111,8,103,0,0
+996613,bankofamerica_com-2016-A,longitudinal,Attribute,CI information flow,111,29,82,0,0
+996613,bankofamerica_com-2016-A,longitudinal,Aim,Transmission principle,111,33,76,2,8
+996613,bankofamerica_com-2016-A,longitudinal,Condition,Transmission principle,111,26,84,1,0
+996613,bankofamerica_com-2016-A,longitudinal,Modality,Transmission principle,111,27,84,0,0
+996613,bankofamerica_com-2016-A,longitudinal,Consequence,Transmission principle,111,15,95,1,0
+996615,bankofamerica_com-2019-A,longitudinal,Sender,CI information flow,111,21,90,0,1
+996615,bankofamerica_com-2019-A,longitudinal,Recipient,CI information flow,111,27,84,0,0
+996615,bankofamerica_com-2019-A,longitudinal,Subject,CI information flow,111,7,104,0,0
+996615,bankofamerica_com-2019-A,longitudinal,Attribute,CI information flow,111,29,82,0,0
+996615,bankofamerica_com-2019-A,longitudinal,Aim,Transmission principle,111,31,79,1,9
+996615,bankofamerica_com-2019-A,longitudinal,Condition,Transmission principle,111,27,83,1,0
+996615,bankofamerica_com-2019-A,longitudinal,Modality,Transmission principle,111,26,85,0,0
+996615,bankofamerica_com-2019-A,longitudinal,Consequence,Transmission principle,111,15,95,1,0
+996616,bankofamerica_com-2017-A,longitudinal,Sender,CI information flow,111,22,89,0,1
+996616,bankofamerica_com-2017-A,longitudinal,Recipient,CI information flow,111,26,85,0,0
+996616,bankofamerica_com-2017-A,longitudinal,Subject,CI information flow,111,9,102,0,0
+996616,bankofamerica_com-2017-A,longitudinal,Attribute,CI information flow,111,30,81,0,0
+996616,bankofamerica_com-2017-A,longitudinal,Aim,Transmission principle,111,31,75,5,16
+996616,bankofamerica_com-2017-A,longitudinal,Condition,Transmission principle,111,27,83,1,0
+996616,bankofamerica_com-2017-A,longitudinal,Modality,Transmission principle,111,26,85,0,0
+996616,bankofamerica_com-2017-A,longitudinal,Consequence,Transmission principle,111,12,98,1,0
+999662,bbc_co_uk-2011-B,Top_N,Sender,CI information flow,23,3,20,0,0
+999662,bbc_co_uk-2011-B,Top_N,Recipient,CI information flow,23,6,17,0,0
+999662,bbc_co_uk-2011-B,Top_N,Subject,CI information flow,23,3,20,0,0
+999662,bbc_co_uk-2011-B,Top_N,Attribute,CI information flow,23,5,18,0,0
+999662,bbc_co_uk-2011-B,Top_N,Aim,Transmission principle,23,3,19,1,2
+999662,bbc_co_uk-2011-B,Top_N,Condition,Transmission principle,23,7,16,0,0
+999662,bbc_co_uk-2011-B,Top_N,Modality,Transmission principle,23,2,21,0,0
+999662,bbc_co_uk-2011-B,Top_N,Consequence,Transmission principle,23,1,22,0,0
+1011097,bit_ly-2019-B,Top_N,Sender,CI information flow,132,27,104,1,0
+1011097,bit_ly-2019-B,Top_N,Recipient,CI information flow,132,44,88,0,0
+1011097,bit_ly-2019-B,Top_N,Subject,CI information flow,132,16,115,1,0
+1011097,bit_ly-2019-B,Top_N,Attribute,CI information flow,132,50,81,1,1
+1011097,bit_ly-2019-B,Top_N,Aim,Transmission principle,132,29,101,2,14
+1011097,bit_ly-2019-B,Top_N,Condition,Transmission principle,132,49,83,0,0
+1011097,bit_ly-2019-B,Top_N,Modality,Transmission principle,132,30,102,0,0
+1011097,bit_ly-2019-B,Top_N,Consequence,Transmission principle,132,13,118,1,0
+1013165,amazon_co_uk-2019-B,Top_N,Sender,CI information flow,159,16,143,0,0
+1013165,amazon_co_uk-2019-B,Top_N,Recipient,CI information flow,159,35,124,0,0
+1013165,amazon_co_uk-2019-B,Top_N,Subject,CI information flow,159,26,133,0,0
+1013165,amazon_co_uk-2019-B,Top_N,Attribute,CI information flow,159,32,126,1,0
+1013165,amazon_co_uk-2019-B,Top_N,Aim,Transmission principle,159,32,119,8,12
+1013165,amazon_co_uk-2019-B,Top_N,Condition,Transmission principle,159,37,122,0,0
+1013165,amazon_co_uk-2019-B,Top_N,Modality,Transmission principle,159,20,138,1,0
+1013165,amazon_co_uk-2019-B,Top_N,Consequence,Transmission principle,159,14,145,0,0
+1013222,amazon_com-2019-B,Top_N,Sender,CI information flow,104,18,86,0,0
+1013222,amazon_com-2019-B,Top_N,Recipient,CI information flow,104,27,77,0,0
+1013222,amazon_com-2019-B,Top_N,Subject,CI information flow,104,14,90,0,0
+1013222,amazon_com-2019-B,Top_N,Attribute,CI information flow,104,31,73,0,0
+1013222,amazon_com-2019-B,Top_N,Aim,Transmission principle,104,22,82,0,7
+1013222,amazon_com-2019-B,Top_N,Condition,Transmission principle,104,37,67,0,0
+1013222,amazon_com-2019-B,Top_N,Modality,Transmission principle,104,17,87,0,0
+1013222,amazon_com-2019-B,Top_N,Consequence,Transmission principle,104,14,89,1,0
+1020565,aol_com-2017-B,Top_N,Sender,CI information flow,28,3,25,0,0
+1020565,aol_com-2017-B,Top_N,Recipient,CI information flow,28,5,23,0,0
+1020565,aol_com-2017-B,Top_N,Subject,CI information flow,28,2,26,0,0
+1020565,aol_com-2017-B,Top_N,Attribute,CI information flow,28,4,24,0,0
+1020565,aol_com-2017-B,Top_N,Aim,Transmission principle,28,2,25,1,1
+1020565,aol_com-2017-B,Top_N,Condition,Transmission principle,28,4,24,0,0
+1020565,aol_com-2017-B,Top_N,Modality,Transmission principle,28,3,25,0,0
+1020565,aol_com-2017-B,Top_N,Consequence,Transmission principle,28,3,25,0,0
+1022352,apple_com-2017-B,Top_N,Sender,CI information flow,125,27,98,0,0
+1022352,apple_com-2017-B,Top_N,Recipient,CI information flow,125,45,80,0,0
+1022352,apple_com-2017-B,Top_N,Subject,CI information flow,125,23,102,0,0
+1022352,apple_com-2017-B,Top_N,Attribute,CI information flow,125,49,75,1,0
+1022352,apple_com-2017-B,Top_N,Aim,Transmission principle,125,43,81,1,7
+1022352,apple_com-2017-B,Top_N,Condition,Transmission principle,125,41,84,0,0
+1022352,apple_com-2017-B,Top_N,Modality,Transmission principle,125,41,84,0,0
+1022352,apple_com-2017-B,Top_N,Consequence,Transmission principle,125,15,110,0,0
+1031463,asp-shareware_org-2018-B,Bottom_N,Sender,CI information flow,33,3,30,0,0
+1031463,asp-shareware_org-2018-B,Bottom_N,Recipient,CI information flow,33,7,26,0,0
+1031463,asp-shareware_org-2018-B,Bottom_N,Subject,CI information flow,33,3,30,0,0
+1031463,asp-shareware_org-2018-B,Bottom_N,Attribute,CI information flow,33,8,25,0,0
+1031463,asp-shareware_org-2018-B,Bottom_N,Aim,Transmission principle,33,5,28,0,2
+1031463,asp-shareware_org-2018-B,Bottom_N,Condition,Transmission principle,33,10,23,0,0
+1031463,asp-shareware_org-2018-B,Bottom_N,Modality,Transmission principle,33,3,30,0,0
+1031463,asp-shareware_org-2018-B,Bottom_N,Consequence,Transmission principle,33,2,31,0,0
+1042809,acer_co_uk-2019-A,Bottom_N,Sender,CI information flow,109,18,91,0,1
+1042809,acer_co_uk-2019-A,Bottom_N,Recipient,CI information flow,109,27,82,0,0
+1042809,acer_co_uk-2019-A,Bottom_N,Subject,CI information flow,109,19,90,0,0
+1042809,acer_co_uk-2019-A,Bottom_N,Attribute,CI information flow,109,35,74,0,0
+1042809,acer_co_uk-2019-A,Bottom_N,Aim,Transmission principle,109,27,78,4,13
+1042809,acer_co_uk-2019-A,Bottom_N,Condition,Transmission principle,109,40,68,1,0
+1042809,acer_co_uk-2019-A,Bottom_N,Modality,Transmission principle,109,26,83,0,0
+1042809,acer_co_uk-2019-A,Bottom_N,Consequence,Transmission principle,109,15,94,0,0
+1047318,adobe_com-2011-B,Top_N,Sender,CI information flow,151,29,122,0,0
+1047318,adobe_com-2011-B,Top_N,Recipient,CI information flow,151,45,106,0,0
+1047318,adobe_com-2011-B,Top_N,Subject,CI information flow,151,26,124,1,0
+1047318,adobe_com-2011-B,Top_N,Attribute,CI information flow,151,54,97,0,0
+1047318,adobe_com-2011-B,Top_N,Aim,Transmission principle,151,38,111,2,5
+1047318,adobe_com-2011-B,Top_N,Condition,Transmission principle,151,57,93,1,0
+1047318,adobe_com-2011-B,Top_N,Modality,Transmission principle,151,40,111,0,0
+1047318,adobe_com-2011-B,Top_N,Consequence,Transmission principle,151,24,127,0,0

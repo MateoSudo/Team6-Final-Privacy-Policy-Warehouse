@@ -1,0 +1,13 @@
+Year roll-up (BQ1a) before/after summary table sum_snapshot_year
+
+EXPLAIN ANALYZE actual time (server, one run):
+  fact_policy_snapshot + dim_date: 2.36 ms (nested loop over 2,196 rows)
+  sum_snapshot_year PRIMARY scan: 0.0192 ms (22 rows)
+  speedup (ANALYZE): about 123x
+
+Wall-clock through docker mysql client (30 runs, includes client overhead):
+  from fact: mean=42.050 ms
+  from summary: mean=39.008 ms
+
+Decision: keep sum_snapshot_year for the year roll-up. The planner cost drops from
+1052 to 2.45, and ANALYZE time drops from 2.36 ms to 0.019 ms.

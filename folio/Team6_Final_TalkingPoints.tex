@@ -1,0 +1,121 @@
+\documentclass[11pt]{article}
+
+\usepackage[margin=1in]{geometry}
+\usepackage{enumitem}
+\usepackage{hyperref}
+
+\hypersetup{hidelinks}
+\urlstyle{same}
+\setlength{\emergencystretch}{3em}
+\setlist[itemize]{itemsep=1pt, topsep=2pt, leftmargin=1.4em}
+\setlength{\parindent}{0pt}
+
+\newcommand{\slide}[2]{\subsection*{#1.\ #2}}
+
+\title{Final project talking points\\Privacy-policy snapshot history}
+\author{Matthew Ragsdale and Mehakpreet Kaur \\ CSCI 7435 Data Warehousing \\ Team 6}
+\date{Fall 2026}
+
+\begin{document}
+\maketitle
+
+Both members speak on camera. \textbf{Mehakpreet presents Q1 and Q2} (and the model through SCD). \textbf{Matthew presents Q3 and Q4} (and load, performance, Q5 pivot, close). Every number below is on the slide or in \texttt{Final/olap\_queries.sql}.
+
+\section*{Mehakpreet Kaur}
+
+\slide{1}{Title}
+\begin{itemize}
+  \item Team 6 final project: Automated Detection of Temporal Compliance Drift in Privacy Policies.
+  \item Say the demo split once: you run questions 1 and 2; Matthew runs 3 and 4.
+\end{itemize}
+
+\slide{2}{Business use case}
+\begin{itemize}
+  \item Beneficiaries: compliance leads, privacy counsel, health-sector reviewers, and domain owners who cannot reread every archived policy (Amos et al., 2021; Linden et al., 2020).
+  \item Grain: one row per privacy-policy snapshot for a site.
+\end{itemize}
+
+\slide{3}{Business questions}
+\begin{itemize}
+  \item Name who benefits, then the question. You own Q1--Q2; Matthew owns Q3--Q4.
+  \item Q1 (you) --- benefits a \textbf{compliance lead} setting review cadence: when do policies change in substance, not only in format?
+  \item Q2 (you) --- benefits \textbf{privacy counsel} timing GDPR follow-up: in the peak year, which quarters drove the change?
+  \item Q3 (Matthew) --- benefits a \textbf{health-sector reviewer}: are health revisions mostly material, or mostly formatting?
+  \item Q4 (Matthew) --- benefits \textbf{domain owners}: in 2018, how did business and IT share substantive change?
+  \item Q5 (Matthew) --- benefits an \textbf{annotation QA lead}: is GKC-CI movement above the same-text noise floor?
+\end{itemize}
+
+\slide{4}{Sources and ETL}
+\begin{itemize}
+  \item Four CSV files, nine warehouse tables. \texttt{etl\_reject} is not a warehouse table (0 rows).
+  \item Keys looked up from natural keys and codes, not display labels.
+\end{itemize}
+
+\slide{5}{Data-quality fixes}
+\begin{itemize}
+  \item Null Alexa (779); ease blanks to UNKNOWN (78); tag mismatch (243); formatting-only (66); parked kept (47).
+\end{itemize}
+
+\slide{6}{Dimensional model}
+\begin{itemize}
+  \item Constellation; bridge weight $1/n$; date day$\rightarrow$month$\rightarrow$quarter$\rightarrow$half$\rightarrow$year (Ahmed et al., 2020).
+\end{itemize}
+
+\slide{7}{Measures and substantive change}
+\begin{itemize}
+  \item Substantive $=$ normalized-text SHA-1 change. 1,024 of 1,090 raw changes are substantive.
+\end{itemize}
+
+\slide{8}{Hierarchies and cuboids}
+\begin{itemize}
+  \item Half is a level. Cuboids 48 and 72. Year-qualified \texttt{year\_month}, \texttt{year\_quarter}, \texttt{year\_half}.
+\end{itemize}
+
+\slide{9}{SCD and natural keys}
+\begin{itemize}
+  \item Type 2 \texttt{file\_type}; Type 1 category and domain; Type 0 codes. \texttt{site\_id}, \texttt{ease\_code}, \texttt{group\_code} are natural keys.
+  \item Hand off to Matthew for load, performance, and Q3--Q4.
+\end{itemize}
+
+\subsection*{Live demo --- Mehakpreet (Q1--Q2)}
+\begin{itemize}
+  \item Q1: say ``for the compliance lead,'' run the year roll-up. Point to 2018 = 83 of 123. Infer: schedule deeper review around 2018-scale years.
+  \item Q1b: drill to half. 2018A = 43, 2018B = 40.
+  \item Q2: say ``for privacy counsel,'' drill to quarter. Q2 = 41, Q4 = 37. Infer: GDPR timing sits in Q2; counsel should pull Q2 and Q4 captures first.
+\end{itemize}
+
+\section*{Matthew Ragsdale}
+
+\slide{10}{Load verification}
+\begin{itemize}
+  \item Source $=$ loaded $+$ rejected. Grain and orphans clean. 0 rejects.
+\end{itemize}
+
+\slide{11}{Physical design and performance}
+\begin{itemize}
+  \item \texttt{sum\_snapshot\_year}: EXPLAIN ANALYZE 2.36~ms to 0.019~ms ($\approx 123\times$).
+\end{itemize}
+
+\slide{12}{Demo path}
+\begin{itemize}
+  \item Remind the split: Mehakpreet already ran Q1--Q2. You run Q3--Q4 (and Q5).
+\end{itemize}
+
+\subsection*{Live demo --- Matthew (Q3--Q4)}
+\begin{itemize}
+  \item Q3: say ``for the health-sector reviewer,'' run the health slice. 38 substantive vs 6 formatting-only on 5 sites. Infer: material change dominates, so keep health on the active watch list (not a formatting-only backlog).
+  \item Q4: say ``for domain owners,'' run the 2018 dice. Business 33.33 weighted, IT 13.00. Infer: business carried more of the 2018 rewrite load than IT on a weighted basis.
+  \item Q5 if time: noise floor 0.5--0.7 same-text vs 5.2--5.5 changed; annotation QA can trust movement on changed text.
+\end{itemize}
+
+\slide{13}{Lessons and next steps}
+\begin{itemize}
+  \item Hash earlier; assert Type 2 and bridge checks first. Lakehouse path for the full corpus (Nambiar \& Mundra, 2022).
+\end{itemize}
+
+\slide{14}{References}
+\begin{itemize}
+  \item APA 7th edition. Close and open for questions.
+\end{itemize}
+
+\end{document}

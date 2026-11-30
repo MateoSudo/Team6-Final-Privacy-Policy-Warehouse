@@ -1,0 +1,45 @@
+\documentclass[11pt]{article}
+\usepackage[margin=0.75in]{geometry}
+\usepackage{booktabs}
+\usepackage{tabularx}
+\usepackage{hyperref}
+\hypersetup{hidelinks}
+\urlstyle{same}
+\setlength{\parindent}{0pt}
+\pagestyle{empty}
+
+\title{\vspace{-1.2em}\textbf{Literature evidence map}\\Team 6 final project}
+\author{Matthew Ragsdale and Mehakpreet Kaur · CSCI 7435 · Fall 2026}
+\date{}
+
+\begin{document}
+\maketitle
+\vspace{-1.2em}
+
+Every source below supports a design decision that appears on a Final project slide. Peer-reviewed sources are marked *.
+
+{\small
+\begin{tabularx}{\textwidth}{@{}>{\raggedright\arraybackslash}p{3.6cm}>{\raggedright\arraybackslash}p{4.2cm}X@{}}
+\toprule
+Design decision & Source (APA) & How applied \\
+\midrule
+Temporal OLAP operators and hierarchy footsteps & Ahmed et al.\ (2020)* & Roll-up, drill-down, slice, dice, and pivot in \texttt{olap\_queries.sql}; C1--Ck chains on the demo slide. \\
+\addlinespace
+Type 2 SCD with effective dates and current flag & Phungtua-Eng \& Chittayasothorn (2022)* & \texttt{dim\_site.file\_type} versions; healthscout.com keys 44/45. \\
+\addlinespace
+Longitudinal privacy-policy corpus and change questions & Amos et al.\ (2021)* & Use case, 100-site cut, snapshot grain, year peak questions. \\
+\addlinespace
+GDPR-era policy rewrite wave & Linden et al.\ (2020)* & Interpreting the 2018 peak and Q2 concentration. \\
+\addlinespace
+GKC-CI parameter annotations & Chanenson et al.\ (2025)* & Annotation fact, parameter$\rightarrow$family pivot, noise floor. \\
+\addlinespace
+Warehouse vs lake for scale-out & Nambiar \& Mundra (2022)* & Next-step path: raw captures in a lake, dimensional rebuild in a warehouse. \\
+\bottomrule
+\end{tabularx}
+}
+
+\vspace{0.8em}
+{\footnotesize
+* Peer-reviewed journal or conference paper. Textbook sources were not required beyond the six peer-reviewed rows above.
+}
+\end{document}

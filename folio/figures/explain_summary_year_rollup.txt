@@ -1,0 +1,2 @@
+EXPLAIN
+-> Index scan on sum_snapshot_year using PRIMARY  (cost=2.45 rows=22) (actual time=0.0158..0.0192 rows=22 loops=1)\n

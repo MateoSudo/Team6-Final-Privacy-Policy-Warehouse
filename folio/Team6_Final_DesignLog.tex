@@ -1,0 +1,275 @@
+\documentclass[11pt]{article}
+
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{tabularx}
+\usepackage{xltabular}
+\usepackage{array}
+\usepackage{hyperref}
+\usepackage{caption}
+
+\hypersetup{hidelinks}
+\urlstyle{same}
+
+\DeclareCaptionLabelSeparator{emdash}{---}
+\captionsetup{labelsep=emdash}
+\setlength{\emergencystretch}{3em}
+\newcolumntype{L}{>{\raggedright\arraybackslash}X}
+\newcolumntype{P}[1]{>{\raggedright\arraybackslash}p{#1}}
+
+\title{Final project design log\\Privacy-policy snapshot history}
+\author{Matthew Ragsdale and Mehakpreet Kaur \\ CSCI 7435 Data Warehousing \\ Team 6 \\ {\normalfont mr28359@georgiasouthern.edu} \\ {\normalfont mk12462@georgiasouthern.edu}}
+\date{Fall 2026}
+
+\begin{document}
+\maketitle
+
+\section*{Final project updates}
+Date hierarchy is day$\rightarrow$month$\rightarrow$quarter$\rightarrow$half$\rightarrow$year with year-qualified members. \texttt{ease\_code} and \texttt{group\_code} are natural keys. Summary table \texttt{sum\_snapshot\_year} speeds the year roll-up (EXPLAIN ANALYZE 2.36~ms to 0.019~ms). Folio files live in \texttt{Submissions/Final/}: \texttt{schema\_load.sql}, \texttt{olap\_queries.sql}. Mehakpreet presents Q1--Q2; Matthew presents Q3--Q4.
+
+\section*{Changes since Milestone 1}
+
+The grain is unchanged: one row per privacy-policy snapshot for a site. A second fact holds one row per GKC-CI parameter on an annotated snapshot (Chanenson et al., 2024, 2025), and the two facts share the date and site dimensions. The cut is still 100 sites, 2,196 snapshots, and 1,760 annotation rows from the Princeton--Leuven release (Amos et al., 2020, 2021).
+
+We changed the engine from PostgreSQL 16 to MySQL 8, because this milestone loads and queries on MySQL 8. Every dimension now has an integer surrogate key generated in the warehouse, and the natural key is an attribute. Key $-1$ in every dimension is the Unknown member. A failed lookup maps to key $-1$, so a fact foreign key is never null and no row is lost. \texttt{dim\_date} is generated from the calendar range, not from the capture dates in the facts. It holds every day from 1 January 1998 through 31 December 2019, 8,035 days, plus the Unknown row. \texttt{dim\_date} and \texttt{dim\_site} are conformed, because both facts share them.
+
+Date has five levels: day, month, quarter, half, and year. Quarters nest inside half-years (Princeton--Leuven A/B). \texttt{year\_month}, \texttt{year\_quarter}, and \texttt{year\_half} are year-qualified hierarchy members. Parameter rolls up to family. Site, category, ease, and group have one level each. A cube has the product of (levels $+ 1$) cuboids. The snapshot cube has date 6 $\times$ site 2 $\times$ category 2 $\times$ ease 2 $=$ 48 cuboids. The annotation cube has date 6 $\times$ site 2 $\times$ parameter 3 $\times$ group 2 $=$ 72 cuboids.
+
+\texttt{file\_type} is a Type 2 attribute of \texttt{dim\_site}, with \texttt{effective\_date}, \texttt{end\_date}, and \texttt{is\_current} (Phungtua-Eng \& Chittayasothorn, 2022). Category membership and the site's domain are Type 1: a correction overwrites the row. We planned Type 2 for category after Milestone 1, but the source holds one undated category string per site, so there is no category history to version. \texttt{dim\_date}, \texttt{dim\_ease}, \texttt{dim\_parameter}, and \texttt{dim\_group} are Type 0. The calendar, the Flesch codes, the GKC-CI parameter set, and the GKC-CI folders are fixed, so each is generated once and never updated. \texttt{ease\_code} and \texttt{group\_code} are the natural keys; the labels are display attributes. The ease word is now \texttt{dim\_ease} and the GKC-CI folder is \texttt{dim\_group}, so no text label sits on a fact.
+
+We added \texttt{substantive\_change}. It compares a SHA-1 of the normalized policy text with the site's previous capture. Normalization applies Unicode NFKC, removes markup, lowercases, turns punctuation into spaces, and collapses whitespace. The raw flag stays. Of the 1,090 raw changes, 1,024 are substantive and 66 are formatting-only. The business questions now count substantive changes. We refined them to four: substantive change by year and quarter, a health-only slice, weighted and unweighted category counts, and a noise floor for the GKC-CI counts. The Milestone 1 questions on length change and redirect share were dropped from the four, and their measures stay in the fact.
+
+\section*{Milestone 1 follow-through}
+
+The Milestone 1 decision named no written conditions. Table~\ref{tab:feedback} answers each recommendation and question from the instructor and the class discussion.
+
+{\small
+\begin{xltabular}{\textwidth}{@{}P{3.6cm}L@{}}
+\caption{Milestone 1 feedback and the response}
+\label{tab:feedback} \\
+\toprule
+Feedback item & Response and change \\
+\midrule
+\endfirsthead
+\toprule
+Feedback item & Response and change \\
+\midrule
+\endhead
+Narrow to one domain (Dr.\ Ramasamy and peers) & Kept all 21 categories. Narrowing is a slice, not a smaller warehouse. Health holds 5 sites and 110 snapshots in the cut: 38 substantive and 6 formatting-only changes (Figure~\ref{fig:slice}). A health-only warehouse would rest on 5 sites. No scope change. \\
+Name an SCD type for site and category & \texttt{file\_type}: Type 2. Category: Type 1, because the source has no category history. Domain: Type 1. Date, ease, parameter, and group: Type 0, fixed at load. \\
+Show where the bridge attaches & The slide 7 diagram joins \texttt{bridge\_site\_category} to the site version key and to \texttt{dim\_category}. \\
+Make sure roll-ups do not double count & Every snapshot's weights sum to 1, checked on all 2,196. The weighted raw total is 1,090.00, against 1,730 unweighted (Figure~\ref{fig:bridge}). The load stops if either check fails. \\
+Weighted or unweighted counts, and labels & Both. The dice reports \texttt{in\_category\_unweighted}, which double counts by design, and \texttt{weighted\_share}, which splits a snapshot by 1/$n$ (Figure~\ref{fig:dice}). \\
+Add a data dictionary & Appendix A defines each field that is not obvious, with its source and derivation. \\
+Store archived and effective dates & The Wayback capture date is the archived date (\texttt{date\_key}). \texttt{effective\_date} and \texttt{end\_date} bound each Type 2 site version. No source column holds a policy's own ``last updated'' date, so none is stored. \\
+Noise floor for question 3 & Added as the pivot (Figure~\ref{fig:pivot}). On 26 consecutive annotated pairs with the same normalized text, valued counts move 0.5 per parameter (information flow) and 0.7 (transmission principle). On 94 changed pairs they move 5.5 and 5.2. \\
+Use Alexa rank or drop it & Dropped from the questions. Rank is null on 779 of 2,196 snapshots (35\%), so a rank band would be Unknown for a third of the cut. It stays a non-additive measure. \\
+Wording versus formatting changes (two reviewers) & Added \texttt{substantive\_change}. A hand check of 10 formatting-only pairs, drawn with seed 7435, found 10 of 10 to be quotes, spacing, case, or a separator. \\
+GKC-CI and Princeton--Leuven overlap & All 456 GKC-CI files match exactly one snapshot on domain, year, and phase. 220 of them are in the cut. \\
+Views of a violation across domains & The warehouse measures change, not violation. It does not label a change as compliant. \\
+Change frequency and site security & Neither source holds a security measure. Out of scope. \\
+GPL-3.0 and derived counts & The GKC-CI archive has no license file. Its hosting repository is GPL-3.0. We store keys, flags, counts, and hashes, and no annotation or policy text. \\
+Why history matters & A reviewer who opens only the newest file cannot see how often the text changed, or whether the practices changed with it. \\
+Handling the full release & The cut holds 2,196 of 1,071,487 snapshots. Python reads the 48.2 GB file by indexed lookups and writes four CSV files. The full table stays unloaded. \\
+Wordy slides & Each content slide now carries a diagram, a table, or a MySQL result grid. \\
+\bottomrule
+\end{xltabular}
+}
+
+\section*{Load reconciliation}
+
+As we can see in Table~\ref{tab:balance}, source rows equal loaded rows plus rejected rows for every warehouse table. A dimension's source rows are the distinct members the load derives from the CSV files. The Unknown member is not a source row. healthscout.com has two Type 2 versions, so 100 sites become 101 version rows and 162 bridge rows. The grain check returns an empty set on both facts, and each orphan check returns zero (Figures~\ref{fig:grain}--\ref{fig:orphans-c}). Thus a rerun that lost a row would show as a gap here, and \texttt{checks.sql} stops the load if any table does not balance.
+
+\begin{table}[ht]
+\centering
+\small
+\caption{Source rows, loaded rows, and rejected rows per warehouse table}
+\label{tab:balance}
+\begin{tabular}{@{}llrrr@{}}
+\toprule
+Warehouse table & Source & Source & Loaded & Rejected \\
+\midrule
+\texttt{fact\_policy\_snapshot} & working\_snapshots.csv & 2,196 & 2,196 & 0 \\
+\texttt{fact\_parameter\_annotation} & working\_annotations.csv & 1,760 & 1,760 & 0 \\
+\texttt{substantive\_change} & working\_text\_hash.csv & 2,196 & 2,196 & 0 \\
+\texttt{dim\_site}, natural keys & working\_sites.csv & 100 & 100 & 0 \\
+\texttt{dim\_site}, versions & file-type runs & 101 & 101 & 0 \\
+\texttt{dim\_date} & calendar 1998--2019 & 8,035 & 8,035 & 0 \\
+\texttt{dim\_category} & distinct category names & 21 & 21 & 0 \\
+\texttt{bridge\_site\_category} & version $\times$ category pairs & 162 & 162 & 0 \\
+\texttt{dim\_ease} & distinct ease words & 4 & 4 & 0 \\
+\texttt{dim\_parameter} & distinct parameters & 8 & 8 & 0 \\
+\texttt{dim\_group} & distinct GKC-CI groups & 3 & 3 & 0 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+The MySQL client grid for this table is Figure~\ref{fig:balance}. The four OLAP operations follow the temporal operators of Ahmed et al.\ (2020). The year roll-up peaks in 2018 at 83 substantive changes in 123 snapshots, the year the GDPR took effect (Linden et al., 2020).
+
+\section*{Who did what}
+
+\begin{table}[ht]
+\centering
+\caption{Contribution on this milestone}
+\label{tab:who}
+\begin{tabular}{@{}lp{9.2cm}@{}}
+\toprule
+Member & Work \\
+\midrule
+Matthew Ragsdale & The MySQL schema, the ETL scripts, the normalized-text hash, the load checks, and the roll-up and drill-down queries. \\
+Mehakpreet Kaur & The dimensional model, the Type 2 example, the slice, dice, and pivot queries, the data dictionary, and this log. \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+The deck has 19 presented slides and one backup. Mehakpreet presents the first 10: the title, what a privacy policy is, the problem statement, the motivation, the Milestone 1 follow-through, the questions, the model, the dimensions, the hierarchies, and the SCD example. Matthew presents the last 9: the measures, the source-to-target map, the pipeline, the data-quality rules, the physical design, the roll-up and drill-down with the live query, the slice and dice, the lessons, and the references, and he takes the backup pivot if asked. The live query is the year roll-up. Its screenshot is the backup.
+
+\renewcommand{\refname}{References}
+\begin{thebibliography}{9}
+\setlength{\itemsep}{4pt}
+\makeatletter\renewcommand{\@biblabel}[1]{}\makeatother
+\setlength{\leftskip}{0.5in}\setlength{\itemindent}{-0.5in}
+
+\bibitem[Ahmed et al., 2020]{ahmed2020} Ahmed, W., Zim\'{a}nyi, E., Vaisman, A. A., \& Wrembel, R. (2020). A temporal multidimensional model and OLAP operators. \textit{International Journal of Data Warehousing and Mining, 16}(4), 112--143. \url{https://doi.org/10.4018/IJDWM.2020100107}
+
+\bibitem[Amos et al., 2020]{amos2020} Amos, R., Acar, G., Lucherini, E., Kshirsagar, M., Narayanan, A., \& Mayer, J. (2020). \textit{Princeton--Leuven longitudinal corpus of privacy policies} [Data set]. Princeton University. \url{https://privacypolicies.cs.princeton.edu/data-release/data/release_db.sqlite.xz}
+
+\bibitem[Amos et al., 2021]{amos2021} Amos, R., Acar, G., Lucherini, E., Kshirsagar, M., Narayanan, A., \& Mayer, J. (2021). Privacy policies over time: Curation and analysis of a million-document dataset. In \textit{Proceedings of the Web Conference 2021} (pp. 2165--2176). Association for Computing Machinery. \url{https://doi.org/10.1145/3442381.3450048}
+
+\bibitem[Chanenson et al., 2024]{chanenson2024} Chanenson, J., Pickering, M., \& Apthorpe, N. (2024). \textit{Privacy policy annotations} [Data set]. GitHub. \url{https://github.com/JakeC007/Automated_GKC-CI_Privacy_Policy_Annotations/releases/tag/data}
+
+\bibitem[Chanenson et al., 2025]{chanenson2025} Chanenson, J., Pickering, M., \& Apthorpe, N. (2025). Automating governing knowledge commons and contextual integrity (GKC-CI) privacy policy annotations with large language models. \textit{Proceedings on Privacy Enhancing Technologies, 2025}(2), 280--308. \url{https://doi.org/10.56553/popets-2025-0062}
+
+\bibitem[Linden et al., 2020]{linden2020} Linden, T., Khandelwal, R., Harkous, H., \& Fawaz, K. (2020). The privacy policy landscape after the GDPR. \textit{Proceedings on Privacy Enhancing Technologies, 2020}(1), 47--64. \url{https://doi.org/10.2478/popets-2020-0004}
+
+\bibitem[Phungtua-Eng \& Chittayasothorn, 2022]{phungtua2022} Phungtua-Eng, T., \& Chittayasothorn, S. (2022). Information integration and multiple slowly changing dimensions modeling. In \textit{Proceedings of the 14th International Conference on Computer Modeling and Simulation} (pp. 214--222). Association for Computing Machinery. \url{https://doi.org/10.1145/3547578.3547611}
+
+\end{thebibliography}
+
+\clearpage
+\appendix
+\section*{Appendix A. Data dictionary}
+
+{\small
+\begin{xltabular}{\textwidth}{@{}P{4.5cm}P{2.3cm}L@{}}
+\toprule
+Field & Type & Meaning, source, and derivation \\
+\midrule
+\texttt{snapshot\_id} & INT & Princeton--Leuven \texttt{policy\_snapshots.id}. Degenerate dimension and fact key. \\
+\texttt{sha1} & CHAR(40) & SHA-1 of the raw policy text, from \texttt{policy\_texts.sha1}. Degenerate. \\
+\texttt{norm\_sha1} & CHAR(40) & SHA-1 of the normalized text, from \texttt{normalize\_text.py}: NFKC, markup removed, lowercase, punctuation to spaces, whitespace collapsed. Degenerate. \\
+\texttt{text\_changed} & TINYINT & 1 when \texttt{sha1} differs from the site's previous capture, ordered by capture stamp. Recomputed in the load, not taken from the release. The first capture of a site is 0. Additive. \\
+\texttt{substantive\_change} & TINYINT & The same rule on \texttt{norm\_sha1}. Additive. Never exceeds \texttt{text\_changed}. \\
+formatting-only & calculated & \texttt{text\_changed} $-$ \texttt{substantive\_change}. Not stored. \\
+\texttt{policy\_length} & INT & Characters of policy text, from \texttt{policy\_texts.length}. Semi-additive: it sums across sites, not across one site's captures. \\
+\texttt{flesch\_kincaid} & DOUBLE & Flesch--Kincaid grade, from \texttt{policy\_texts}. Null when the release has none. Non-additive. \\
+\texttt{alexa\_rank} & INT & Rank for the site's year and phase, from \texttt{alexa\_ranks.rank}. Null on 779 snapshots. Non-additive. \\
+\texttt{classifier\_probability} & DOUBLE & The release's probability that the page is a privacy policy. Non-additive. \\
+\texttt{cross\_domain\_redirect} & TINYINT & 1 when the archived homepage redirected to another domain, from \texttt{cross\_domain\_homepage\_redir}. Additive. \\
+\texttt{parked\_domain} & TINYINT & The release's parked-domain flag. Additive. \\
+\texttt{annotated} & TINYINT & 1 when a GKC-CI file matches the snapshot on domain, year, and phase. Additive. \\
+\texttt{sentence\_prompts} & INT & GKC-CI rows for this parameter on the snapshot, one per sentence prompt. Additive. \\
+\texttt{valued} & INT & Of those rows, the ones that return a value. Additive. Valued per sentence is \texttt{SUM(valued)} / \texttt{SUM(sentence\_prompts)}, divided after the sum. \\
+\texttt{na\_count} & INT & Rows that return N/A. Additive. \\
+\texttt{malformed} & INT & Rows whose answer cannot be parsed. Additive. \\
+\texttt{tag\_mismatch} & INT & Rows whose returned tag differs from the requested parameter. Keyed on the requested parameter. Additive. \\
+\texttt{weight} & DECIMAL(10,8) & Bridge weight 1/$n$ for a site version in $n$ categories. A weighted sum counts each snapshot once. \\
+\texttt{half\_phase}, \texttt{year\_half} & CHAR(1), CHAR(5) & Half-year level on the date hierarchy. A is January to June; B is July to December. \texttt{year\_half} is year-qualified (e.g.\ 2018A). \\
+\texttt{year\_month}, \texttt{year\_quarter} & INT, INT & Year-qualified month and quarter (e.g.\ 201806, 20182). \\
+\texttt{ease\_code}, \texttt{group\_code} & VARCHAR & Natural keys for ease and group. Labels are display attributes. \\
+\texttt{effective\_date}, \texttt{end\_date}, \texttt{is\_current} & DATE, DATE, TINYINT & Type 2 bounds of a site version. The open version ends 9999-12-31 and is current. \\
+\texttt{file\_type} & VARCHAR(16) & html or pdf, from \texttt{policy\_snapshots.file\_type}. The Type 2 attribute. \\
+\bottomrule
+\end{xltabular}
+}
+
+\clearpage
+\section*{Appendix B. MySQL client output}
+
+\begin{figure}[!htbp]
+\centering
+\includegraphics[width=\textwidth]{../figures/balance.png}
+\caption{Reconciliation for every warehouse table, as MySQL returned it.}
+\label{fig:balance}
+\end{figure}
+
+\begin{figure}[!htbp]
+\centering
+\includegraphics[height=0.42\textheight]{../figures/grain.png}
+\caption{Grain checks on both facts. Each returns an empty set.}
+\label{fig:grain}
+\end{figure}
+
+\begin{figure}[!htbp]
+\centering
+\includegraphics[height=0.42\textheight]{../figures/orphans_a.png}
+\caption{Orphan checks on the snapshot fact: date, site, and ease. Each count is zero.}
+\label{fig:orphans-a}
+\end{figure}
+
+\begin{figure}[!htbp]
+\centering
+\includegraphics[height=0.42\textheight]{../figures/orphans_b.png}
+\caption{Orphan checks on the annotation fact: date and site. Each count is zero.}
+\label{fig:orphans-b}
+\end{figure}
+
+\begin{figure}[!htbp]
+\centering
+\includegraphics[height=0.6\textheight]{../figures/orphans_c.png}
+\caption{Orphan checks for parameter, group, and category. Each count is zero.}
+\label{fig:orphans-c}
+\end{figure}
+
+\begin{figure}[!htbp]
+\centering
+\includegraphics[height=0.6\textheight]{../figures/bridge.png}
+\caption{Bridge checks. No snapshot's weights miss 1. Weighted raw changes are 1,090.00 against 1,730 unweighted.}
+\label{fig:bridge}
+\end{figure}
+
+\begin{figure}[!htbp]
+\centering
+\includegraphics[width=\textwidth]{../figures/scd.png}
+\caption{healthscout.com before and after the file-type change.}
+\label{fig:scd}
+\end{figure}
+
+\begin{figure}[!htbp]
+\centering
+\includegraphics[height=0.8\textheight]{../figures/rollup.png}
+\caption{Roll-up by year. This is the live query. 2018 is 83 substantive changes in 123 snapshots.}
+\label{fig:rollup}
+\end{figure}
+
+\begin{figure}[!htbp]
+\centering
+\includegraphics[height=0.55\textheight]{../figures/drill.png}
+\caption{Drill-down of 2018 from year to quarter. The substantive changes add to 83.}
+\label{fig:drill}
+\end{figure}
+
+\begin{figure}[!htbp]
+\centering
+\includegraphics[height=0.55\textheight]{../figures/slice.png}
+\caption{Slice on the health category: 5 sites, 110 snapshots, 38 substantive changes.}
+\label{fig:slice}
+\end{figure}
+
+\begin{figure}[!htbp]
+\centering
+\includegraphics[height=0.55\textheight]{../figures/dice.png}
+\caption{Dice on business and information technology in 2018, unweighted and weighted.}
+\label{fig:dice}
+\end{figure}
+
+\begin{figure}[!htbp]
+\centering
+\includegraphics[height=0.85\textheight]{../figures/pivot.png}
+\caption{Pivot of the noise floor: parameter family by text status.}
+\label{fig:pivot}
+\end{figure}
+
+\end{document}
