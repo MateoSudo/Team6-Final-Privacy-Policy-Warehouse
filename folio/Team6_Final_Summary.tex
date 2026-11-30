@@ -1,48 +1,32 @@
-\documentclass[10pt]{article}
-\usepackage[margin=0.6in]{geometry}
+\documentclass[11pt]{article}
+\usepackage[margin=0.7in]{geometry}
 \usepackage{hyperref}
 \hypersetup{hidelinks}
 \urlstyle{same}
-\setlength{\parindent}{0pt}
-\setlength{\parskip}{0.2em}
+\setlength{\parindent}{1.2em}
+\setlength{\parskip}{0.45em}
 \pagestyle{empty}
 \setlength{\emergencystretch}{3em}
 
-\title{\vspace{-1.3em}\textbf{Team 6 final project summary}\\Privacy-policy snapshot history}
+\title{\vspace{-1.2em}\textbf{Team 6 final project summary}\\Privacy-policy snapshot history}
 \author{Matthew Ragsdale and Mehakpreet Kaur · CSCI 7435 · Fall 2026}
 \date{}
 
 \begin{document}
 \maketitle
-\vspace{-1.5em}
+\vspace{-1.4em}
 
-\textbf{Problem.} A compliance reviewer who opens only the newest privacy policy cannot see how often the text changed, or whether the practices moved with it. Raw file diffs flag every edit, from a quote mark to a new data flow. We hypothesize that a dimensional warehouse with one row per snapshot is what makes substantive change countable over time, by site, category, and date.
+A compliance reviewer who opens only the newest privacy policy cannot see how often the text changed, or whether the practices moved with it. Raw file diffs flag every edit, from a quote mark to a new data flow. We hypothesize that a dimensional warehouse with one row per snapshot is what makes substantive change countable over time, by site, category, and date. That matters because Amos et al.\ (2021) show that over twenty years policies roughly doubled in length and rose a full grade in median reading level, and Linden et al.\ (2020) place the GDPR (25 May 2018) as the decade's most widespread rewrite event. Reviewers still cannot reread every archived capture by hand, so the questions that matter are temporal: when, by how much, and in which domain.
 
-\textbf{Why it matters.} Amos et al.\ (2021) show that over twenty years policies roughly doubled in length and rose a full grade in median reading level. Linden et al.\ (2020) place the GDPR (25 May 2018) as the decade's most widespread rewrite event. Reviewers still cannot reread every archived capture by hand, so the questions that matter are temporal: when, by how much, and in which domain.
+We load a cut of the Princeton--Leuven longitudinal corpus (100 sites, 2{,}196 snapshots, 1998--2019) and 1{,}760 GKC-CI parameter annotations on overlapping captures. The grain is one row in \texttt{fact\_policy\_snapshot} per site capture and one row in \texttt{fact\_parameter\_annotation} per GKC-CI parameter on an annotated capture. A substantive-change flag is 1 when the normalized-text SHA-1 differs from the site's previous capture after NFKC, markup strip, lowercasing, punctuation to spaces, and whitespace collapse. Of 1{,}090 raw hash moves, 1{,}024 are substantive and 66 are formatting-only. Thus a year roll-up on substantive change, not raw edit count, is what we report to the compliance lead.
 
-\textbf{Sources and cut.} We load a cut of the Princeton--Leuven longitudinal corpus (100 sites, 2{,}196 snapshots, 1998--2019) and 1{,}760 GKC-CI parameter annotations on overlapping captures. \textbf{Grain:} one row in \texttt{fact\_policy\_snapshot} per site capture; one row in \texttt{fact\_parameter\_annotation} per GKC-CI parameter on an annotated capture.
+The date hierarchy rolls day$\rightarrow$month$\rightarrow$quarter$\rightarrow$half$\rightarrow$year with year-qualified \texttt{year\_month}, \texttt{year\_quarter}, and \texttt{year\_half} (Ahmed et al., 2020). Natural keys include \texttt{site\_id}, \texttt{ease\_code}, and \texttt{group\_code}. \texttt{file\_type} is Type 2; category and domain are Type 1; calendar and codes are Type 0 (Phungtua-Eng \& Chittayasothorn, 2022). The snapshot cube has 48 cuboids and the annotation cube has 72. Every load balances source $=$ loaded $+$ rejected; this extract has 0 rejects, and bridge weights sum to 1 on every snapshot. The live year roll-up runs in 2.36~ms (cost 1052) on the fact join; after \texttt{sum\_snapshot\_year} it scans 22 rows in 0.019~ms (cost 2.45), about $123\times$ faster on the server.
 
-\textbf{Substantive change.} The flag is 1 when the normalized-text SHA-1 differs from the site's previous capture after NFKC, markup strip, lowercasing, punctuation to spaces, and whitespace collapse. Of 1{,}090 raw hash moves, 1{,}024 are substantive and 66 are formatting-only. Thus a year roll-up on substantive change, not raw edit count, is what we report to the compliance lead.
+For a compliance lead, substantive change peaks in 2018 at 83 of 123 snapshots, with half A 43 and half B 40. For privacy counsel timing GDPR follow-up, the 2018 quarters that drive the change are Q2 (41) and Q4 (37). For a health-sector reviewer, health holds 38 substantive changes against 6 formatting-only ones, so we keep health on the active watch list. For domain owners in 2018, the weighted share is 33.33 for business and 13.00 for IT. For an annotation QA lead, GKC-CI valued counts move 0.5--0.7 on same-text pairs and 5.2--5.5 on changed pairs (Chanenson et al., 2025), so movement on changed text clears the noise floor. Next we would build an OLAP-to-SQL interface over these five questions and land the full corpus in a lakehouse (Nambiar \& Mundra, 2022).
 
-\textbf{Design.} Date rolls day$\rightarrow$month$\rightarrow$quarter$\rightarrow$half$\rightarrow$year with year-qualified \texttt{year\_month}, \texttt{year\_quarter}, and \texttt{year\_half} (Ahmed et al., 2020). Natural keys include \texttt{site\_id}, \texttt{ease\_code}, and \texttt{group\_code}. \texttt{file\_type} is Type 2; category and domain are Type 1; calendar and codes are Type 0 (Phungtua-Eng \& Chittayasothorn, 2022). Cuboids: 48 (snapshot) and 72 (annotation). Every load balances source $=$ loaded $+$ rejected; this extract has 0 rejects, and bridge weights sum to 1 on every snapshot.
-
-\textbf{Performance.} The year roll-up is the live query. On the fact join, EXPLAIN ANALYZE reports 2.36~ms (cost 1052, 2{,}196 rows). After \texttt{sum\_snapshot\_year}, the same answer scans 22 summary rows in 0.019~ms (cost 2.45) --- about $123\times$ faster on the server.
-
-\textbf{Business questions and answers.}
-\begin{itemize}\setlength{\itemsep}{0pt}\setlength{\parsep}{0pt}\setlength{\topsep}{0pt}\setlength{\partopsep}{0pt}
-\item Q1 (compliance lead): when do policies change in substance? --- 2018 peaks at 83 of 123; half A 43, half B 40.
-\item Q2 (privacy counsel): which 2018 quarters drove the change? --- Q2 41, Q4 37, around GDPR timing.
-\item Q3 (health-sector reviewer): material or formatting? --- 38 substantive vs 6 formatting-only; keep health on the watch list.
-\item Q4 (domain owners): 2018 business vs IT share? --- weighted 33.33 vs 13.00.
-\item Q5 (annotation QA): is GKC-CI movement above the same-text noise floor? --- same-text 0.5--0.7 vs changed 5.2--5.5 (Chanenson et al., 2025).
-\end{itemize}
-
-\textbf{Next.} Build an OLAP-to-SQL interface over these five questions, then land the full corpus in a lakehouse and rebuild the dimensions (Nambiar \& Mundra, 2022).
-
-\vspace{0.2em}
-{\footnotesize
-\textbf{References}\\
-Amos, R., Acar, G., Lucherini, E., Kshirsagar, M., Narayanan, A., \& Mayer, J.\ (2021). Privacy policies over time: Curation and analysis of a million-document dataset. In \textit{Proceedings of the Web Conference 2021} (pp.\ 2165--2176). ACM.\\
+\vspace{0.35em}
+\noindent\textbf{References}\\[0.2em]
+Amos, R., Acar, G., Lucherini, E., Kshirsagar, M., Narayanan, A., \& Mayer, J.\ (2021). Privacy policies over time: Curation and analysis of a million-document dataset. In \textit{Proceedings of the Web Conference 2021} (pp.\ 2165--2176). ACM.\\[0.15em]
 Linden, T., Khandelwal, R., Harkous, H., \& Fawaz, K.\ (2020). The privacy policy landscape after the GDPR. \textit{Proceedings on Privacy Enhancing Technologies, 2020}(1), 47--64.
-}
+
 \end{document}
