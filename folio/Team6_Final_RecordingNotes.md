@@ -21,13 +21,15 @@ Files live in `Submissions/Final/`.
 3. Why it matters / why we are doing this / datasets (Mehakpreet).
 4. Business use case (Mehakpreet).
 5. Business questions slide — name who benefits (no speakers on this slide).
-6. Sources, quality, model, measures, hierarchies, SCD (Mehakpreet through SCD; Matthew on sources/quality/measures as on the deck notes).
+6. Sources, quality, constellation model (slide 8), measures, hierarchies, SCD.
 7. Load verification and performance EXPLAIN (Matthew).
 8. Live demo from `Final/olap_queries.sql`:
    - Mehakpreet: Q1 year roll-up, Q1b half, Q2 quarter — state beneficiary → Ci → SQL → decision.
    - Matthew: Q3 health, Q4 dice, optional Q5 pivot — same pattern.
 9. Business questions and answers (slide 14) — recap results.
-10. Lessons and references (Matthew).
+10. Lessons (Matthew).
+11. OLAP operations I–II (slides 16–17) — SQL + result grids for Q1–Q5.
+12. References (Matthew).
 
 ## Demo command
 
