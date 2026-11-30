@@ -13,7 +13,9 @@
 -- Question: When do policies change in substance, not only in format?
 -- OLAP: roll-up along the date hierarchy, day -> year.
 -- Hierarchy footsteps: day -> month -> quarter -> half -> year.
--- C1 = Roll-up base cuboid on Date from day to year.
+-- C1 = Roll-up base cuboid on Date from day to year; Site, Category, and Ease
+--      roll up to ALL.
+-- Decision: queue reviews on substantive change, not raw edits.
 -- This is the live query.
 -- =============================================================================
 
@@ -81,9 +83,10 @@ ORDER BY d.`year_quarter`;
 --           material changes in practice, or mostly formatting?
 -- Decision: if substantive edits dominate, keep health on the active watch
 --           list; if formatting dominates, a lighter review cadence is enough.
--- OLAP: slice on category = health (shown in the demo, not in the question).
--- Hierarchy footsteps: category membership (bridge).
--- C1 = Slice base cuboid for Category = health.
+-- OLAP: roll-up, then slice on category = health.
+-- Hierarchy footsteps: Date and Site to ALL; category membership (bridge).
+-- C1 = Roll-up base cuboid on Date and Site to ALL.
+-- C2 = Slice C1 for Category = health.
 -- =============================================================================
 
 SELECT c.category_name AS category,
@@ -96,8 +99,8 @@ FROM fact_policy_snapshot AS f
 JOIN dim_site AS s ON f.site_key = s.site_key
 JOIN bridge_site_category AS b ON b.site_key = f.site_key
 JOIN dim_category AS c ON c.category_key = b.category_key
-WHERE c.category_name = 'health'                              -- C1 slice
-GROUP BY c.category_name;
+WHERE c.category_name = 'health'                              -- C2 slice
+GROUP BY c.category_name;                                     -- C1 date, site to ALL
 
 -- =============================================================================
 -- Business question 4
@@ -107,7 +110,7 @@ GROUP BY c.category_name;
 --           (per membership and as a weighted share)?
 -- OLAP: dice on category and year.
 -- Hierarchy footsteps: date at year; category via bridge.
--- C1 = Roll-up Date to year (already at year grain in the filter).
+-- C1 = Roll-up base cuboid on Date from day to year.
 -- C2 = Dice C1 for Category IN {business, informationtech} and Year = 2018.
 -- in_category_unweighted double counts a multi-category snapshot by design.
 -- weighted_share splits each snapshot by the bridge weight 1/n.
@@ -123,7 +126,7 @@ JOIN bridge_site_category AS b ON b.site_key = f.site_key
 JOIN dim_category AS c ON c.category_key = b.category_key
 WHERE c.category_name IN ('business', 'informationtech')      -- C2 dice
   AND d.cal_year = 2018                                       -- C2 dice
-GROUP BY c.category_name, d.cal_year
+GROUP BY c.category_name, d.cal_year                          -- C1
 ORDER BY c.category_name;
 
 -- =============================================================================
