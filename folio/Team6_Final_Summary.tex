@@ -16,7 +16,7 @@
 \maketitle
 \vspace{-1.5em}
 
-\textbf{Use case.} Compliance reviewers and privacy researchers need dated policy snapshots that separate substantive change from formatting noise (Amos et al., 2021; Linden et al., 2020). \textbf{Grain:} one row per privacy-policy snapshot for a site; a second fact holds one GKC-CI parameter per annotated snapshot. Cut: 100 sites, 2{,}196 snapshots, 1{,}760 annotations, 1998--2019.
+\textbf{Problem and use case.} Privacy policies rewrite often, but raw diffs flag every edit. Compliance reviewers and privacy researchers need dated snapshots that separate substantive change from formatting noise (Amos et al., 2021; Linden et al., 2020). \textbf{Datasets:} Princeton--Leuven longitudinal corpus (cut: 100 sites, 2{,}196 snapshots, 1998--2019) and GKC-CI annotations (1{,}760 rows). \textbf{Grain:} one row per privacy-policy snapshot for a site; a second fact holds one GKC-CI parameter per annotated snapshot.
 
 \textbf{Substantive change.} A flag is 1 when the normalized-text SHA-1 differs from the site's previous capture (NFKC, markup removed, lowercased, punctuation to spaces, whitespace collapsed). Of 1{,}090 raw changes, 1{,}024 are substantive and 66 are formatting-only.
 
@@ -24,13 +24,13 @@
 
 \textbf{Performance.} Summary table \texttt{sum\_snapshot\_year}: EXPLAIN ANALYZE year roll-up drops from 2.36~ms (cost 1052) on the fact join to 0.019~ms (cost 2.45) on the summary scan ($\approx 123\times$).
 
-\textbf{Business questions (who benefits; who presents) and answers.}
+\textbf{Business questions (who benefits) and answers.}
 \begin{itemize}\setlength{\itemsep}{0pt}\setlength{\parsep}{0pt}
-\item Q1 (Mehakpreet; compliance lead): year roll-up / half drill --- 2018 peaks at 83 of 123; half A 43, half B 40.
-\item Q2 (Mehakpreet; privacy counsel): quarter drill --- Q2 41, Q4 37 (GDPR timing).
-\item Q3 (Matthew; health-sector reviewer): 38 substantive vs 6 formatting-only --- keep health on the watch list.
-\item Q4 (Matthew; domain owners): 2018 dice --- business 33.33 weighted, IT 13.00.
-\item Q5 (Matthew; annotation QA): same-text 0.5--0.7 vs changed 5.2--5.5 (Chanenson et al., 2025).
+\item Q1 (compliance lead): when do policies change in substance, not only in format? --- 2018 peaks at 83 of 123; half A 43, half B 40.
+\item Q2 (privacy counsel): in the peak year, which quarters drove the change? --- Q2 41, Q4 37 (GDPR timing).
+\item Q3 (health-sector reviewer): for health sites, material change or mostly formatting? --- 38 substantive vs 6 formatting-only; keep health on the watch list.
+\item Q4 (domain owners): in 2018, how did business and IT share substantive change? --- business 33.33 weighted, IT 13.00.
+\item Q5 (annotation QA lead): is annotation movement on changed text above the same-text noise floor? --- same-text 0.5--0.7 vs changed 5.2--5.5 (Chanenson et al., 2025).
 \end{itemize}
 
 \textbf{Next.} OLAP-to-SQL interface over these questions; lakehouse rebuild for the full corpus (Nambiar \& Mundra, 2022).
